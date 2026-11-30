@@ -1,0 +1,998 @@
+# position dans la liste DCC|sens en français
+1|et
+2|être, exister
+3|qui, lequel, quel
+4|et (enclitique)
+5|dans, sur (+ abl.) ; vers, dans, contre (+ acc.)
+6|ne… pas, non
+7|celui-ci, ce… -ci
+8|celui-là, ce… -là
+9|tu, toi
+10|avec (+ abl.) ; quand, puisque, bien que (conj.)
+11|je, moi
+12|il, elle ; celui-ci, ce
+13|vers, jusqu'à, auprès de (+ acc.)
+14|comme (+ ind.) ; pour que, de sorte que (+ subj.)
+15|si
+16|soi (réfléchi)
+17|tout, chaque
+18|et ne… pas, ni
+19|mais
+20|de, depuis ; par (+ abl.)
+21|lui-même, elle-même ; en personne
+22|pouvoir
+23|ou
+24|grand
+25|hors de, de (+ abl.)
+26|son, sa, ses (réfléchi)
+27|donner
+28|combien ; (après comparatif) que
+29|à travers, par (+ acc.)
+30|voir
+31|faire
+32|dire
+33|déjà ; maintenant
+34|et, et aussi ; (après comparatif) que
+35|et, et aussi ; (après comparatif) que
+36|autre
+37|chose, affaire (rēs pūblica : l'État)
+38|avoir, tenir
+39|esprit, âme ; cœur, courage
+40|mon, ma, mes
+41|dieu
+42|nombreux, beaucoup de
+43|ton, ta, tes
+44|porter ; supporter ; rapporter
+45|du haut de ; au sujet de (+ abl.)
+46|pour que… ne… pas, de peur que
+47|main ; troupe
+48|aucun
+49|maintenant
+50|nous
+51|notre
+52|un, un seul
+53|jour
+54|rien
+55|alors
+56|en effet, car
+57|cependant, pourtant
+58|le même
+59|roi
+60|car, en effet
+61|lieu, endroit
+62|venir
+63|entre, parmi ; pendant (+ acc.)
+64|partie, part
+65|vouloir
+66|aussi, même ; encore
+67|bon
+68|pousser, mener ; faire, agir
+69|terre
+70|père
+71|et ne… pas, ni
+72|maison
+73|mais
+74|corps
+75|aussi
+76|quelqu'un, quelque chose
+77|tout entier
+78|ainsi
+79|ici
+80|celui-là (près de toi)
+81|ville
+82|chercher à atteindre ; demander ; attaquer
+83|ordonner
+84|homme (mâle), mari
+85|guerre
+86|vie
+87|être humain, homme
+88|temps
+89|plus, davantage
+90|premier
+91|où ; quand
+92|ennemi (public)
+93|ou bien (dans une question)
+94|mort
+95|tant, si
+96|aller
+97|armes
+98|d'en haut, supérieur ; (pl.) les dieux d'en haut
+99|si ne… pas, sauf
+100|vaincre
+101|poser, placer
+102|pendant que ; jusqu'à ce que
+103|sans (+ abl.)
+104|si grand
+105|tenir
+106|cause, raison ; procès ; causā (+ gén.) : à cause de
+107|suivre
+108|croire ; confier
+109|recevoir, accepter
+110|valeur, courage ; vertu
+111|avant, devant (+ acc.)
+112|chercher ; demander
+113|envoyer ; laisser aller
+114|force, violence ; (pl.) forces
+115|amour
+116|ciel
+117|sous (+ acc. ou abl.)
+118|nuit
+119|ainsi
+120|royauté ; royaume
+121|peuple
+122|or, mais, d'autre part
+123|tête
+124|mer
+125|un certain, quelqu'un
+126|mère
+127|devant ; pour, en faveur de ; au lieu de (+ abl.)
+128|quiconque, quoi que ce soit qui
+129|vous
+130|prendre, saisir
+131|parce que
+132|conduire, mener ; penser, estimer
+133|donc
+134|nom
+135|certes ; du moins (nē… quidem : pas même)
+136|malheureux, misérable
+137|fortune, sort
+138|nouveau
+139|lourd ; grave, sérieux
+140|ou, ou bien ; même
+141|long
+142|petit
+143|laisser, abandonner
+144|souvent
+145|devenir ; arriver, se faire
+146|bouche ; visage
+147|l'autre (de deux)
+148|toujours
+149|ensuite, puis
+150|feu
+151|seulement ; tout à l'heure ; modo… modo : tantôt… tantôt
+152|craindre
+153|crime
+154|devoir
+155|vivre
+156|destin ; mort
+157|appeler
+158|haut ; profond
+159|préparer ; procurer (parātus : prêt)
+160|soldat
+161|qui est au milieu
+162|dis-je (en incise)
+163|après ; derrière (+ acc.)
+164|entendre, écouter
+165|penser, estimer
+166|année
+167|se tenir debout
+168|voix
+169|origine, race ; genre, espèce
+170|rapporter ; raconter
+171|savoir
+172|esprit, pensée
+173|rendre
+174|il est permis
+175|seul
+176|fuir
+177|quelque, quelqu'un (en phrase négative)
+178|personne
+179|nature
+180|coutume ; (pl.) mœurs, caractère
+181|bienfait
+182|poitrine ; cœur
+183|confiance, foi ; loyauté
+184|souffrir, supporter ; permettre
+185|soin, souci
+186|colère
+187|mot, parole
+188|près de (comp. propior : plus proche ; superl. proximus)
+189|parent
+190|enfant, garçon ; jeune esclave
+191|mouvoir ; émouvoir
+192|douleur
+193|famille, clan ; peuple
+194|mesure ; manière
+195|route, chemin
+196|chacun
+197|ami ; amical
+198|pied
+199|commandement, pouvoir ; empire
+200|travail, peine
+201|énorme
+202|tel
+203|trop peu
+204|chez, auprès de (+ acc.)
+205|œil
+206|onde, vague ; eau
+207|c'est pourquoi
+208|visage, expression
+209|tomber ; périr
+210|fils
+211|qui ? quoi ?
+212|tirer, traîner
+213|sang
+214|crainte
+215|seulement ; tant
+216|projet, plan ; conseil, avis
+217|époux, épouse
+218|aimer (amāns : amant)
+219|léger
+220|deux
+221|sauvage (fera : bête sauvage)
+222|châtiment, peine
+223|place forte ; (pl. castra) camp
+224|frère
+225|ne… pas
+226|mauvais
+227|être étendu, gésir
+228|libre (līberī : enfants)
+229|chemin, voyage
+230|fer ; épée
+231|espoir
+232|jeune fille
+233|forêt
+234|bien
+235|limite, fin ; (pl.) territoire
+236|porter ; faire, gérer (bellum gerere : faire la guerre)
+237|est-ce que ? (particule interrogative)
+238|chef, guide
+239|presser ; accabler
+240|maître (de maison), seigneur
+241|montagne
+242|chacun des deux
+243|cruel, furieux
+244|rivage
+245|avoir l'habitude
+246|mille
+247|cheval
+248|dur
+249|rassembler ; forcer
+250|jamais
+251|d'abord
+252|mourir
+253|chant, poème
+254|trait, projectile ; arme
+255|calcul ; raison ; méthode
+256|ombre
+257|art, talent ; technique
+258|autant de, tant de
+259|droit (≠ gauche) (dextera : main droite)
+260|signe ; enseigne
+261|joyeux
+262|quel ? de quelle sorte
+263|loi
+264|danger
+265|naître
+266|armée
+267|périr
+268|vent
+269|oser
+270|contre ; en face (+ acc.)
+271|eau
+272|saisir, emporter
+273|en même temps
+274|triste ; sévère
+275|charge ; présent ; (pl.) spectacle de gladiateurs
+276|jeune homme ; jeune
+277|rumeur ; renommée, réputation
+278|être présent
+279|quelqu'un (en phrase négative)
+280|vraiment, en vérité ; mais
+281|égal, pareil
+282|votre
+283|fleuve, cours d'eau
+284|quiconque, quel que soit
+285|sûr, certain ; fixé
+286|courageux ; fort
+287|plaire
+288|tourner
+289|sauver, garder
+290|honneur ; charge, magistrature
+291|digne
+292|tout entier ; (pl.) tous ensemble
+293|lever ; enlever, supprimer
+294|nier ; refuser
+295|vieux, ancien
+296|cavalier ; chevalier
+297|livrer, transmettre
+298|flamme
+299|lumière
+300|d'où
+301|revenir
+302|sentir, percevoir ; penser
+303|or
+304|s'en aller ; céder
+305|où (avec mouvement) ; c'est pourquoi
+306|rocher, pierre
+307|ou (enclitique)
+308|âge ; époque
+309|heureux, chanceux
+310|parler
+311|combien grand ; aussi grand que
+312|j'ai commencé
+313|donc
+314|droit ; justice
+315|changer
+316|trouver ; découvrir
+317|premier ; (subst.) chef, prince
+318|aide ; (pl.) ressources, richesses
+319|reprendre ; recevoir (sē recipere : se retirer)
+320|soleil
+321|consul
+322|cercle (orbis terrārum : le monde)
+323|foule ; désordre
+324|champ ; territoire
+325|délier, détacher ; payer
+326|défaut, vice
+327|blessure
+328|de là ; ensuite
+329|sénat
+330|se servir de (+ abl.)
+331|abondance ; (pl.) troupes
+332|travail, œuvre (opus est : il est besoin)
+333|cultiver ; habiter ; honorer
+334|vœu ; souhait
+335|joug ; crête, sommet
+336|par où ; comment
+337|terre
+338|nombre
+339|apprendre, connaître
+340|vainqueur
+341|assez
+342|patrie
+343|ou ; seu… seu : soit… soit
+344|chute ; hasard, malheur
+345|briser
+346|cité, État ; droit de cité
+347|apprendre à connaître
+348|combat, bataille
+349|arracher ; sauver
+350|monde, univers
+351|course ; trajet
+352|à peine
+353|navire
+354|larme
+355|humain
+356|mou, doux, tendre
+357|rester, demeurer
+358|troupe en marche, colonne
+359|astre, constellation
+360|gloire
+361|longtemps
+362|ou ; sīve… sīve : soit… soit
+363|comme, comme si
+364|fuite
+365|sûr, en sécurité
+366|oreille
+367|d'autrui, étranger
+368|ici (avec mouvement)
+369|se taire (tacitus : silencieux)
+370|légion
+371|montrer
+372|associé, allié ; compagnon
+373|être utile (+ dat.)
+374|autel
+375|lumière ; (pl.) yeux
+376|couvrir ; cacher
+377|laid ; honteux
+378|plaisir
+379|jusqu'ici, encore
+380|reconnaissance ; faveur ; grâce (grātiās agere : remercier)
+381|injustice ; tort, outrage
+382|côté, flanc
+383|doux
+384|après que
+385|extrême, le dernier
+386|toit ; maison
+387|caractère ; talent, génie
+388|paix
+389|chanter
+390|aider ; plaire
+391|plaine
+392|fermer
+393|enseigner
+394|recevoir ; recueillir
+395|clair ; illustre
+396|là-bas (illinc : de là-bas)
+397|au loin
+398|sacré
+399|retard
+400|loin
+401|sur, au-dessus de (+ acc.)
+402|errer ; se tromper
+403|siège ; demeure
+404|pourquoi ?
+405|chevelure
+406|dire ; dire oui
+407|se réjouir
+408|heureux, bienheureux
+409|parvenir, arriver
+410|vrai
+411|commencer
+412|épargner (+ dat.)
+413|vêtement
+414|semblable
+415|meurtre, massacre
+416|rang, ordre
+417|souhaiter ; choisir
+418|jeune fille, vierge
+419|lire ; choisir ; cueillir
+420|souffle, brise
+421|élan ; attaque
+422|forme ; beauté
+423|surpasser ; fournir, montrer
+424|surface plane ; la mer
+425|mélanger
+426|espace ; durée
+427|enfin
+428|d'en bas, inférieur (īnferior ; īnfimus / īmus)
+429|craindre
+430|essayer ; éprouver ; attaquer
+431|traverser
+432|le plus éloigné, dernier
+433|ajouter
+434|agréable ; reconnaissant
+435|louer, faire l'éloge de
+436|pas encore
+437|placer sur ; imposer
+438|sommeil
+439|pointe, tranchant ; ligne de bataille
+440|en arrière ; de nouveau
+441|désirer
+442|attendre
+443|assembler ; composer ; arranger
+444|éloge ; gloire
+445|être absent, éloigné
+446|usage ; expérience
+447|comme, de même que
+448|compagnon
+449|à cause de (+ acc.)
+450|zèle, ardeur ; étude
+451|facile
+452|puissance divine, divinité
+453|sage ; (subst.) le sage
+454|prendre
+455|connu ; noble
+456|bien plus ; (conj.) que… ne (+ subj.)
+457|pleurer
+458|ne pas vouloir
+459|plein
+460|en face de ; contre (+ acc.) ; opposé, contraire
+461|bois sacré
+462|cher
+463|manquer
+464|ambassadeur ; légat
+465|apprendre
+466|folie furieuse, fureur
+467|fleuve, torrent
+468|arbre
+469|bientôt
+470|là (avec mouvement) ; à ce point
+471|citoyen
+472|occuper, s'emparer de
+473|regarder ; considérer
+474|dos (ā tergō : par derrière)
+475|accusation ; crime
+476|don, cadeau
+477|connu
+478|pli (de la toge) ; sein ; golfe
+479|aspect, apparence ; visage
+480|rompre, briser
+481|membre
+482|jamais (en phrase négative)
+483|regarder
+484|auparavant
+485|temple
+486|perdre ; laisser partir
+487|réclamer, demander
+488|perdre ; détruire
+489|bien que ; autant que tu veux
+490|tendre, délicat
+491|char
+492|prier
+493|souffle ; âme
+494|toucher ; arriver (contingit : il arrive)
+495|liberté
+496|esclave
+497|sœur
+498|flot, vague
+499|en effet, assurément
+500|chasser ; exiger ; achever
+501|femme
+502|excessif
+503|tromper
+504|admirer, s'étonner de
+505|flotte ; classe
+506|être assis
+507|un par un, chacun
+508|mur
+509|nuire
+510|puisque
+511|torche, flambeau
+512|comprendre
+513|joindre, unir
+514|apporter
+515|penser, réfléchir
+516|seuil
+517|public
+518|se plaindre
+519|exemple
+520|prière
+521|douter ; hésiter
+522|haine
+523|répandre, verser ; mettre en déroute
+524|funérailles ; mort
+525|ne pas savoir, ignorer
+526|antérieur, précédent ; premier (de deux)
+527|jusqu'à ; sans interruption
+528|douteux, incertain
+529|tendre ; se diriger
+530|argent
+531|comment ; de même que
+532|répandre, disperser
+533|trois
+534|toucher
+535|répondre
+536|peur
+537|se hâter
+538|aller sous ; subir ; s'approcher
+539|être fort ; valoir (valē : adieu)
+540|fonder ; cacher ; mettre en réserve
+541|sacrilège, crime
+542|autrefois
+543|aide, secours ; (pl.) troupes auxiliaires
+544|abandonner
+545|nu
+546|auteur ; fondateur ; garant
+547|être vivant, animal
+548|ornement ; honneur, gloire
+549|salut ; santé
+550|être ouvert ; être évident
+551|demander
+552|épouse
+553|s'en aller
+554|diriger, gouverner
+555|à ce point, tellement
+556|emporter, enlever
+557|combien ; autant que
+558|vieillard ; vieux
+559|front ; façade
+560|à cause de (+ acc.)
+561|royal
+562|courir
+563|pousser, chasser ; frapper
+564|riche
+565|juger
+566|bétail, troupeau
+567|puissant ; maître de
+568|écrire
+569|beau
+570|se lever
+571|du reste, d'ailleurs
+572|être privé de, manquer de (+ abl.)
+573|réaliser, accomplir
+574|autrefois ; un jour
+575|conversation ; langage
+576|exercer, entraîner
+577|pas ; degré, rang
+578|pousser, agiter ; s'occuper de
+579|par hasard
+580|honorable
+581|s'attarder ; retarder
+582|garnison ; protection
+583|résonner
+584|fournir, offrir ; montrer
+585|région ; direction
+586|opinion, avis ; phrase
+587|aigu, perçant ; vif, ardent
+588|au-dessus (de) (+ acc.)
+589|court, bref
+590|rapide (citō : vite)
+591|corne ; aile (d'une armée)
+592|ingrat ; désagréable
+593|murailles, remparts
+594|lien ; (pl.) chaînes
+595|aller vers, aborder
+596|le reste de ; (pl.) les autres
+597|sortir
+598|préférer
+599|aspect, apparence
+600|au-delà (de) (+ acc.)
+601|certainement
+602|commander (+ dat.)
+603|mal
+604|empêcher, écarter
+605|cri, clameur
+606|donner, gratifier de
+607|devoir, service
+608|confier ; engager ; commettre
+609|croître, grandir
+610|égal ; juste, équitable
+611|action, fait
+612|frapper ; tuer ; couper
+613|estimer, penser
+614|s'approcher
+615|mépriser
+616|honte, pudeur
+617|ancien, antique
+618|brûler ; désirer ardemment
+619|là
+620|province ; mission
+621|quand ? ; puisque
+622|gardien
+623|survivre, rester
+624|cesser
+625|fatigué
+626|butin, proie
+627|mémoire ; souvenir
+628|diviser, séparer
+629|prix, valeur ; récompense
+630|la mer, le large
+631|varié, changeant
+632|transporter (vehor : se déplacer)
+633|faux, trompeur
+634|noir (brillant)
+635|ville fortifiée
+636|poids
+637|champ labouré
+638|citadelle ; hauteur
+639|sort ; destin
+640|vin
+641|opposé ; différent
+642|se lever, naître
+643|voici !
+644|bien que
+645|réunir, rassembler ; comparer
+646|action ; crime
+647|retenir
+648|espérer
+649|la plèbe, le peuple
+650|combat, bataille
+651|chercher de nouveau ; réclamer ; rappeler
+652|établir ; décider
+653|défendre ; repousser
+654|mari
+655|distinguer, discerner
+656|orgueilleux, superbe
+657|qui est en face ; contraire, défavorable
+658|maladie
+659|saint, sacré
+660|commun
+661|emmener ; conduire
+662|rive
+663|se retirer ; accorder, concéder
+664|heure
+665|interdire
+666|cohorte ; troupe
+667|engendrer, produire
+668|surpasser ; vaincre
+669|triste, affligé
+670|se souvenir
+671|remplir
+672|grandeur
+673|vide
+674|errant, vagabond
+675|la foule, le commun
+676|manquer, faire défaut ; faire défection
+677|courir au-devant ; se présenter
+678|établir ; décider
+679|c'est pourquoi
+680|récompense
+681|en outre
+682|troisième
+683|supplice, châtiment
+684|devin ; poète
+685|astre
+686|de toutes parts
+687|chien
+688|produire ; publier
+689|avouer, reconnaître
+690|amitié
+691|d'or ; doré
+692|blanc (éclatant)
+693|pendant ce temps
+694|en vain
+695|être caché
+696|os
+697|sans souci, tranquille
+698|se réunir ; convenir
+699|tuer
+700|appeler, nommer
+701|ruse
+702|permettre
+703|souffle ; esprit
+704|à l'intérieur de (+ acc.)
+705|effrayer
+706|source
+707|jalousie, envie ; impopularité
+708|combattre
+709|augmenter
+710|lettre (de l'alphabet) ; (pl.) lettre, littérature
+711|avertir, conseiller
+712|richesses
+713|essayer, éprouver
+714|les dieux d'en haut
+715|loisir, repos
+716|trace, empreinte
+717|laisser, permettre
+718|il convient
+719|répandre, verser
+720|promettre
+721|façonner ; imaginer, feindre
+722|regarder en arrière ; considérer
+723|général en chef ; empereur
+724|être vide ; être libre de, avoir le loisir de
+725|couleur
+726|s'en aller, se retirer
+727|joie
+728|aveugle ; obscur
+729|il plaît
+730|cent
+731|être d'accord ; coûter (cōnstat : il est établi que)
+732|langue
+733|multitude, grand nombre
+734|éternel
+735|autour (de) (+ acc.)
+736|discours
+737|pouvoir, puissance
+738|lent
+739|dire, parler
+740|sol, terre (humī : à terre)
+741|témoin
+742|porter contre (bellum īnferre : faire la guerre à)
+743|soigner, s'occuper de
+744|bronze, cuivre ; argent (aes aliēnum : dettes)
+745|rapide
+746|s'avancer
+747|table
+748|pieux, dévoué
+749|jugement ; procès
+750|victoire
+751|condamner
+752|clairsemé ; rare
+753|époque ; temps, intempérie ; tempête
+754|image ; portrait
+755|prier ; plaider
+756|le long de ; excepté, outre (+ acc.)
+757|consulter (+ acc.) ; veiller à (+ dat.)
+758|de nouveau
+759|porte (de ville)
+760|être entre ; prendre part à (+ dat.)
+761|désir, passion
+762|soutenir
+763|un jour, parfois ; enfin
+764|ancêtres
+765|trouver, découvrir
+766|entrer
+767|piété, sens du devoir
+768|barbare, étranger
+769|faute
+770|juste
+771|jusqu'à ce que ; tant que
+772|couler
+773|nécessaire
+774|penser, croire
+775|ténèbres
+776|génération ; siècle
+777|renvoyer
+778|bien que (+ subj.)
+779|cendre
+780|s'arrêter, prendre position ; consister en
+781|récent, frais
+782|autrement
+783|blesser, léser
+784|approuver ; prouver
+785|souffrir, s'affliger
+786|pourquoi ? ; c'est pourquoi
+787|avant que
+788|restant
+789|une fois
+790|haïr
+791|comme, de même que
+792|commettre une faute
+793|sens, sensation ; sentiment
+794|exil
+795|cœur
+796|enfin
+797|sagesse
+798|aussitôt
+799|tomber ; arriver
+800|décider, décréter
+801|tuer
+802|descendre
+803|hiver
+804|contenir ; retenir
+805|porter ; rapporter, dénoncer
+806|il faut
+807|tribun
+808|bœuf, vache
+809|se mettre en colère (īrātus : en colère)
+810|malade
+811|forum, place publique
+812|offrir ; exposer
+813|rappeler
+814|entourer, ceindre
+815|intact, entier
+816|fort, vigoureux
+817|nourrir
+818|fleur
+819|coup
+820|recueillir, rassembler
+821|continuer, poursuivre ; se diriger
+822|présent ; immédiat
+823|droit ; correct
+824|large
+825|précepte, règle
+826|reculer, se retirer
+827|est-ce que (utrum… an : si… ou)
+828|faim
+829|enfanter ; produire, acquérir
+830|apparaître
+831|comment ?
+832|erreur ; errance
+833|peut-être
+834|tourner, retourner ; changer
+835|partir
+836|second ; favorable
+837|ouvrir
+838|pur, chaste
+839|juge
+840|pierre
+841|trop
+842|charge, fardeau
+843|activité, travail (operam dare : s'appliquer à)
+844|pauvre
+845|air
+846|affaire, occupation
+847|obéir
+848|soudain
+849|argent (métal)
+850|utile
+851|éther, ciel
+852|mériter ; servir comme soldat
+853|porter
+854|propre, particulier
+855|oiseau
+856|vide ; vain
+857|matière ; bois de construction
+858|peu nombreux
+859|volonté
+860|remarquable
+861|difficile
+862|épée
+863|nourriture
+864|lutter, rivaliser
+865|commencement
+866|s'étendre jusqu'à ; concerner
+867|quatre
+868|troubler
+869|consumer, épuiser
+870|détruire ; corrompre
+871|tomber sur ou dans ; survenir
+872|un peu
+873|hôte (qui reçoit ou est reçu) ; étranger
+874|rire ; se moquer de
+875|temps, durée ; âge, époque
+876|audacieux
+877|suivant, postérieur ; (pl.) les descendants
+878|préteur
+879|campagne
+880|disperser ; différer ; remettre à plus tard
+881|éviter
+882|privé, particulier
+883|être esclave ; servir (+ dat.)
+884|craindre ; respecter
+885|entrer ; s'avancer
+886|amener ; pousser à
+887|exhorter, encourager
+888|accusé
+889|évidemment, bien sûr
+890|préparer ; comparer
+891|continu, perpétuel
+892|désirer ; regretter
+893|fréquenter ; célébrer
+894|achever, accomplir ; épuiser
+895|tendre ; diriger
+896|jurer
+897|seulement
+898|autorité, influence
+899|jeter, lancer
+900|travailler, peiner ; souffrir
+901|livre
+902|lune
+903|aussitôt ; en avant
+904|également
+905|essayer, entreprendre
+906|désir passionné
+907|presque ; en général
+908|île
+909|fille
+910|raconter
+911|nécessité
+912|sortir ; débarquer
+913|poète
+914|dix
+915|vaste ; important, magnifique
+916|apte, approprié
+917|suivre ; atteindre, obtenir
+918|nombreux ; fréquent
+919|messager ; nouvelle
+920|condition ; situation
+921|banquet, festin
+922|laid, hideux, honteux
+923|jouir de (+ abl.)
+924|est-ce que… ? (réponse non attendue)
+925|blanc (mat)
+926|dommage, perte
+927|fruit ; profit, jouissance
+928|évaluer ; penser, être d'avis
+929|livrer, trahir ; transmettre
+930|exposer ; proposer
+931|établir ; entreprendre ; instruire
+932|de même
+933|maître ; chef
+934|étoile
+935|faire sortir ; élever
+936|blé
+937|entreprendre ; se charger de
+938|comme si
+939|prêtre, prêtresse
+940|voisin
+941|prendre garde
+942|choisir
+943|maisonnée (esclaves compris), famille
+944|presque
+945|prescrire, conseiller ; prendre d'avance
+946|sain
+947|qui peut, capable
+948|commencement
+949|tombeau
+950|mortel
+951|lettre (missive)
+952|ennemi (personnel) ; hostile
+953|interroger
+954|habitude, coutume
+955|là-bas (avec mouvement)
+956|dignité, considération
+957|mettre en fuite
+958|affecter ; pourvoir de (+ abl.)
+959|appliquer ; employer
+960|céleste
+961|femme
+962|divin ; (subst.) dieu
+963|penser, estimer
+964|ensuite, plus tard
+965|temple ; (pl.) maison
+966|récit, histoire ; fable
+967|rapidement
+968|la plupart
+969|se reposer
+970|combien de fois ; toutes les fois que
+971|savoir, science
+972|avouer
+973|aimer, chérir
+974|la plupart du temps
+975|dormir
+976|oiseau
+977|ailé ; rapide
+978|créer ; élire
+979|fidèle
+980|indiquer, révéler
+981|aujourd'hui
+982|enseignement ; discipline
+983|vraiment
+984|péniblement, à peine
+985|devoir être (infinitif futur de sum)
+986|tourner vers (animum advertere : remarquer)
+987|arriver
+988|peser ; payer
+989|s'appliquer à (+ dat.)
+990|monter
+991|communément
+992|brièvement
+993|hasard
+994|heureusement
+995|revenir
+996|proclamer, ordonner par édit
+997|propre, élégant

@@ -1,0 +1,1120 @@
+# ordre|action|lemme|sens
+# action K = garder, S = écarter (raison dans le 4e champ). lemme : vide = 1er candidat, cN = N-ième candidat, sinon clé corrigée (#pos facultatif)
+16|S||quis (DCC)
+25|S||cum (DCC)
+46|S||idem (DCC)
+51|S||meus (DCC)
+55|S||etiam (DCC)
+57|S||quod (DCC quī)
+61|S||diēs (DCC)
+64|S||bonus (DCC)
+73|S||hostis (DCC)
+109|S||substantivé de malus (DCC)
+112|S||prīmus (DCC)
+128|S||dēbeō (DCC)
+129|S||inquam (DCC)
+132|S||dum (DCC)
+145|S||nēmō (DCC)
+160|S||castrum (DCC)
+168|S||dūcō (DCC)
+209|S||rēs pūblica, sous rēs (DCC)
+221|K|ō#intj|ô ! (interjection)
+238|S||coepī (DCC)
+248|S||cōgō (DCC)
+255|S||tot (DCC)
+263|S||fātum (DCC)
+270|S||cité dans la glose DCC de prope
+280|S||proelium (DCC)
+284|S||morior (DCC)
+290|S||cité dans la glose DCC de hīc
+293|S||substantivé de sapiēns (DCC)
+296|K||beaucoup
+325|S||iaceō (DCC)
+327|S||cité dans la glose DCC de līber
+345|S||singulī (DCC)
+369|S||velut (DCC)
+372|S||multus (DCC)
+379|S||paucī (DCC)
+417|K||ajouter ; jeter vers
+432|S||absum (DCC)
+440|S||quoniam (DCC)
+443|S||cēterus (DCC)
+451|K||extérieur ; étranger
+454|K||facilement
+456|S||variante de temptō (DCC)
+475|S||iugum (DCC)
+484|S||odium (DCC)
+489|S||interim (DCC)
+492|K||plutôt
+525|K||même si
+539|S||hūc (DCC)
+540|S||exeō (DCC)
+551|K||incertain, douteux
+554|S||intersum (DCC)
+559|S||cité dans la glose DCC de ferus
+560|S||male (DCC)
+562|K||dos ; peau, cuir
+564|S||barbarus (DCC)
+594|S||substantivé de dexter (DCC)
+604|S||māiōrēs (DCC)
+619|S||substantivé de vērus (DCC)
+635|S||potēns (DCC)
+659|S||fleō (DCC)
+665|K||tordre ; faire tourner ; lancer
+666|K||disposition, sentiment ; affection
+681|K||jeter, lancer ; agiter ; vanter
+706|S||doublon LASLA
+708|S||moror (DCC)
+709|K||mouvement ; émotion ; soulèvement
+711|K||regarder ; protéger, défendre
+713|K||inconnu
+722|K||être attaché, adhérer ; hésiter
+723|S||cité dans la glose DCC de parō
+724|K||paternel ; ancestral, national
+730|K||vaste, immense ; désert, dévasté
+738|K||laisser aller ; omettre, négliger
+752|K||également ; ensemble
+766|K||puissance, pouvoir
+768|K||content, satisfait (de)
+773|S||cité dans la glose DCC de multus
+774|K||jeter devant, opposer ; reprocher
+777|K||pousser, heurter ; inciter
+782|K||estimer, évaluer
+787|K||philosophie
+790|K||approcher, amener
+792|K||repos, calme
+795|K||désir, passion ; cupidité
+796|K|c1|choisir
+797|K|c1|nécessaire ; (subst.) proche, ami
+798|S||cité dans la glose DCC de citus
+803|K|c2|hors de, en dehors de
+810|K||plier, courber ; détourner ; fléchir
+811|K|c1|fantassin
+813|S||plērus- (DCC)
+815|K|c1|se précipiter ; s'écrouler
+816|K||lutte, combat, compétition
+817|K||être suspendu, pendre
+818|K|c1|la tête la première ; escarpé ; précipité
+820|K||remède
+821|K||placer, disposer, établir
+823|K||annoncer
+831|K||tendre ; lutter ; se hâter ; affirmer
+832|K||renvoyer ; relâcher
+833|K||mince, fin, ténu
+839|K|c1|cavalerie
+842|S||effundō (DCC)
+843|K|excutio|secouer, faire tomber
+846|S||doublon LASLA
+847|S||revertō (DCC)
+850|K||embuscade ; piège
+854|K||aspect, tenue ; manière d'être
+861|K|immo|bien plus ; au contraire
+864|K||sortie ; issue, fin
+866|K||rappeler ; raconter, dire
+868|K||opinion, croyance ; réputation
+869|K||porter jusqu'au bout ; supporter
+873|K|c2|culture ; soin ; mode de vie ; culte
+874|K||malheureux
+877|K||malgré soi, contre son gré
+878|K||magistrature ; magistrat
+879|K||pauvreté
+883|K||retirer, enlever ; dénigrer
+884|K||presser, menacer ; être imminent
+885|K||regarder attentivement ; considérer
+891|K|c1|emporter ; élever ; exalter
+892|K||éteindre ; anéantir
+893|K||écraser ; accabler ; surprendre
+898|K||fixer ; transpercer
+904|K||impie
+905|K||entrer dans ; commencer
+910|K||rude, âpre
+914|K|felicitas|bonheur, chance
+919|K||admettre, laisser entrer ; commettre
+922|K||troupeau ; troupe
+924|K|c1|militaire
+935|K||avertir, rappeler
+939|K||largement, au loin
+942|K|transfero|transporter, transférer
+944|K||désastre, défaite
+945|K||disposer, répartir
+948|K|c1|compter
+951|K||d'abord
+952|K||chêne ; force, solidité
+956|K||poison
+958|K||échapper à, fuir
+959|K||éveiller, exciter
+960|K|infestus|hostile ; menaçant
+961|K||naissance ; nation, peuple
+962|K||cupidité, avarice
+963|K||nuque, cou
+964|K||terrible, sinistre
+965|K||arriver, se produire
+966|K||farouche, fier
+967|K||ignorant (de)
+968|K||port
+969|K||radeau ; navire
+970|K||résister ; s'arrêter
+971|K||machine de guerre ; torture
+972|K||au-delà ; spontanément, de soi-même
+982|K||oublier
+984|K||séparation, différence ; moment critique, danger
+988|K||luxe, excès
+989|K||masse ; poids, effort
+993|K||charmer, plaire à
+994|K||trou, ouverture
+995|S||humus (DCC)
+996|K||envahir, attaquer
+997|K||assiéger ; occuper
+999|K|c2|vieillesse
+1001|K|c2|centurion
+1010|K|luctus|deuil, affliction
+1012|K||conseiller, persuader
+1014|K||immortel
+1018|K||silence
+1021|K||brûler ; consumer
+1023|K||reconnaître
+1026|K||éloquence
+1027|K|c1|petit, exigu, maigre
+1035|K||civil, de citoyen
+1036|K||vue, regard ; présence
+1038|K||herbe
+1039|S||nom propre (Hercule)
+1040|K||entraver, empêcher
+1041|K||préfet, commandant
+1042|K||lier, attacher
+1043|K||cou
+1044|K||ruine, perte, destruction
+1048|K||modéré, mesuré ; modeste
+1049|S||nimius (DCC)
+1051|K||noir (mat), sombre ; funeste
+1052|K||cesser, s'arrêter ; tarder
+1054|S||variante de epistula (DCC)
+1055|K||injuste ; inégal ; défavorable
+1056|K||nuage
+1058|K||occuper, tenir ; obtenir
+1059|K||peu à peu
+1061|K||traîner ; manier ; traiter
+1062|K|conspicio|apercevoir, remarquer
+1063|K||fraude, tromperie ; dommage
+1064|K||pendant ce temps, cependant
+1065|K||bord ; côte, rivage ; région
+1067|K|c1|proche, voisin ; (subst.) parent
+1068|K||roue ; char
+1069|K||modérer, tempérer ; s'abstenir
+1070|K||épais, serré ; fréquent
+1071|K|emitto|envoyer dehors, lancer ; laisser échapper
+1072|K||bas ; humble
+1073|K||surplomber ; menacer
+1074|K||ranger, disposer ; équiper ; instruire
+1076|K||calme, paisible
+1077|K||de combien ; (corrélatif) d'autant
+1079|K||attribuer, accorder
+1080|K||presser, pousser
+1086|K||sortir, s'en aller ; dépasser
+1087|K||ignorer
+1088|K||imiter
+1089|K||remarquable
+1090|K||odieux, haï
+1091|S||comparatif adverbial de posterus (DCC)
+1092|K||porter devant ; préférer
+1093|K||tourbillon ; sommet
+1094|K||en tout cas, assurément
+1096|K||avide
+1097|K||boire
+1098|K||outrage, affront
+1100|K|militia|service militaire ; guerre
+1101|K||célébrité ; noblesse
+1102|K|oceanus#noun|océan
+1104|S||cité dans la glose DCC de taceō
+1106|S||substantivé de bonus (DCC)
+1109|K||déployer ; expliquer
+1111|K||petit-fils ; neveu
+1112|K||progresser ; être utile
+1114|K||santé ; état de santé
+1116|K||revendiquer ; punir, venger
+1117|K||divin
+1118|K||incendier, enflammer
+1120|K||tour
+1121|K||colline
+1122|K||vide ; vain
+1124|K||chute, effondrement ; ruine
+1125|K||suffire ; fournir ; remplacer
+1127|K||tumulte, agitation
+1128|K|c2|mais
+1129|K||tour, alternance ; place, rôle
+1131|K||pensée, réflexion
+1132|K||consulat
+1133|S||substantivé de honestus (DCC)
+1134|K||s'avancer, marcher
+1135|K||otage
+1136|K||porter en avant ; produire, révéler
+1137|K||avoir honte ; faire honte
+1138|K||arrivée
+1139|K||dégager ; préparer ; expliquer
+1141|K||lent ; souple
+1142|K||demander, exiger
+1144|K||tourner ; agiter, remuer
+1145|K||frapper
+1146|K||obstacle ; (pl.) bagages
+1147|K||prodige ; monstre
+1148|K||récemment
+1150|K||voile ; tenture
+1151|K||bon marché ; vil, sans valeur
+1153|K||s'asseoir ; s'établir ; s'apaiser
+1155|K||jouer ; se jouer de
+1157|K|occultus|caché, secret
+1160|K||achever, accomplir
+1161|K||prévoir ; pourvoir à
+1163|K||terreur, effroi
+1164|K||or, cependant
+1165|K||clémence, douceur
+1168|K||ramener, reconduire
+1169|K||brigue ; ambition
+1171|K||fatiguer, épuiser ; tourmenter
+1172|K||incendie
+1173|K||enfermer, inclure
+1176|K|c2|prêt, disposé ; facile
+1178|K||accès, entrée
+1179|K||resserrer ; rassembler ; contracter
+1180|K||dompter, soumettre
+1182|K||manque, disette ; dénuement
+1183|K|c1|attentif, tendu
+1186|K||orateur ; porte-parole
+1188|K|c1|sot, insensé
+1189|K||aborder ; attaquer ; entreprendre
+1190|K||étroit, resserré
+1191|K|c2|articulation ; (pl.) membres
+1193|K||embrasser, entourer ; comprendre
+1194|K||faire descendre, abaisser
+1196|K||fortement ; courageusement
+1197|K||père, géniteur
+1198|K||immense
+1199|K||obscur, sombre
+1200|K||achever, accomplir
+1202|K||supporter, endurer
+1203|K||chaleur ; bouillonnement ; marée
+1204|K||hauteur ; profondeur
+1206|K||dent
+1207|K||fixer ; destiner, décider
+1208|K||acheter
+1209|K||froid
+1211|K||pardonner
+1212|K||libérer
+1213|K|c1|confier ; ordonner
+1214|K||menaces
+1215|K||flèche
+1216|K||couper
+1218|K||ensemble, en même temps
+1219|K||assemblée ; harangue
+1220|K||cruel
+1221|K||garde, surveillance ; prison
+1223|K||livrer ; consacrer
+1224|K||chasser, expulser
+1225|K||fureur, cruauté
+1226|K||consolation, réconfort
+1227|K||inquiet, agité
+1228|K||soudain, subit
+1229|K|harena|sable ; arène
+1231|K||concevoir ; recevoir, saisir
+1232|K||sang (versé)
+1233|K||limiter ; finir, achever
+1235|K|umerus|épaule
+1236|S||substantivé de medius (DCC)
+1238|K||esclavage, servitude
+1239|K||taureau
+1240|K||aider
+1241|K||haut ; profondément
+1242|K|armatus#adj|armé
+1243|K||détourner, écarter
+1245|K||doux, tendre ; clément
+1247|K||rocher, falaise
+1248|K||trembler
+1250|K||égaler, rendre égal
+1252|K||déposer ; renoncer à
+1253|K||surprendre, saisir
+1254|K||désir, regret
+1255|K||sortir, s'échapper ; devenir
+1256|K|c2|médecin
+1257|K|c1|s'appuyer ; s'efforcer
+1258|K||paternel
+1259|K||rameau, branche
+1260|K||spectacle
+1261|K||sommet ; total, somme ; l'essentiel
+1262|K|c1|tertre ; tombeau
+1263|K||rouler ; méditer
+1264|K||si seulement !, plaise à Dieu que
+1265|K||assidu, constant
+1266|K|bracchium|bras
+1269|K||conscience ; complicité
+1270|K||jeter à bas, abattre
+1271|K||extérieur ; étranger
+1272|K|furo|être en fureur, délirer
+1273|K|c1|lever, soulever ; alléger
+1274|K|ludus|jeu ; école
+1275|K||accabler ; ensevelir
+1276|K||occasion
+1278|K||étendre ; abattre, terrasser
+1280|K||entourer
+1281|K||épais, dense
+1282|K||puiser ; épuiser
+1283|K||hérissé ; affreux
+1284|K||sain et sauf
+1285|K||indice ; dénonciation
+1286|S||plērus- (DCC)
+1287|K|c2|position ; état, situation
+1288|K||tout entier ; (pl.) tous ensemble
+1289|K||arbitrage ; jugement ; libre choix
+1290|K||foudre
+1293|K||passer devant ; passer sous silence
+1294|K||régner
+1295|K||soudain, tout à coup
+1296|K|sperno|écarter ; mépriser
+1297|K||renflement ; lit, couche
+1299|K||tromper
+1301|K||exposer ; expliquer
+1302|K||action honteuse, infamie
+1303|K||beau
+1305|K||agréable
+1306|K||lion
+1308|K||est-ce que… ? (question)
+1309|K||pont
+1310|K||posséder
+1311|K||son, bruit
+1312|K||sale ; vil
+1313|K||placer sous ; soumettre
+1315|K||aller voir, visiter
+1316|S||substantivé de altus (DCC)
+1317|K||prison
+1319|K||couronne
+1320|K|c1|voici ! voilà !
+1321|K||hélas !
+1322|K|monstro|montrer
+1323|K||marque, signe
+1324|K||être à la tête de
+1325|K||assurément ; soit
+1326|K||vivant
+1327|K||couvrir entièrement
+1328|K||saisir, s'emparer de ; blâmer
+1329|K||dresser, élever ; relever
+1330|K||palais royal
+1332|K||trente
+1337|K||ce qui est permis (par les dieux)
+1338|K|c1|porte (à deux battants)
+1339|K||malhonnête ; effronté
+1340|K||laisser, quitter
+1342|K||qui va au-devant ; exposé
+1343|K||faire paître ; nourrir
+1344|K||promettre
+1346|K||solitude ; lieu désert
+1348|K|crinis|cheveu, chevelure
+1349|K||festin, banquet
+1350|K||désirer ; réclamer
+1351|K||faîte, sommet
+1352|K||jumeau ; double
+1353|K||grand ; âgé
+1354|K||parfois
+1355|K||opposer
+1356|K|c1|marais
+1357|K||frapper
+1358|K||poursuivre
+1359|K||écarter, éloigner
+1361|K||sédition, révolte
+1362|K||réserve, renfort ; secours
+1363|K||indulgence ; pardon ; permission
+1364|K||amplement
+1365|K|antea|auparavant
+1366|K|apertus#adj|ouvert ; découvert
+1367|K|c1|captif, prisonnier
+1368|K||enfin ; seulement
+1369|K||fidèle, sûr
+1370|K||inconvénient, désavantage
+1371|K||introduire ; amener ; induire
+1372|K||qui se souvient
+1373|K||étonnant, merveilleux
+1374|K||nocturne
+1375|K||çà et là, partout
+1376|K||rumeur, bruit public
+1377|K|c2|défilé ; pâturage boisé
+1379|K||orgueil
+1381|K|c3|vers (de poésie) ; ligne
+1384|K||audace
+1385|K||grand-père ; aïeul
+1387|K||chaque jour
+1389|K||dépouiller, ôter
+1392|K||patience, endurance
+1393|K||s'avancer
+1395|K||être en fureur, sévir
+1396|K||sauf, en bonne santé
+1398|K||tyran ; souverain
+1399|K||retranchement, palissade
+1400|K||deux fois
+1402|K||ensanglanté
+1403|K||affermir ; affirmer
+1404|K|lacus|lac ; bassin
+1405|K||gras ; épais
+1406|K||secouer, ébranler
+1407|K||agité, inquiet ; alarmant
+1408|K||triomphe
+1409|K||veine
+1410|K||été
+1411|K||chant
+1412|K||durcir ; endurer, durer
+1413|K||élever ; exalter
+1414|K|frigidus|froid
+1415|K||intervalle
+1416|K||lit
+1417|K|lenis|doux
+1418|K||meurtre, mort violente
+1420|K||jeter en avant ; rejeter
+1421|K||tranquille, calme
+1422|K||cinq
+1423|K||refuser
+1424|K||dépouille ; butin
+1425|K||complice ; qui a conscience de
+1428|K||pluie, averse
+1429|K||jeunesse
+1430|K||volontiers
+1431|K||placer ; louer, donner à bail
+1433|K|palam|ouvertement, publiquement
+1434|K||faire avancer ; prolonger ; produire
+1435|K||retirer ; soustraire
+1436|K||si souvent, tant de fois
+1437|K||gué ; eau
+1438|K||coup (de fouet) ; fouet
+1439|K|castellum|fortin, redoute
+1440|K|c2|autour de
+1441|K||joindre, unir
+1442|K||confiance
+1443|K||gémissement
+1444|K||indigne
+1445|K||revêtir, mettre (un vêtement)
+1447|K|maiestas|majesté, grandeur
+1448|K||envoyer en avant
+1449|K||pur
+1451|K|secretus#adj|séparé, à l'écart ; secret
+1452|K||craintif
+1453|K||s'agiter ; trembler
+1454|K||bas prix ; bassesse
+1455|K||arc
+1456|K||encercler ; circonvenir
+1457|K||mettre en mouvement ; émouvoir
+1459|K||gémir
+1460|K||lancer contre ; laisser entrer
+1461|K||affranchi
+1462|K||licence, liberté
+1463|K||mois
+1464|K|c1|heurter ; offenser ; rencontrer
+1465|K|c1|étendre, tendre
+1466|K||pourquoi pas ?
+1467|K||superflu, inutile
+1468|K||chercher à atteindre, convoiter ; approcher
+1469|K||argument, preuve ; sujet
+1470|K||remplir ; compléter
+1471|K||saisir ; comprendre
+1472|K||affermir ; confirmer
+1473|K||cruauté
+1474|K||dégagé ; (soldat) sans bagages
+1475|K||brillant ; illustre
+1476|K||fortification
+1477|K||penché en avant ; enclin
+1478|K|c1|brut, grossier ; inexpérimenté
+1479|K||esclavage ; les esclaves
+1480|K||trois fois
+1481|K||prendre à témoin ; attester
+1482|K||entrailles, viscères
+1483|K||âpre, amer ; cruel
+1487|K||doigt
+1488|K||presser, exprimer
+1489|K||faculté, possibilité ; (pl.) ressources
+1490|K||serviteur, aide
+1491|K||la haute mer
+1492|K|c1|s'emparer de
+1494|K||quatrième
+1495|K||sec
+1496|K||souche ; lignée
+1497|K||aussitôt après ; souvent
+1498|K||chambre ; lit nuptial
+1499|K||se trouver, séjourner ; s'occuper de
+1500|K|attollo|lever, élever
+1501|K||cueillir ; arracher ; critiquer
+1502|K||contenir, réprimer
+1504|K||poursuivre jusqu'au bout ; exécuter
+1505|K||pleurs, larmes
+1506|K||inactif, inerte ; malhabile
+1507|K||jeter dans ou sur ; inspirer
+1508|K|manifestus|manifeste, évident ; pris sur le fait
+1509|K||pitié, compassion
+1510|K||naturel
+1511|K|nempe|assurément, bien sûr
+1512|K||neige
+1513|K||feindre ; imiter
+1514|K||planche ; tablette ; tableau
+1515|K||tambourin
+1516|K||ventre
+1517|K||secouer ; tourmenter
+1518|K||se réunir ; s'unir
+1519|K|comitor|accompagner
+1521|K|c2|crainte, effroi
+1522|K||et que… ne… pas ; ni
+1523|K||montrer, étaler ; faire valoir
+1524|K||projet, dessein ; sujet
+1525|K||rétablir ; restituer
+1526|K||en arrière
+1527|K||soumettre ; pousser
+1528|K||vivement, avec force
+1529|K||action ; procès ; discours
+1530|K|c2|discuter, exposer
+1531|K|equidem|assurément, pour ma part
+1532|K||exilé
+1533|K||plonger, immerger
+1536|K||partout
+1537|K||veille ; garde de nuit
+1538|K||violer, outrager
+1539|K||cheveu, chevelure
+1540|K||ravitaillement ; convoi
+1541|K||enrôler ; rédiger
+1542|K||continu, ininterrompu
+1543|K||se hâter
+1544|K||joie
+1545|K|lucus|bois sacré
+1546|K||salaire, récompense
+1547|K||fortification ; protection
+1549|K|c1|profondément ; entièrement
+1551|K||particulier ; principal
+1552|K||qui donc ?
+1553|K||replacer ; déposer
+1554|K|c1|solide ; entier
+1555|K||désirer ardemment
+1556|K||fermeté, constance
+1557|K||décret, décision
+1560|K|c2|achevé, parfait
+1561|K||ruine, fléau
+1562|K||persuader
+1563|K||scrupule ; religion
+1564|K||d'autant ; tant
+1565|K||vendre
+1566|K||accusateur
+1568|K||armer
+1569|K|c2|environ, aux alentours
+1570|K||exciter, soulever
+1571|K||jeter ensemble ; conjecturer
+1573|K||étendre
+1574|K||invaincu, invincible
+1575|K|neglego|négliger
+1576|K||origine
+1577|K||persévérer
+1578|S||doublon LASLA
+1579|K||tardif
+1580|K||ajouter, joindre
+1581|K|adulescens#noun|jeune homme
+1582|S||cité dans la glose DCC de amō
+1583|K||escarpé, élevé ; difficile
+1584|K||secouer, ébranler
+1585|K||curie (lieu du sénat)
+1586|K||briller, étinceler
+1587|K||être dans
+1588|K||fortifier ; protéger
+1589|K||navire, embarcation
+1590|K||charger ; accabler
+1591|K||fléau ; peste
+1592|K|c2|philosophe
+1593|K||regarder au loin ; prévoir
+1594|K||il importe
+1595|K||lent, paresseux
+1596|K||association, alliance ; société
+1597|K|summitto|soumettre ; abaisser
+1598|K||terrasse, levée de terre
+1599|K||vue, regard ; aspect
+1600|K||s'en aller, se retirer ; mourir
+1601|K||remplir ; assouvir
+1602|K||énorme ; monstrueux
+1603|K||vain, inutile ; nul
+1604|K||justice
+1606|K||paume ; palme
+1607|K||coupe
+1608|K||rapide
+1611|K||monter ; succéder ; réussir
+1612|K||cacher
+1613|K||tenir à l'écart ; s'abstenir
+1614|S||cité dans la glose DCC de alius
+1615|K||étroitesse ; (pl.) défilé ; difficultés
+1616|K||faire venir, mander
+1619|K||habiter
+1620|K||lance, javelot
+1621|K||quartiers d'hiver
+1622|K||apte, propre à
+1623|K||obtenir
+1624|K||magnifique, grandiose
+1625|K||tremblant, peureux
+1626|K||pénates (dieux du foyer)
+1627|K||poupe ; navire
+1628|S||sapiēns (DCC)
+1629|K||six
+1630|K||soif
+1631|K||borne, limite
+1632|K||vingt
+1633|K||précéder ; surpasser
+1634|K||pire, inférieur
+1635|K|doctus#adj|savant, instruit
+1636|K||être favorable à
+1637|K||ennemi, hostile
+1638|K||porter dans, jeter sur ; imposer
+1639|K||insigne, marque distinctive
+1640|K||envier ; refuser
+1641|K||méditer, réfléchir ; s'exercer
+1642|K||emprunté ; mutuel, réciproque
+1643|K||nommer
+1644|K||rame
+1646|K|c1|semer, planter
+1647|K||entasser ; construire ; machiner
+1648|K||vallée
+1649|K||venger ; se venger de
+1650|K||aile
+1651|K||toucher ; atteindre
+1652|K||contraire, opposé
+1653|K|firmus|ferme, solide
+1654|K||poursuivre, suivre
+1655|K||question, recherche ; enquête
+1657|K||reine
+1658|K||sept
+1659|S||substantivé de summus (cf. summa)
+1660|K||tristesse
+1661|K||écarter, repousser ; enfermer
+1662|K||essieu ; axe ; pôle
+1663|K||rapidité
+1664|K||dépasser, saillir ; se distinguer
+1665|K||épée
+1666|K|c1|tomber de ; échapper
+1667|K||chauffer ; choyer, favoriser
+1669|K||mort
+1670|S||mereō (DCC)
+1671|K||mettre en mouvement ; entreprendre
+1672|K|nocens|nuisible ; coupable
+1673|K||par conséquent
+1674|K||pousser, frapper, battre
+1675|K||avoir du goût ; être sage
+1676|K||vérité
+1677|K||vigne
+1678|K||accuser
+1679|K||atroce, cruel
+1680|K||conjuration
+1681|K||décision (du sénat) ; décret
+1682|K||être indulgent ; s'adonner à
+1684|K||libéral, généreux ; digne d'un homme libre
+1685|K||briller, luire
+1686|K||vin pur
+1687|K||marin
+1689|K||descendance, lignée
+1690|K|prosperus|favorable, heureux
+1691|K|semen|semence ; race
+1692|K|c1|serpent
+1693|K||mais si
+1694|K|solitus#adj|habituel, ordinaire
+1695|K||inquiétude, souci
+1697|K|c1|artiste, artisan
+1698|K||désastre, fléau
+1699|K|c1|amasser, entasser
+1700|K||reddition, capitulation
+1701|K||fou, insensé
+1702|K||discorde
+1703|K||distinguer, séparer
+1704|K||encore maintenant
+1705|K||issue, résultat ; événement
+1706|K||renverser
+1707|K||glacé
+1708|K||genou
+1709|K||se pencher sur ; s'appliquer à
+1710|K||provoquer, harceler
+1712|K||lier ; engager
+1714|K||admirer ; s'étonner
+1716|K||portrait, image
+1717|K||faire irruption, éclater
+1718|K||impunément
+1719|K|c1|tour à tour ; mutuellement
+1720|K|c1|mânes (âmes des morts)
+1721|K||n'importe qui, n'importe quoi
+1722|K||que… ne… pas (empêchement)
+1723|K||rechercher ; réclamer
+1724|K||déchirer, fendre
+1725|K|c1|suppliant
+1726|K|suspectus#adj|suspect
+1727|K||atteindre, obtenir
+1728|S||aedēs (DCC)
+1729|K||remarquer ; sévir contre
+1730|K||montrer ; accuser
+1732|K||chaleur
+1733|K||chaîne
+1734|K||retenir, arrêter
+1735|K||ôter, retirer ; exempter
+1736|K||sortir, surgir ; exister
+1737|K||de fête
+1738|K||fruits de la terre, récolte
+1739|S||cité dans la glose DCC de illīc
+1741|K||jeunesse
+1742|K||gauche
+1743|K|matrimonium|mariage
+1745|K||déclarer ouvertement ; professer
+1747|K||des deux côtés
+1748|S||substantivé de aequus (DCC)
+1749|K||ah !
+1750|K||atteindre ; obtenir
+1751|K|attonitus#adj|frappé de stupeur
+1752|K|c1|avantage, intérêt
+1753|K||accourir ; s'affronter
+1754|K||se fier à, avoir confiance
+1755|K||avec soin
+1756|K||jeter dehors, expulser
+1757|K||bien que, même si
+1758|K||se hérisser ; frissonner, redouter
+1759|K||incroyable
+1761|K||peur, effroi
+1762|K||plainte
+1763|K||guérir
+1764|K||sécurité ; insouciance
+1766|K||gauche ; défavorable, sinistre
+1767|K||rapide
+1769|K||client, protégé
+1770|K||de la maison, domestique ; national
+1771|K|c1|de la famille ; familier, intime
+1773|K||fossé
+1774|K||liquide, humeur
+1775|K||inexpérimenté
+1776|K||machine
+1777|K||muet
+1778|K||pôle ; ciel
+1779|K||guide, chef ; pilote
+1780|K||repousser
+1781|S||substantivé de sēcrētus
+1782|K||sénateur
+1783|K||image, statue ; fantôme
+1784|K||fortement, violemment
+1785|K||vert ; vigoureux
+1786|K||emmener, enlever
+1787|K||autrement ; d'ailleurs
+1788|K|c1|anxieux, inquiet
+1789|K||chercher à prendre ; guetter
+1790|K||dîner (repas principal)
+1791|K||faire le tour de ; encercler
+1792|K||désireux ; avide
+1793|K||montrer ; démontrer
+1794|K||foyer
+1795|K||force ; courage
+1798|K||bête de somme
+1799|K||se réjouir
+1800|K||relâcher ; élargir
+1801|K||longueur ; durée
+1802|S||substantivé de malus (DCC)
+1803|K||diminuer
+1804|S||doublon LASLA
+1805|K||observer ; respecter
+1806|K||se repentir (impers. : paenitet mē)
+1807|S||posterus (DCC)
+1808|K||tordu ; mauvais, dépravé
+1809|K||combien de temps ; aussi longtemps que
+1810|K|quot|combien (de)
+1811|K||moisson ; champ cultivé
+1812|S||substantivé de ultimus (DCC)
+1813|K||vengeance
+1814|K||cacher, éloigner
+1815|K||rassembler ; prendre à louage
+1816|K||regarder d'en haut ; mépriser
+1817|K||dissimuler
+1819|K||gorge ; défilé
+1820|K||lourdement ; gravement, fortement
+1821|K|c2|petit enfant
+1822|K||néanmoins
+1823|K|c1|oncle paternel
+1824|K||possession
+1825|K||assurément
+1826|K||ramener ; réduire
+1827|S||reliquus (DCC)
+1828|K|c1|le long de ; selon ; après
+1829|K||témérité ; hasard
+1830|K|c1|aller, marcher
+1831|K||vénérer
+1832|K||maison de campagne, villa
+1833|K||unique, seul
+1834|S||substantivé de ūnus (DCC)
+1835|K||appeler, convoquer
+1836|K||réunion, assemblée
+1837|K||hésiter, tarder
+1838|K||chasser, repousser
+1839|K||aligner ; diriger
+1840|K||innocent, inoffensif
+1841|K||fou, insensé
+1842|K|latitudo|largeur
+1843|K|c2|luxe, débauche
+1844|K||mettre à la tête de
+1845|K||prudent, sage ; avisé
+1846|K||prévoyance, sagesse
+1848|K||racine
+1849|K||se taire
+1850|K||solde ; tribut
+1851|K||être stupéfait
+1852|K||écarter, éloigner
+1853|K|c2|soupçon
+1854|K|theatrum|théâtre
+1855|K|c1|errer
+1856|K||ravager, dévaster
+1857|K|ambo|tous les deux
+1858|K|concilium|assemblée ; réunion
+1859|K||s'habituer ; habituer
+1860|K||séparer, écarter
+1861|K||être éloigné ; différer
+1862|K||frein, mors
+1863|S||participe futur de sum (DCC)
+1864|K||activité, zèle
+1865|K||hostile, irrité
+1866|K||ne pas pouvoir
+1867|K||accompagner ; poursuivre
+1868|K||poussière
+1869|K||agiter, inquiéter ; solliciter
+1870|K||poste, station
+1871|K||faire passer, traverser ; transpercer
+1872|K||quartier, bourg
+1873|K||antre, caverne
+1874|K|belua|bête, monstre
+1875|K||combattre
+1876|K||faire sortir, appeler ; évoquer
+1877|K|funis|corde
+1878|K||jardin
+1880|K||s'indigner
+1881|K|intactus|intact
+1882|K||mandat, ordre
+1883|K|miseria|misère, malheur
+1884|K||présage
+1885|K||entièrement, tout à fait
+1886|K||baiser
+1887|K||berger
+1888|K||voir à travers ; examiner
+1889|K||bûcher funèbre
+1890|K||sceptre
+1892|K||simple
+1893|K||délié, libre
+1894|K||mettre sous ; substituer
+1895|K||printemps
+1896|K||jeter, rejeter
+1897|K||aider ; administrer
+1898|K||flatterie
+1899|K||courbe
+1900|K||dixième
+1901|K||désespérer
+1902|K||s'acquitter de
+1903|S||substantivé de futūrus (sum, DCC)
+1904|K||impuissant ; sans retenue
+1905|K||faire irruption
+1906|K||couler, se répandre
+1907|K|c1|plus petit, moindre
+1908|K||aller au-devant ; mourir ; parcourir
+1909|K||punir
+1910|K||rester ; résister
+1911|K||placer ; arrêter
+1912|K||élevé, sublime
+1913|K||tutelle, protection
+1915|K||regarder autour
+1917|K||convenable ; beau
+1918|K||descendre en courant ; parcourir
+1919|K||manquer de, avoir besoin de
+1920|K|c1|irriter, exciter
+1921|K|momentum|mouvement ; moment ; importance
+1922|K||monument ; souvenir
+1923|K||tuer
+1924|K||en vain
+1925|K||de neige, blanc comme neige
+1926|K||odeur
+1927|K||attendre
+1928|K||opportun, favorable
+1929|K|c1|étendre, déployer
+1930|K||publiquement, officiellement
+1931|K||grotte, caverne
+1932|K||serrer ; dégainer ; effleurer
+1934|K||embrasser, étreindre
+1935|K||s'habituer
+1936|S||substantivé de contrārius
+1937|K||s'acquitter de ; mourir
+1938|K||difficulté
+1939|K||mettre en pièces ; piller
+1940|K||remarquable, exceptionnel
+1941|K|furtum|vol, larcin
+1942|K||habitant
+1943|K||faire du bruit ; réprimander
+1944|K||périr, disparaître
+1945|K||las, fatigué
+1946|K||laurier
+1947|K||modération, retenue
+1948|K||marquer, noter ; flétrir
+1949|K||huit
+1950|K|patiens|endurant, patient
+1951|K||apaiser
+1952|K||précieux, coûteux
+1954|K||correctement, bien
+1955|K||libre volonté (suā sponte : de son plein gré)
+1956|K||tente
+1957|K||faire passer ; transmettre
+1958|K||troublé, agité
+1959|K||refuser
+1960|K||enlever, ôter
+1961|K||prendre, adopter
+1962|K||caressant, flatteur
+1963|K||chœur
+1964|K||contenir, réprimer
+1965|K||garder, surveiller
+1966|K||abandonner
+1967|K||vider, épuiser
+1968|K|c2|portée, petits ; fruit
+1969|K||inégal
+1970|K||lancer, pousser ; exciter
+1971|K||interrompre
+1972|K||est-ce que… ne… pas ? (réponse oui attendue)
+1973|K||équiper ; orner
+1974|K||saisir ; percevoir
+1975|K||cinquième
+1976|K||écueil, rocher
+1977|K|c1|situé, placé
+1978|K||mouiller, teindre
+1979|K||poutre
+1980|K||faire passer, transporter
+1981|K||gonflé, enflé
+1982|K||violent, véhément
+1983|K||ancien, vieux
+1985|K|ardens|ardent, brûlant
+1986|K|armentum|gros bétail, troupeau
+1987|K|c1|serré, étroit
+1988|K||chanter
+1989|K||couche, lit ; repaire
+1990|K||défection ; défaillance
+1991|K||ôter, retrancher
+1992|K||faveur
+1993|K||de fer
+1995|K||joue
+1996|K||pauvre, démuni
+1997|K||légèrement
+1998|K||mûr
+1999|K||avoir pitié
+2000|K||mobile ; changeant
+2001|K||belle-mère (seconde épouse du père)
+2002|K||repentir
+2003|K||ouvrir ; révéler
+2004|K|paelex|concubine, rivale
+2005|K||détruire, anéantir
+2006|K||paresseux, lent
+2007|K||secourir
+2008|K|trecenti|trois cents
+2009|S||ac (DCC)
+2010|S||adversus (DCC)
+2011|K|c2|adultère, amant
+2012|K||à deux têtes ; incertain, douteux
+2013|K||colonie
+2014|K||transcrire ; décrire
+2015|K||éléphant
+2016|K||entendre distinctement ; exaucer
+2017|K||explorer, examiner
+2018|K||trompeur
+2019|K|flagro|brûler, être enflammé
+2020|K||courir contre ; encourir
+2021|K||inutile ; nuisible
+2022|K||maternel
+2023|K||naviguer
+2024|K||méchanceté ; paresse
+2025|K|obsequium|complaisance, soumission
+2026|K||siège, blocus
+2027|K||dangereux
+2028|K||gage
+2029|K||surtout
+2030|K||préparer
+2031|K|profugio|s'enfuir
+2032|K||pouvoir
+2033|K|c1|bruit, fracas
+2034|K||farouche, sauvage
+2035|K||blesser
+2036|K||témoin ; arbitre
+2037|K||creux
+2038|K||répandre autour ; entourer
+2039|K||épaisseur
+2040|K|deliciae|délices
+2041|K||soin, attention
+2043|K|discutio|fracasser ; dissiper
+2044|K||différent, dissemblable
+2045|K|duodecim|douze
+2046|K|fremitus|grondement, frémissement
+2047|K||bourgeon ; pierre précieuse
+2048|K||faible, malade
+2049|K||cachette, retraite
+2050|K||plume ; aile
+2051|K||expérimenté, habile
+2052|K||fruit
+2054|K||rayon ; baguette
+2055|K|sarcina|bagage, fardeau
+2056|S||doublon LASLA
+2057|S||doublon LASLA (homographe de suspīciō)
+2058|K||lentement
+2059|K||au hasard ; à la légère
+2060|K||au-delà de, à travers
+2061|K||rompre, briser
+2062|K||pousser ; contraindre
+2063|K||abattre ; accabler
+2064|K||bleu, azuré
+2065|K||saisir ; entreprendre
+2066|K||dîner
+2067|K|c1|rassembler ; contraindre
+2068|K|c1|accord, consentement
+2070|K|heres|héritier
+2072|K||indompté
+2073|K||déchirer, mettre en pièces
+2074|K||liquide ; limpide
+2075|K||abominable, impie
+2076|K||quelque, plus d'un
+2077|K||se marier (pour une femme)
+2078|K||abattre, frapper ; bouleverser
+2079|K||pourpre
+2080|K||partout où
+2081|K||s'enfuir ; éviter
+2082|K||réponse
+2083|K||sévérité
+2084|K||beau-père (père du conjoint)
+2085|K||stade
+2086|K||suspendre
+2087|K||dégoût, ennui
+2088|K||trompette
+2089|K|c2|vue ; vision
+2090|K||détacher ; acquitter ; achever
+2091|K||édifice, bâtiment
+2092|K||attacher, lier
+2093|K||ambigu, douteux
+2094|S||doublon LASLA
+2095|K|complures|plusieurs, un assez grand nombre
+2096|K||bien ordonné ; composé
+2097|K|crus|jambe
+2098|K||discuter
+2099|K||rougir
+2100|K||en effet
+2102|K|formo|former, façonner
+2103|K||pilote, timonier ; gouverneur
+2104|K||imprimer, presser sur
+2105|K||innocence
+2106|K|c2|insérer, introduire
+2108|K||riche
+2109|K||affliction, chagrin
+2110|K||mentir
+2111|K||mettre à nu
+2112|K||pénétrer
+2113|K||troubler, bouleverser
+2114|K||promesse
+2115|K||proclamer, annoncer
+2117|K|c1|rassasier
+2118|K||blessé
+2119|K||marquer ; sceller
+2120|K|c2|situation, position
+2121|K||stérile
+2123|K||ajuster, adapter
+2124|K||concorde, harmonie
+2125|K||conserver, sauver
+2126|K||disperser
+2127|K||distribuer
+2128|K||pauvreté, indigence
+2129|K|eiusmodi|de cette sorte
+2131|K||gendre
+2132|K||faible
+2133|K||dépenser, consacrer
+2134|K||mauvaise réputation, infamie
+2135|K||gain, profit

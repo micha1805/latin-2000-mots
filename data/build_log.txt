@@ -1,0 +1,830 @@
+  videō: confirmé : Wiktionnaire, Lewis & Short
+  faciō: confirmé : Wiktionnaire, Lewis & Short
+  alius: confirmé : Wiktionnaire, Lewis & Short
+  habeō: confirmé : Wiktionnaire, Lewis & Short
+  animus: confirmé : Wiktionnaire, Lewis & Short
+  veniō: confirmé : Wiktionnaire, Lewis & Short
+  etiam: confirmé : Wiktionnaire, Lewis & Short
+  aliquis: confirmé : Wiktionnaire, Lewis & Short
+  iubeō: confirmé : Wiktionnaire, Lewis & Short
+  superus: confirmé : Wiktionnaire, Lewis & Short
+  teneō: confirmé : Wiktionnaire, Lewis & Short
+  accipiō: confirmé : Wiktionnaire, Lewis & Short
+  populus: confirmé : Wiktionnaire, Lewis & Short
+  capiō: confirmé : Wiktionnaire, Lewis & Short
+  fortūna: confirmé : Wiktionnaire, Lewis & Short
+  timeō: confirmé : Wiktionnaire, Lewis & Short
+  dēbeō: confirmé : Wiktionnaire, Lewis & Short
+  medius: confirmé : Wiktionnaire, Lewis & Short
+  audiō: confirmé : Wiktionnaire, Lewis & Short
+  referō: confirmé : Wiktionnaire, Lewis & Short
+  fugiō: confirmé : Wiktionnaire, Lewis & Short
+  nātūra: confirmé : Wiktionnaire, Lewis & Short
+  beneficium: confirmé : Wiktionnaire, Lewis & Short
+  patior: confirmé : Wiktionnaire, Lewis & Short
+  moveō: confirmé : Wiktionnaire, Lewis & Short
+  amīcus: confirmé : Wiktionnaire, Lewis & Short
+  imperium: confirmé : Wiktionnaire, Lewis & Short
+  oculus: confirmé : Wiktionnaire, Lewis & Short
+  cōnsilium: confirmé : Wiktionnaire, Lewis & Short
+  iaceō: confirmé : Wiktionnaire, Lewis & Short
+  dominus: confirmé : Wiktionnaire, Lewis & Short
+  soleō: confirmé : Wiktionnaire, Lewis & Short
+  morior: confirmé : Wiktionnaire, Lewis & Short
+  ratiō: confirmé : Wiktionnaire, Lewis & Short
+  perīculum: confirmé : Wiktionnaire, Lewis & Short
+  exercitus: confirmé : Wiktionnaire, Lewis & Short
+  pereō: confirmé : Wiktionnaire, Lewis & Short
+  audeō: confirmé : Wiktionnaire, Lewis & Short
+  rapiō: confirmé : Wiktionnaire, Lewis & Short
+  iuvenis: confirmé : Wiktionnaire, Lewis & Short
+  placeō: confirmé : Wiktionnaire, Lewis & Short
+  redeō: confirmé : Wiktionnaire, Lewis & Short
+  sentiō: confirmé : Wiktionnaire, Lewis & Short
+  igitur: confirmé : Wiktionnaire, Lewis & Short
+  inveniō: confirmé : Wiktionnaire, Lewis & Short
+  recipiō: confirmé : Wiktionnaire, Lewis & Short
+  vitium: confirmé : Wiktionnaire, Lewis & Short
+  senātus: confirmé : Wiktionnaire, Lewis & Short
+  cōpia: confirmé : Wiktionnaire, Lewis & Short
+  numerus: confirmé : Wiktionnaire, Lewis & Short
+  patria: confirmé : Wiktionnaire, Lewis & Short
+  cīvitās: confirmé : Wiktionnaire, Lewis & Short
+  proelium: confirmé : Wiktionnaire, Lewis & Short
+  ēripiō: confirmé : Wiktionnaire, Lewis & Short
+  lacrima: confirmé : Wiktionnaire, Lewis & Short
+  hūmānus: confirmé : Wiktionnaire, Lewis & Short
+  maneō: confirmé : Wiktionnaire, Lewis & Short
+  glōria: confirmé : Wiktionnaire, Lewis & Short
+  aliēnus: confirmé : Wiktionnaire, Lewis & Short
+  taceō: confirmé : Wiktionnaire, Lewis & Short
+  legiō: confirmé : Wiktionnaire, Lewis & Short
+  socius: confirmé : Wiktionnaire, Lewis & Short
+  grātia: confirmé : Wiktionnaire, Lewis & Short
+  iniūria: confirmé : Wiktionnaire, Lewis & Short
+  extrēmus: confirmé : Wiktionnaire, Lewis & Short
+  ingenium: confirmé : Wiktionnaire, Lewis & Short
+  doceō: confirmé : Wiktionnaire, Lewis & Short
+  excipiō: confirmé : Wiktionnaire, Lewis & Short
+  gaudeō: confirmé : Wiktionnaire, Lewis & Short
+  beātus: confirmé : Wiktionnaire, Lewis & Short
+  perveniō: confirmé : Wiktionnaire, Lewis & Short
+  incipiō: confirmé : Wiktionnaire, Lewis & Short
+  similis: confirmé : Wiktionnaire, Lewis & Short
+  impetus: confirmé : Wiktionnaire, Lewis & Short
+  misceō: confirmé : Wiktionnaire, Lewis & Short
+  spatium: confirmé : Wiktionnaire, Lewis & Short
+  īnferus: confirmé : Wiktionnaire, Lewis & Short
+  metuō: confirmé : Wiktionnaire, Lewis & Short
+  trānseō: confirmé : Wiktionnaire, Lewis & Short
+  ultimus: confirmé : Wiktionnaire, Lewis & Short
+  impōnō: confirmé : Wiktionnaire, Lewis & Short
+  aciēs: confirmé : Wiktionnaire, Lewis & Short
+  cupiō: confirmé : Wiktionnaire, Lewis & Short
+  compōnō: confirmé : Wiktionnaire, Lewis & Short
+  studium: confirmé : Wiktionnaire, Lewis & Short
+  facilis: confirmé : Wiktionnaire, Lewis & Short
+  sapiēns: confirmé : Wiktionnaire, Lewis & Short
+  nōbilis: confirmé : Wiktionnaire, Lewis & Short
+  lēgātus: confirmé : Wiktionnaire, Lewis & Short
+  occupō: confirmé : Wiktionnaire, Lewis & Short
+  faciēs: confirmé : Wiktionnaire, Lewis & Short
+  aspiciō: confirmé : Wiktionnaire, Lewis & Short
+  anima: confirmé : Wiktionnaire, Lewis & Short
+  exigō: confirmé : Wiktionnaire, Lewis & Short
+  fēmina: confirmé : Wiktionnaire, Lewis & Short
+  nimius: confirmé : Wiktionnaire, Lewis & Short
+  sedeō: confirmé : Wiktionnaire
+  singulī: confirmé : Lewis & Short
+  noceō: confirmé : Wiktionnaire, Lewis & Short
+  quoniam: confirmé : Wiktionnaire, Lewis & Short
+  intellegō: confirmé : Wiktionnaire, Lewis & Short
+  afferō: confirmé : Wiktionnaire, Lewis & Short
+  cōgitō: confirmé : Wiktionnaire, Lewis & Short
+  pūblicus: confirmé : Wiktionnaire, Lewis & Short
+  dubitō: confirmé : Wiktionnaire, Lewis & Short
+  odium: confirmé : Wiktionnaire, Lewis & Short
+  nesciō: confirmé : Wiktionnaire, Lewis & Short
+  dubius: confirmé : Wiktionnaire, Lewis & Short
+  pecūnia: confirmé : Wiktionnaire, Lewis & Short
+  quemadmodum: confirmé : Wiktionnaire, Lewis & Short
+  respondeō: confirmé : Wiktionnaire, Lewis & Short
+  properō: confirmé : Wiktionnaire, Lewis & Short
+  subeō: confirmé : Wiktionnaire, Lewis & Short
+  valeō: confirmé : Wiktionnaire, Lewis & Short
+  auxilium: confirmé : Wiktionnaire, Lewis & Short
+  dēserō: confirmé : Wiktionnaire, Lewis & Short
+  animal: confirmé : Wiktionnaire, Lewis & Short
+  pateō: confirmé : Wiktionnaire
+  abeō: confirmé : Wiktionnaire, Lewis & Short
+  adeō: confirmé : Wiktionnaire, Lewis & Short
+  auferō: confirmé : Wiktionnaire, Lewis & Short
+  rēgius: confirmé : Wiktionnaire, Lewis & Short
+  iūdicō: confirmé : Wiktionnaire, Lewis & Short
+  cēterum: confirmé : Wiktionnaire, Lewis & Short
+  careō: confirmé : Wiktionnaire
+  efficiō: confirmé : Wiktionnaire, Lewis & Short
+  exerceō: confirmé : Wiktionnaire, Lewis & Short
+  agitō: confirmé : Wiktionnaire, Lewis & Short
+  praesidium: confirmé : Wiktionnaire, Lewis & Short
+  praebeō: confirmé : Wiktionnaire, Lewis & Short
+  regiō: confirmé : Wiktionnaire, Lewis & Short
+  sententia: confirmé : Wiktionnaire, Lewis & Short
+  ingrātus: confirmé : Wiktionnaire, Lewis & Short
+  moenia: confirmé : Wiktionnaire, Lewis & Short
+  vinculum: confirmé : Wiktionnaire, Lewis & Short
+  adeō: confirmé : Wiktionnaire, Lewis & Short
+  cēterus: confirmé : Wiktionnaire, Lewis & Short
+  exeō: confirmé : Wiktionnaire, Lewis & Short
+  speciēs: confirmé : Wiktionnaire, Lewis & Short
+  imperō: confirmé : Wiktionnaire, Lewis & Short
+  prohibeō: confirmé : Wiktionnaire, Lewis & Short
+  officium: confirmé : Wiktionnaire, Lewis & Short
+  exīstimō: confirmé : Wiktionnaire, Lewis & Short
+  accēdō: confirmé : Wiktionnaire, Lewis & Short
+  antīquus: confirmé : Wiktionnaire, Lewis & Short
+  ārdeō: confirmé : Wiktionnaire, Lewis & Short
+  prōvincia: confirmé : Wiktionnaire, Lewis & Short
+  dēsinō: confirmé : Wiktionnaire, Lewis & Short
+  memoria: confirmé : Wiktionnaire, Lewis & Short
+  dīvidō: confirmé : Wiktionnaire, Lewis & Short
+  pretium: confirmé : Wiktionnaire, Lewis & Short
+  varius: confirmé : Wiktionnaire, Lewis & Short
+  oppidum: confirmé : Wiktionnaire, Lewis & Short
+  orior: confirmé : Wiktionnaire, Lewis & Short
+  cōnferō: confirmé : Wiktionnaire, Lewis & Short
+  facinus: confirmé : Wiktionnaire, Lewis & Short
+  retineō: confirmé : Wiktionnaire, Lewis & Short
+  repetō: confirmé : Wiktionnaire, Lewis & Short
+  cōnstituō: confirmé : Wiktionnaire, Lewis & Short
+  marītus: confirmé : Wiktionnaire, Lewis & Short
+  commūnis: confirmé : Wiktionnaire, Lewis & Short
+  dēdūcō: confirmé : Wiktionnaire, Lewis & Short
+  concēdō: confirmé : Wiktionnaire, Lewis & Short
+  superō: confirmé : Wiktionnaire, Lewis & Short
+  meminī: confirmé : Wiktionnaire, Lewis & Short
+  impleō: confirmé : Wiktionnaire, Lewis & Short
+  māgnitūdō: confirmé : Wiktionnaire, Lewis & Short
+  vacuus: confirmé : Wiktionnaire, Lewis & Short
+  deficiō: confirmé : Wiktionnaire, Lewis & Short
+  statuō: confirmé : Wiktionnaire, Lewis & Short
+  ideō: confirmé : Wiktionnaire, Lewis & Short
+  praemium: confirmé : Wiktionnaire, Lewis & Short
+  praetereā: confirmé : Wiktionnaire, Lewis & Short
+  tertius: confirmé : Wiktionnaire, Lewis & Short
+  supplicium: confirmé : Wiktionnaire, Lewis & Short
+  fateor: confirmé : Wiktionnaire, Lewis & Short
+  amīcitia: confirmé : Wiktionnaire, Lewis & Short
+  aureus: confirmé : Wiktionnaire, Lewis & Short
+  candidus: confirmé : Wiktionnaire, Lewis & Short
+  interim: confirmé : Wiktionnaire, Lewis & Short
+  lateō: confirmé : Wiktionnaire, Lewis & Short
+  sēcūrus: confirmé : Wiktionnaire, Lewis & Short
+  conveniō: confirmé : Wiktionnaire, Lewis & Short
+  interficiō: confirmé : Wiktionnaire, Lewis & Short
+  spīritus: confirmé : Wiktionnaire, Lewis & Short
+  terreō: confirmé : Wiktionnaire, Lewis & Short
+  invidia: confirmé : Wiktionnaire, Lewis & Short
+  augeō: confirmé : Wiktionnaire, Lewis & Short
+  littera: confirmé : Wiktionnaire, Lewis & Short
+  moneō: confirmé : Wiktionnaire, Lewis & Short
+  dīvitiae: confirmé : Wiktionnaire, Lewis & Short
+  experior: confirmé : Wiktionnaire, Lewis & Short
+  superī: confirmé : Wiktionnaire, Lewis & Short
+  ōtium: confirmé : Wiktionnaire, Lewis & Short
+  vestīgium: confirmé : Wiktionnaire, Lewis & Short
+  respicio: confirmé : Wiktionnaire, Lewis & Short
+  imperātor: confirmé : Wiktionnaire, Lewis & Short
+  discēdō: confirmé : Wiktionnaire, Lewis & Short
+  gaudium: confirmé : Wiktionnaire, Lewis & Short
+  multitūdō: confirmé : Wiktionnaire, Lewis & Short
+  ōrātiō: confirmé : Wiktionnaire, Lewis & Short
+  īnferō: confirmé : Wiktionnaire, Lewis & Short
+  prōcēdō: confirmé : Wiktionnaire, Lewis & Short
+  iūdicium: confirmé : Wiktionnaire, Lewis & Short
+  victōria: confirmé : Wiktionnaire, Lewis & Short
+  imāgō: confirmé : Wiktionnaire, Lewis & Short
+  cōnsulō: confirmé : Wiktionnaire, Lewis & Short
+  iterum: confirmé : Wiktionnaire, Lewis & Short
+  libīdō: confirmé : Wiktionnaire, Lewis & Short
+  sustineō: confirmé : Wiktionnaire, Lewis & Short
+  māiōrēs: confirmé à la main : Lewis & Short, entrée « mājōres » (ō long, cf. mājor, mājōris)
+  reperiō: confirmé : Wiktionnaire, Lewis & Short
+  pietās: confirmé : Wiktionnaire, Lewis & Short
+  saeculum: confirmé : Wiktionnaire, Lewis & Short
+  aliter: confirmé : Wiktionnaire, Lewis & Short
+  doleō: confirmé : Wiktionnaire, Lewis & Short
+  antequam: confirmé : Wiktionnaire, Lewis & Short
+  reliquus: confirmé : Wiktionnaire, Lewis & Short
+  exsilium: confirmé : Wiktionnaire, Lewis & Short
+  sapientia: confirmé : Wiktionnaire, Lewis & Short
+  accidō: confirmé : Wiktionnaire, Lewis & Short
+  occīdō: confirmé : Wiktionnaire, Lewis & Short
+  contineō: confirmé : Wiktionnaire, Lewis & Short
+  dēferō: confirmé : Wiktionnaire, Lewis & Short
+  tribūnus: confirmé : Wiktionnaire, Lewis & Short
+  offerō: confirmé : Wiktionnaire, Lewis & Short
+  revocō: confirmé : Wiktionnaire, Lewis & Short
+  integer: confirmé : Wiktionnaire, Lewis & Short
+  validus: confirmé : Wiktionnaire, Lewis & Short
+  colligō: confirmé : Wiktionnaire, Lewis & Short
+  recēdō: confirmé : Wiktionnaire, Lewis & Short
+  pariō: confirmé : Wiktionnaire, Lewis & Short
+  appāreō: confirmé : Wiktionnaire, Lewis & Short
+  quōmodo: confirmé : Wiktionnaire, Lewis & Short
+  forsitan: confirmé : Wiktionnaire, Lewis & Short
+  aperiō: confirmé : Wiktionnaire, Lewis & Short
+  opera: confirmé : Wiktionnaire, Lewis & Short
+  negōtium: confirmé : Wiktionnaire, Lewis & Short
+  pāreō: confirmé : Wiktionnaire, Lewis & Short
+  subitō: confirmé : Wiktionnaire, Lewis & Short
+  ūtilis: confirmé : Wiktionnaire, Lewis & Short
+  mereō: confirmé : Wiktionnaire, Lewis & Short
+  proprius: confirmé : Wiktionnaire, Lewis & Short
+  māteria: confirmé : Wiktionnaire, Lewis & Short
+  ēgregius: confirmé : Wiktionnaire, Lewis & Short
+  difficilis: confirmé : Wiktionnaire, Lewis & Short
+  gladius: confirmé : Wiktionnaire, Lewis & Short
+  initium: confirmé : Wiktionnaire, Lewis & Short
+  pertineō: confirmé : Wiktionnaire, Lewis & Short
+  quattuor: confirmé : Wiktionnaire, Lewis & Short
+  cōnsūmō: confirmé : Wiktionnaire, Lewis & Short
+  incidō: confirmé : Wiktionnaire, Lewis & Short
+  rīdeō: confirmé : Wiktionnaire, Lewis & Short
+  posterus: confirmé : Wiktionnaire, Lewis & Short
+  differō: confirmé : Wiktionnaire, Lewis & Short
+  prīvātus: confirmé : Wiktionnaire, Lewis & Short
+  serviō: confirmé : Wiktionnaire, Lewis & Short
+  vereor: confirmé : Wiktionnaire, Lewis & Short
+  ingredior: confirmé : Wiktionnaire, Lewis & Short
+  addūcō: confirmé : Wiktionnaire, Lewis & Short
+  scīlicet: confirmé : Wiktionnaire, Lewis & Short
+  comparō: confirmé : Wiktionnaire, Lewis & Short
+  perpetuus: confirmé : Wiktionnaire, Lewis & Short
+  dēsīderō: confirmé : Wiktionnaire, Lewis & Short
+  cōnficiō: confirmé : Wiktionnaire, Lewis & Short
+  auctōritās: confirmé : Wiktionnaire, Lewis & Short
+  iaciō: confirmé : Wiktionnaire, Lewis & Short
+  labōrō: confirmé : Wiktionnaire, Lewis & Short
+  prōtinus: confirmé : Wiktionnaire, Lewis & Short
+  cupīdō: confirmé : Wiktionnaire, Lewis & Short
+  īnsula: confirmé : Wiktionnaire, Lewis & Short
+  fīlia: confirmé : Wiktionnaire, Lewis & Short
+  necessitās: confirmé : Wiktionnaire, Lewis & Short
+  ēgredior: confirmé : Wiktionnaire, Lewis & Short
+  cōnsequor: confirmé : Wiktionnaire, Lewis & Short
+  nūntius: confirmé : Wiktionnaire, Lewis & Short
+  condīciō: confirmé : Wiktionnaire, Lewis & Short
+  convīvium: confirmé : Wiktionnaire, Lewis & Short
+  cēnseō: confirmé : Wiktionnaire
+  prōpōnō: confirmé : Wiktionnaire, Lewis & Short
+  īnstituō: confirmé : Wiktionnaire, Lewis & Short
+  ēdūcō: confirmé : Wiktionnaire, Lewis & Short
+  suscipiō: confirmé : Wiktionnaire, Lewis & Short
+  vīcīnus: confirmé : Wiktionnaire, Lewis & Short
+  caveō: confirmé : Wiktionnaire, Lewis & Short
+  ēligō: confirmé : Wiktionnaire, Lewis & Short
+  familia: confirmé : Wiktionnaire, Lewis & Short
+  praecipiō: confirmé : Wiktionnaire, Lewis & Short
+  prīncipium: confirmé : Wiktionnaire, Lewis & Short
+  mortālis: confirmé : Wiktionnaire, Lewis & Short
+  epistula: confirmé : Lewis & Short
+  inimīcus: confirmé : Wiktionnaire, Lewis & Short
+  interrogō: confirmé : Wiktionnaire, Lewis & Short
+  cōnsuētūdo: confirmé : Wiktionnaire, Lewis & Short
+  dīgnitās: confirmé : Wiktionnaire, Lewis & Short
+  afficiō: confirmé : Wiktionnaire, Lewis & Short
+  adhibeō: confirmé : Wiktionnaire, Lewis & Short
+  mulier: confirmé : Wiktionnaire, Lewis & Short
+  posteā: confirmé : Wiktionnaire, Lewis & Short
+  fābula: confirmé : Wiktionnaire, Lewis & Short
+  celeriter: confirmé : Wiktionnaire, Lewis & Short
+  quotiēns: confirmé : Wiktionnaire, Lewis & Short
+  scientia: confirmé : Wiktionnaire, Lewis & Short
+  cōnfiteor: confirmé : Wiktionnaire, Lewis & Short
+  dīligō: confirmé : Wiktionnaire, Lewis & Short
+  dormiō: confirmé : Wiktionnaire, Lewis & Short
+  volucer: confirmé : Wiktionnaire, Lewis & Short
+  fidēlis: confirmé : Wiktionnaire, Lewis & Short
+  indicō: confirmé : Wiktionnaire, Lewis & Short
+  hodiē: confirmé : Wiktionnaire, Lewis & Short
+  disciplīna: confirmé : Wiktionnaire, Lewis & Short
+  adveniō: confirmé : Wiktionnaire, Lewis & Short
+  studeō: confirmé : Wiktionnaire, Lewis & Short
+  breviter: confirmé : Wiktionnaire, Lewis & Short
+  fēlīciter: confirmé : Wiktionnaire, Lewis & Short
+  ēdīcō: confirmé : Wiktionnaire, Lewis & Short
+  adiciō: confirmé : Lewis & Short
+  facile: confirmé : Lewis & Short
+  potius: confirmé : Lewis & Short
+  torqueō: confirmé : Lewis & Short
+  tueor: confirmé : Lewis & Short
+  ignōtus: confirmé : Lewis & Short
+  haereō: confirmé : Lewis & Short
+  patrius: confirmé : Lewis & Short
+  pariter: confirmé : Lewis & Short
+  potentia: confirmé : Lewis & Short
+  obiciō: confirmé : Lewis & Short
+  aestimō: confirmé : Lewis & Short
+  admoveō: confirmé : Lewis & Short
+  cupiditās: confirmé : Lewis & Short
+  dēligō: confirmé : Lewis & Short
+  necessārius: confirmé : Lewis & Short
+  certāmen: confirmé : Lewis & Short
+  pendeō: confirmé : Lewis & Short
+  remedium: confirmé : Lewis & Short
+  collocō: confirmé : Lewis & Short
+  nūntiō: confirmé : Lewis & Short
+  tenuis: confirmé : Lewis & Short
+  equitātus: confirmé : Lewis & Short
+  excutiō: confirmé : Lewis & Short
+  īnsidiae: confirmé : Lewis & Short
+  habitus: confirmé : Lewis & Short
+  exitus: confirmé : Lewis & Short
+  memorō: confirmé : Lewis & Short
+  opīniō: confirmé : Lewis & Short
+  perferō: confirmé : Lewis & Short
+  īnfēlīx: confirmé : Lewis & Short
+  invītus: confirmé : Lewis & Short
+  magistrātus: confirmé : Lewis & Short
+  dētrahō: confirmé : Lewis & Short
+  intueor: confirmé : Lewis & Short
+  efferō: confirmé : Lewis & Short
+  opprimō: confirmé : Lewis & Short
+  impius: confirmé : Lewis & Short
+  ineō: confirmé : Lewis & Short
+  fēlīcitās: confirmé : Lewis & Short
+  mīlitāris: confirmé : Lewis & Short
+  admoneō: confirmé : Lewis & Short
+  trānsferō: confirmé : Lewis & Short
+  dispōnō: confirmé : Lewis & Short
+  numerō: confirmé : Lewis & Short
+  venēnum: confirmé : Lewis & Short
+  effugiō: confirmé : Lewis & Short
+  excitō: confirmé : Lewis & Short
+  nātiō: confirmé : Lewis & Short
+  avāritia: confirmé : Lewis & Short
+  ēveniō: confirmé : Lewis & Short
+  ignārus: confirmé : Lewis & Short
+  discrīmen: confirmé : Lewis & Short
+  lū̆xuria: confirmé : Lewis & Short
+  forāmen: confirmé : Lewis & Short
+  invādō: confirmé : Lewis & Short
+  obsideō: confirmé : Lewis & Short
+  centuriō: confirmé : Lewis & Short
+  suādeō: confirmé : Lewis & Short
+  immortālis: confirmé : Lewis & Short
+  silentium: confirmé : Lewis & Short
+  ēloquentia: confirmé : Lewis & Short
+  exiguus: confirmé : Lewis & Short
+  cīvīlis: confirmé : Lewis & Short
+  impediō: confirmé : Lewis & Short
+  vinciō: confirmé : Lewis & Short
+  exitium: confirmé : Lewis & Short
+  modicus: confirmé : Lewis & Short
+  inīquus: confirmé : Lewis & Short
+  obtineō: confirmé : Lewis & Short
+  paulātim: confirmé : Lewis & Short
+  cōnspiciō: confirmé : Lewis & Short
+  intereā: confirmé : Lewis & Short
+  temperō: confirmé : Lewis & Short
+  humilis: confirmé : Lewis & Short
+  immineō: confirmé : Lewis & Short
+  īnstruō: confirmé : Lewis & Short
+  placidus: confirmé : Lewis & Short
+  tribuō: confirmé : Lewis & Short
+  urgeō: règle « vocalis ante vocalem » (voyelle devant voyelle = brève), sans source contraire
+  excēdō: confirmé : Lewis & Short
+  ignōrō: confirmé : Lewis & Short
+  imitor: confirmé : Lewis & Short
+  invīsus: confirmé : Lewis & Short
+  praeferō: confirmé : Lewis & Short
+  avidus: confirmé : Lewis & Short
+  contumēlia: confirmé : Lewis & Short
+  mīlitia: confirmé : Lewis & Short
+  nōbilitās: confirmé : Lewis & Short
+  explicō: confirmé : Lewis & Short
+  prōficiō: confirmé : Lewis & Short
+  valētūdō: confirmé : Lewis & Short
+  vindicō: confirmé : Lewis & Short
+  dīvīnus: confirmé : Lewis & Short
+  inānis: confirmé : Lewis & Short
+  ruīna: confirmé : Lewis & Short
+  sufficiō: confirmé : Lewis & Short
+  cōgitātiō: confirmé : Lewis & Short
+  cōnsulātus: confirmé : Lewis & Short
+  incēdō: confirmé : Lewis & Short
+  prōferō: confirmé : Lewis & Short
+  pudeō: confirmé : Lewis & Short
+  expediō: confirmé : Lewis & Short
+  postulō: confirmé : Lewis & Short
+  feriō: confirmé : Lewis & Short
+  cōnsīdō: confirmé : Lewis & Short
+  peragō: confirmé : Lewis & Short
+  prōvideō: confirmé : Lewis & Short
+  clēmentia: confirmé : Lewis & Short
+  redūcō: confirmé : Lewis & Short
+  ambitiō: confirmé : Lewis & Short
+  fatīgō: confirmé : Lewis & Short
+  incendium: confirmé : Lewis & Short
+  inclūdō: confirmé : Lewis & Short
+  aditus: confirmé : Lewis & Short
+  contrahō: confirmé : Lewis & Short
+  inopia: confirmé : Lewis & Short
+  ōrātor: confirmé : Lewis & Short
+  aggredior: confirmé : Lewis & Short
+  fortiter: confirmé : Lewis & Short
+  genitor: confirmé : Lewis & Short
+  obscūrus: confirmé : Lewis & Short
+  perficiō: confirmé : Lewis & Short
+  tolerō: confirmé : Lewis & Short
+  altitūdō: confirmé : Lewis & Short
+  dēstinō: confirmé : Lewis & Short
+  līberō: confirmé : Lewis & Short
+  cōntiō: confirmé : Lewis & Short
+  crūdēlis: confirmé : Lewis & Short
+  custōdia: confirmé : Lewis & Short
+  saevitia: confirmé : Lewis & Short
+  sōlācium: confirmé : Lewis & Short
+  sollicitus: confirmé : Lewis & Short
+  subitus: confirmé : Lewis & Short
+  harēna: confirmé : Lewis & Short
+  concipiō: confirmé : Lewis & Short
+  fīniō: confirmé : Lewis & Short
+  umerus: confirmé : Lewis & Short
+  servitūs: confirmé : Lewis & Short
+  adiuvō: confirmé : Lewis & Short
+1242 armatus#adj: nature adj absente, pris noun
+  armātus: confirmé : Lewis & Short
+  dēpōnō: confirmé : Lewis & Short
+  dēsīderium: confirmé : Lewis & Short
+  ēvādō: confirmé : Lewis & Short
+  medicus: confirmé : Lewis & Short
+  spectāculum: confirmé : Lewis & Short
+  tumulus: confirmé : Lewis & Short
+  utinam: confirmé : Lewis & Short
+  assiduus: confirmé : Lewis & Short
+  cōnscientia: confirmé : Lewis & Short
+  dēiciō: confirmé : Lewis & Short
+  obruō: confirmé : Lewis & Short
+  occāsiō: confirmé : Lewis & Short
+  hauriō: confirmé : Lewis & Short
+  horridus: confirmé : Lewis & Short
+  incolumis: confirmé : Lewis & Short
+  indicium: confirmé : Lewis & Short
+  arbitrium: confirmé : Lewis & Short
+  praetereō: confirmé : Lewis & Short
+  dēcipiō: confirmé : Lewis & Short
+  expōnō: confirmé : Lewis & Short
+  flāgitium: confirmé : Lewis & Short
+  fōrmōsus: confirmé : Lewis & Short
+  possideō: confirmé : Lewis & Short
+  sordidus: confirmé : Lewis & Short
+  subiciō: confirmé : Lewis & Short
+  cooperiō: confirmé : Lewis & Short
+  corripiō: confirmé : Lewis & Short
+  ērigō: confirmé : Lewis & Short
+  rēgia: confirmé : Lewis & Short
+  improbus: confirmé : Lewis & Short
+  obvius: confirmé : Lewis & Short
+  polliceor: confirmé : Lewis & Short
+  sōlitūdō: confirmé : Lewis & Short
+  epulae: confirmé : Lewis & Short
+  expetō: confirmé : Lewis & Short
+  fastīgium: confirmé : Lewis & Short
+  geminus: confirmé : Lewis & Short
+  oppōnō: confirmé : Lewis & Short
+  percutiō: confirmé : Lewis & Short
+  persequor: confirmé : Lewis & Short
+  removeō: confirmé : Lewis & Short
+  sēditiō: confirmé : Lewis & Short
+  subsidium: confirmé : Lewis & Short
+  venia: confirmé : Lewis & Short
+  anteā: confirmé : Lewis & Short
+1366 apertus#adj: nature adj absente, pris verb
+  captīvus: confirmé : Lewis & Short
+  incommodum: confirmé : Lewis & Short
+  indūcō: confirmé : Lewis & Short
+  superbia: confirmé : Lewis & Short
+  audācia: confirmé : Lewis & Short
+  cotīdiē: règle « vocalis ante vocalem » (voyelle devant voyelle = brève), sans source contraire
+  exuō: confirmé : Lewis & Short
+  patientia: confirmé : Lewis & Short
+  prōgredior: confirmé : Lewis & Short
+  saeviō: confirmé : Lewis & Short
+  quatiō: confirmé : Lewis & Short
+  trepidus: confirmé : Lewis & Short
+  frīgidus: confirmé : Lewis & Short
+  prōiciō: confirmé : Lewis & Short
+  quiētus: confirmé : Lewis & Short
+  recūsō: confirmé : Lewis & Short
+  spolium: confirmé : Lewis & Short
+  cōnscius: confirmé : Lewis & Short
+  prōdūcō: confirmé : Lewis & Short
+  subdūcō: confirmé : Lewis & Short
+  totiēns: confirmé : Lewis & Short
+  fīdūcia: confirmé : Lewis & Short
+  gemitus: confirmé : Lewis & Short
+  induō: confirmé : Lewis & Short
+1451 secretus#adj: nature adj absente, pris verb
+  sēcrētus: confirmé : Lewis & Short
+  timidus: confirmé : Lewis & Short
+  trepidō: confirmé : Lewis & Short
+  vīlitās: confirmé : Lewis & Short
+  circumveniō: confirmé : Lewis & Short
+  commoveō: confirmé : Lewis & Short
+  licentia: confirmé : Lewis & Short
+  porrigō: confirmé : Lewis & Short
+  supervacuus: confirmé : Lewis & Short
+  appetō: confirmé : Lewis & Short
+  compleō: confirmé : Lewis & Short
+  crūdēlitās: confirmé : Lewis & Short
+  expedītus: confirmé : Lewis & Short
+  mūnītiō: confirmé : Lewis & Short
+  servitium: confirmé : Lewis & Short
+  digitus: confirmé : Lewis & Short
+  exprimō: confirmé : Lewis & Short
+  potior: confirmé : Lewis & Short
+  coërceō: confirmé : Lewis & Short
+  exsequor: confirmé : Lewis & Short
+  iniciō: confirmé : Lewis & Short
+  misericordia: confirmé : Lewis & Short
+  nātūrālis: confirmé : Lewis & Short
+  simulō: confirmé : Lewis & Short
+  tabula: confirmé : Lewis & Short
+  comitor: confirmé : Lewis & Short
+  formīdō: confirmé : Lewis & Short
+  prōpositum: confirmé : Lewis & Short
+  restituō: confirmé : Lewis & Short
+  subigō: confirmé : Lewis & Short
+  ācriter: confirmé : Lewis & Short
+  āctiō: confirmé : Lewis & Short
+  disserō: confirmé : Lewis & Short
+  equidem: confirmé : Lewis & Short
+  ubīque: confirmé : Lewis & Short
+  vigilia: confirmé : Lewis & Short
+  violō: confirmé : Lewis & Short
+  commeātus: confirmé : Lewis & Short
+  cōnscrībō: confirmé : Lewis & Short
+  continuus: confirmé : Lewis & Short
+  festīnō: confirmé : Lewis & Short
+  laetitia: confirmé : Lewis & Short
+  penitus: confirmé : Lewis & Short
+  praecipuus: confirmé : Lewis & Short
+  repōnō: confirmé : Lewis & Short
+  solidus: confirmé : Lewis & Short
+  cōnstantia: confirmé : Lewis & Short
+  dēcrētum: confirmé : Lewis & Short
+  perniciēs: confirmé : Lewis & Short
+  persuādeō: confirmé : Lewis & Short
+  religiō: confirmé : Lewis & Short
+  accūsātor: confirmé : Lewis & Short
+  circiter: confirmé : Lewis & Short
+  concitō: confirmé : Lewis & Short
+  coniciō: confirmé : Lewis & Short
+  neglegō: confirmé : Lewis & Short
+  orīgō: confirmé : Lewis & Short
+  persevērō: confirmé : Lewis & Short
+  arduus: règle « vocalis ante vocalem » (voyelle devant voyelle = brève), sans source contraire
+  concutiō: confirmé : Lewis & Short
+  cūria: confirmé : Lewis & Short
+  fulgeō: règle « vocalis ante vocalem » (voyelle devant voyelle = brève), sans source contraire
+  mūniō: confirmé : Lewis & Short
+  nāvigium: confirmé : Lewis & Short
+  onerō: confirmé : Lewis & Short
+  prōspiciō: confirmé : Lewis & Short
+  societās: confirmé : Lewis & Short
+  dēcēdō: confirmé : Lewis & Short
+  expleō: confirmé : Lewis & Short
+  immānis: confirmé : Lewis & Short
+  irritus: confirmé : Lewis & Short
+  iūstitia: confirmé : Lewis & Short
+  pōculum: confirmé : Lewis & Short
+  rapidus: confirmé : Lewis & Short
+  succēdō: confirmé : Lewis & Short
+  abstineō: confirmé : Lewis & Short
+  angustia: règle « vocalis ante vocalem » (voyelle devant voyelle = brève), sans source contraire
+  habitō: confirmé : Lewis & Short
+  idōneus: confirmé : Lewis & Short
+  magnificus: confirmé : Lewis & Short
+  pavidus: confirmé : Lewis & Short
+  penātēs: confirmé : Lewis & Short
+  terminus: confirmé : Lewis & Short
+  antecēdō: confirmé : Lewis & Short
+  dēterior: confirmé : Lewis & Short
+1635 doctus#adj: nature adj absente, pris verb
+  faveō: confirmé : Lewis & Short
+  hostīlis: confirmé : Lewis & Short
+  ingerō: confirmé : Lewis & Short
+  invideō: confirmé : Lewis & Short
+  meditor: confirmé : Lewis & Short
+  mūtuus: confirmé : Lewis & Short
+  nōminō: confirmé : Lewis & Short
+  contrārius: confirmé : Lewis & Short
+  īnsequor: confirmé : Lewis & Short
+  quaestiō: confirmé : Lewis & Short
+  rēgīna: confirmé : Lewis & Short
+  trīstitia: confirmé : Lewis & Short
+  arceō: confirmé : Lewis & Short
+  celeritās: confirmé : Lewis & Short
+  ēmineō: confirmé : Lewis & Short
+  excidō: confirmé : Lewis & Short
+  foveō: confirmé : Lewis & Short
+  mōlior: confirmé : Lewis & Short
+  sapiō: confirmé : Lewis & Short
+  vēritās: confirmé : Lewis & Short
+  accūsō: confirmé : Lewis & Short
+  coniūrātiō: confirmé : Lewis & Short
+  indulgeō: confirmé : Lewis & Short
+  līberālis: confirmé : Lewis & Short
+  lūceō: confirmé : Lewis & Short
+  prosperus: confirmé : Lewis & Short
+1694 solitus#adj: nature adj absente, pris verb
+  solitus: confirmé : Lewis & Short
+  sollicitūdō: confirmé : Lewis & Short
+  artifex: confirmé : Lewis & Short
+  calamitās: confirmé : Lewis & Short
+  congerō: confirmé : Lewis & Short
+  dēditiō: confirmé : Lewis & Short
+  discordia: confirmé : Lewis & Short
+  gelidus: confirmé : Lewis & Short
+  obligō: confirmé : Lewis & Short
+  admīror: confirmé : Lewis & Short
+  effigiēs: confirmé : Lewis & Short
+  impūnē: confirmé : Lewis & Short
+  invicem: confirmé : Lewis & Short
+  quīlibet: confirmé : Lewis & Short
+  quōminus: confirmé : Lewis & Short
+  requīrō: confirmé : Lewis & Short
+1726 suspectus#adj: nature adj absente, pris noun
+  arguō: confirmé : Lewis & Short
+  catēna: confirmé : Lewis & Short
+  dētineō: confirmé : Lewis & Short
+  eximō: confirmé : Lewis & Short
+  mātrimōnium: confirmé : Lewis & Short
+  profiteor: confirmé : Lewis & Short
+  assequor: confirmé : Lewis & Short
+1751 attonitus#adj: nature adj absente, pris noun
+  attonitus: confirmé : Lewis & Short
+  commodum: confirmé : Lewis & Short
+  cōnfīdō: confirmé : Lewis & Short
+  ēiciō: confirmé : Lewis & Short
+  horreō: confirmé : Lewis & Short
+  incrēdibilis: confirmé : Lewis & Short
+  querēla: confirmé : Lewis & Short
+  sēcūritās: confirmé : Lewis & Short
+  domesticus: confirmé : Lewis & Short
+  familiāris: confirmé : Lewis & Short
+  imperītus: confirmé : Lewis & Short
+  senātor: confirmé : Lewis & Short
+  simulācrum: confirmé : Lewis & Short
+  viridis: confirmé : Lewis & Short
+  abdūcō: confirmé : Lewis & Short
+  aliōquī: confirmé : Lewis & Short
+  ānxius: confirmé : Lewis & Short
+  circumeō: confirmé : Lewis & Short
+  cupidus: confirmé : Lewis & Short
+  fortitūdō: confirmé : Lewis & Short
+  longitūdō: confirmé : Lewis & Short
+  minuō: confirmé : Lewis & Short
+  paeniteō: confirmé : Lewis & Short
+  quamdiū: confirmé : Lewis & Short
+  ultiō: confirmé : Lewis & Short
+  condūcō: confirmé : Lewis & Short
+  dēspiciō: confirmé : Lewis & Short
+  dissimulō: confirmé : Lewis & Short
+  graviter: confirmé : Lewis & Short
+  nihilōminus: confirmé : Lewis & Short
+  patruus: confirmé : Lewis & Short
+  possessiō: confirmé : Lewis & Short
+  redigō: confirmé : Lewis & Short
+  temeritās: confirmé : Lewis & Short
+  veneror: confirmé : Lewis & Short
+  ūnicus: confirmé : Lewis & Short
+  advocō: confirmé : Lewis & Short
+  dīrigō: confirmé : Lewis & Short
+  innocēns: confirmé : Lewis & Short
+  īnsānus: confirmé : Lewis & Short
+  lātitūdō: confirmé : Lewis & Short
+  praeficiō: confirmé : Lewis & Short
+  prūdentia: confirmé : Lewis & Short
+  sileō: confirmé : Lewis & Short
+  stīpendium: confirmé : Lewis & Short
+  stupeō: règle « vocalis ante vocalem » (voyelle devant voyelle = brève), sans source contraire
+  summoveō: confirmé : Lewis & Short
+  suspīciō: confirmé : Lewis & Short
+  concilium: confirmé : Lewis & Short
+  dīdūcō: confirmé : Lewis & Short
+  industria: confirmé : Lewis & Short
+  nequeō: confirmé : Lewis & Short
+  prōsequor: confirmé : Lewis & Short
+  sollicitō: confirmé : Lewis & Short
+  statiō: confirmé : Lewis & Short
+  trāiciō: confirmé : Lewis & Short
+  bēlua: confirmé : Lewis & Short
+  dīmicō: confirmé : Lewis & Short
+  ēvocō: confirmé : Lewis & Short
+  mandātum: confirmé : Lewis & Short
+  miseria: confirmé : Lewis & Short
+  omnīnō: confirmé : Lewis & Short
+  ōsculum: confirmé : Lewis & Short
+  perspiciō: confirmé : Lewis & Short
+  solūtus: confirmé : Lewis & Short
+  abiciō: confirmé : Lewis & Short
+  adūlātiō: confirmé : Lewis & Short
+  decimus: confirmé : Lewis & Short
+  dēspērō: confirmé : Lewis & Short
+  impotēns: confirmé : Lewis & Short
+  obeō: confirmé : Lewis & Short
+  pūniō: confirmé : Lewis & Short
+  sublīmis: confirmé : Lewis & Short
+  tūtēla: confirmé : Lewis & Short
+  circumspiciō: confirmé : Lewis & Short
+  decōrus: confirmé : Lewis & Short
+  egeō: confirmé : Lewis & Short
+  irrītō: confirmé : Lewis & Short
+  nēquīquam: confirmé : Lewis & Short
+  niveus: confirmé : Lewis & Short
+  opperior: confirmé : Lewis & Short
+  opportūnus: confirmé : Lewis & Short
+  pūblicē: confirmé : Lewis & Short
+  dīripiō: confirmé : Lewis & Short
+  eximius: confirmé : Lewis & Short
+  incola: confirmé : Lewis & Short
+  increpō: confirmé : Lewis & Short
+  intereō: confirmé : Lewis & Short
+  modestia: confirmé : Lewis & Short
+  patiēns: confirmé : Lewis & Short
+  pretiōsus: confirmé : Lewis & Short
+  tabernāculum: confirmé : Lewis & Short
+  turbidus: confirmé : Lewis & Short
+  abnuō: confirmé : Lewis & Short
+  adimō: confirmé : Lewis & Short
+  assūmō: confirmé : Lewis & Short
+  custōdiō: confirmé : Lewis & Short
+  dēstituō: confirmé : Lewis & Short
+  exhauriō: confirmé : Lewis & Short
+  incitō: confirmé : Lewis & Short
+  percipiō: confirmé : Lewis & Short
+  trādūcō: confirmé : Lewis & Short
+  tumidus: confirmé : Lewis & Short
+  vehemēns: confirmé : Lewis & Short
+  cubīle: confirmé : Lewis & Short
+  dēfectiō: confirmé : Lewis & Short
+  ferreus: confirmé : Lewis & Short
+  leviter: confirmé : Lewis & Short
+  mātūrus: confirmé : Lewis & Short
+  misereor: confirmé : Lewis & Short
+  mōbilis: confirmé : Lewis & Short
+  paenitentia: confirmé : Lewis & Short
+  patefaciō: confirmé : Lewis & Short
+  perimō: confirmé : Lewis & Short
+  colōnia: confirmé : Lewis & Short
+  dēscrībō: confirmé : Lewis & Short
+  exaudiō: confirmé : Lewis & Short
+  explōrō: confirmé : Lewis & Short
+  inūtilis: confirmé : Lewis & Short
+  nāvigō: confirmé : Lewis & Short
+  nēquitia: confirmé : Lewis & Short
+  obsequium: confirmé : Lewis & Short
+  obsidiō: confirmé : Lewis & Short
+  perīculōsus: confirmé : Lewis & Short
+  praecipuē: confirmé : Lewis & Short
+  praeparō: confirmé : Lewis & Short
+  profugiō: confirmé : Lewis & Short
+  strepitus: confirmé : Lewis & Short
+  vulnerō: confirmé : Lewis & Short
+  arbiter: confirmé : Lewis & Short
+  crassitūdō: confirmé : Lewis & Short
+  dēliciae: confirmé : Lewis & Short
+  dīligentia: confirmé : Lewis & Short
+  discutiō: confirmé : Lewis & Short
+  dissimilis: confirmé : Lewis & Short
+  duodecim: confirmé : Lewis & Short
+  fremitus: confirmé : Lewis & Short
+  perītus: confirmé : Lewis & Short
+  radius: confirmé : Lewis & Short
+  sarcina: confirmé : Lewis & Short
+  temerē: confirmé : Lewis & Short
+  adigō: confirmé : Lewis & Short
+  afflīgō: confirmé : Lewis & Short
+  caeruleus: confirmé : Lewis & Short
+  indomitus: confirmé : Lewis & Short
+  lacerō: confirmé : Lewis & Short
+  liquidus: confirmé : Lewis & Short
+  refugiō: confirmé : Lewis & Short
+  sevēritās: confirmé : Lewis & Short
+  taedium: confirmé : Lewis & Short
+  aedificium: confirmé : Lewis & Short
+  alligō: confirmé : Lewis & Short
+  ambiguus: confirmé : Lewis & Short
+  complūrēs: confirmé : Lewis & Short
+  compositus: confirmé : Lewis & Short
+  disputō: confirmé : Lewis & Short
+  etenim: confirmé : Lewis & Short
+  gubernātor: confirmé : Lewis & Short
+  imprimō: confirmé : Lewis & Short
+  innocentia: confirmé : Lewis & Short
+  īnserō: confirmé : Lewis & Short
+  mentior: confirmé : Lewis & Short
+écartés :
