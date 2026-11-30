@@ -1,0 +1,3401 @@
+ordre	lemme_ocr	qualif	cle	methode	candidats
+1	ET	c. Cc.	et	exact	et/conj; et/adv
+2	SVM	verbe	sum	exact	sum/verb; sum/pron
+3	QVI	adj.-pr.	qui	exact	qui/pron; qui/det; qui/adv
+4	IN		in	exact	in/prep; in-/prefix; in-/prefix; in-/prefix
+5	QVE		que	exact	-que/conj; -que/particle
+6	NON		non	exact	non/particle
+7	HIC	adj.-pr.	hic	exact	hic/det; hic/pron; hic/adv
+8	Is		is	exact	is/pron; -is/suffix; -is/suffix
+9	ILLE		ille	exact	ille/det; ille/pron; ille/article
+10	AD	prép.	ad	exact	ad/prep; ad-/prefix
+11	SVI	.Soi	sui	exact	sui/pron
+12	TV		tu	exact	tu/pron
+13	SED		sed	exact	sed/conj; sed-/prefix
+14	OMNIS		omnis	exact	omnis/adj
+15	SVM	auxiliaire	sum	exact	sum/verb; sum/pron
+16	QVvIS	interr.	quouis	flou:quouis,quiuis,quis	quovis/adv
+17	SI	c.s.	si	exact	si/conj; si-/prefix
+18	EGO		ego	exact	ego/pron
+19	AB		ab	exact	ab-/prefix; ab/prep; Ābͦꝰ/name
+20	VTc.S		ut	exact	ut/adv; ut/conj
+21	NEC		nec	exact	nec/adv; nec/conj
+22	POSSVM		possum	exact	possum/verb
+23	IPSE		ipse	exact	ipse/det
+24	EX		ex	exact	ex/prep; ex/noun; ex-/prefix
+25	CVS..c.S		cus	exact	-cus/suffix
+26	SvVVS		suus	flou:suus,sueuius,surus	suus/det
+27	AVT		aut	exact	aut/conj; aũt/conj
+28	MAGNVS		magnus	exact	magnus/adj; Magnus/name
+29	QVAM	relatif	quam	exact	quam/adv; quam/conj; -quam/suffix
+30	FACIO		facio	exact	facio/verb
+31	RES		res	exact	res/noun
+32	AC	c.c.	ac	exact	AC/phrase
+33	DIcO	-ere	dico	exact	dico/verb; dico/verb
+34	DO		do	exact	do/verb; -do/verb
+35	HRABEO		habeo	flou:habeo	habeo/verb
+36	ALIVS		alius	exact	alius/det
+37	VIDEO		uideo	exact	video/verb
+38	PER		per	exact	per/prep; per-/prefix; -per/suffix
+39	ANIMVS		animus	exact	animus/noun
+40	CVM	prép.	cum	exact	cum/prep; cum/conj; -cum/suffix; -cum/suffix
+41	ATQVE	c.c.	atque	exact	atque/conj
+42	MVLTYS		multus	ocr	multus/adj
+43	IAM		iam	exact	iam/adv
+44	DE		de	exact	de/prep; de/postp; de/noun; de-/prefix
+45	ENIM	c.c.	enim	exact	enim/conj
+46	IDES		ides	exact	-ides/suffix
+47	NIHIL		nihil	exact	nihil/pron; nihil/adv
+48	Nos		mos	ocr	mos/noun
+49	NVLLVS		nullus	exact	nullus/pron; nullus/det
+50	REX		rex	exact	rex/noun
+51	HEVS		heus	exact	heus/intj
+52	TVVS		tuus	exact	tuus/det
+53	INTER		inter	exact	inter-/prefix; inter/prep
+54	LOCYVS		locus	flou:locus,lochus,lonchus	locus/noun
+55	ETIAS		etiamsi	flou:etiamsi,entitas,etiam	etiamsi/conj
+56	DEVS		deus	exact	deus/noun; Deus/name
+57	cVvOD	c.s.	curuo	flou:curuo	curvo/verb
+58	VNVS		unus	exact	unus/adj; unus/num; unus/article
+59	FERO		fero	exact	fero/verb
+60	PARS		pars	exact	pars/noun
+61	TIES		tis	flou:tis,tes,tripes	-tis/suffix
+62	TAMEN		tamen	exact	tamen/adv
+63	VOLO	velle	uolo	exact	volo/verb; volo/verb
+64	BORVS		botrus	flou:botrus,boreus,budorus	botrus/noun
+65	VT	adv. rel.	ut	exact	ut/adv; ut/conj
+66	MANVS	subst.	manus	exact	manus/noun; manus/adj
+67	ALIQVIS		aliquis	exact	aliquis/pron
+68	NEQVE		neque	exact	neque/adv; neque/conj
+69	NOSTER		noster	exact	noster/det
+70	QVOQVE		quoque	exact	quoque/adv
+71	HOMO		homo	exact	homo/noun
+72	AGO		ago	exact	ago/verb; -ago/suffix
+73	ROSTIS		restis	flou:restis,rustius,roscius	restis/noun
+74	NVNC		nunc	exact	nunc/adv
+75	MAGIS	adv.	magis	exact	magis/adv
+76	VENIO		uenio	exact	venio/verb
+77	ISTE		iste	exact	iste/det
+78	NEc.S		ne	exact	ne/adv; ne/conj; ne/intj; ne-/prefix; -ne/particle
+79	CORPVS		corpus	exact	corpus/noun
+80	VITA		uita	exact	vita/noun
+81	BELLVM		bellum	exact	bellum/noun
+82	NAM	c.c.	nam	exact	nam/conj; -nam/suffix
+83	VRBS		urbs	exact	urbs/noun
+84	TEMPVS	le tesps	tempus	exact	tempus/noun
+85	IVBEO		iubeo	exact	iubeo/verb
+86	AVTEM		autem	exact	autem/conj
+87	VIRTVS		uirtus	exact	virtus/noun
+88	PATER		pater	exact	pater/noun
+89	ITA		ita	exact	ita/adv
+90	OVIDAM		quidam	ocr	quidam/pron; quidam/det
+91	QVIA		quia	exact	quia/conj; quia/conj; quia/adv
+92	SINE		sine	exact	sine/prep
+93	sic		sic	exact	sic/adv
+94	VIR		uir	exact	vir/noun
+95	ACCIPIO		accipio	exact	accipio/verb
+96	TAM		tam	exact	tam/adv
+97	CAVSA		causa	exact	causa/noun; causa/postp
+98	AN		an	exact	an/conj
+99	NISI		nisi	exact	nisi/conj
+100	AT	c.c.	at	exact	at/conj
+101	QViDEM		quidem	exact	quidem/adv
+102	TOTVS		totus	exact	totus/adj; totus/adj
+103	ET	adv.	et	exact	et/conj; et/adv
+104	PETO		peto	exact	peto/verb
+105	DOMVS		domus	exact	domus/noun
+106	VIS		uis	exact	vis/noun
+107	MORS		mors	exact	mors/noun
+108	BONVI		bonus	flou:bonus,bonum	bonus/adj; bonus/noun
+109	MALVM	le mal	malum	exact	malum/noun; malum/intj; malum/noun
+110	TV		tu	exact	tu/pron
+111	TERRA		terra	exact	terra/noun; Terra/name
+112	PRIMNVS		prinus	flou:prinus,primus,priamus	prinus/noun
+113	SVPERVS		superus	exact	superus/adj
+114	PRO	prép.	pro	exact	pro/prep; pro/intj; pro-/prefix
+115	ERGO	c.c.	ergo	exact	ergo/conj; ergo/postp; ergo/adv; ergo/verb
+116	FORTVNA		fortuna	exact	fortuna/noun; Fortuna/name
+117	QVIS	indéfini	quis	exact	quis/pron; quis/det
+118	MITTO		mitto	exact	mitto/verb
+119	DEINDE		deinde	exact	deinde/adv
+120	ARMA		arma	exact	arma/noun; arma/noun
+121	BENEFICIVU		beneficium	flou:beneficium,beneficus,benefice	beneficium/noun
+122	CREDO		credo	exact	credo/verb
+123	TANTVS		tantus	exact	tantus/adj
+124	SEQVOR		sequor	exact	sequor/verb
+125	MILES		miles	exact	miles/noun
+126	POPVLVS	le peuple	populus	exact	populus/noun; populus/noun
+127	QVAERO		quaero	exact	quaero/verb
+128	DRBEO		diribeo	flou:diribeo,derbe,debeo	diribeo/verb
+129	INUVIO		inuio	flou:inuio,inuito,inuiso	invio/verb
+130	ITAQVE	c.c.	itaque	exact	itaque/conj
+131	VINCO		uinco	exact	vinco/verb
+132	Dvw	¢é.s.			
+133	FIO		fio	exact	fio/verb
+134	NATVRA		natura	exact	natura/noun
+135	APYD		apud	ocr	apud/prep
+136	PONO		pono	exact	pono/verb
+137	ALTER		alter	exact	alter/det
+138	NOMEN		nomen	exact	nomen/noun
+139	EO	verbe	eo	exact	eo/verb; eo/adv; -eo/suffix; -eo/suffix; eoꝶ/pron
+140	CAPIO	verbe	capio	exact	capio/verb; capio/noun
+141	ScIO		scio	exact	scio/verb
+142	MODO	adv.	modo	exact	modo/adv; modo/postp
+143	NE	adv. négatif	ne	exact	ne/adv; ne/conj; ne/intj; ne-/prefix; -ne/particle
+144	vos		uos	exact	vos/pron
+145	NENO		neo	flou:neo,necnon,nero	neo/verb
+146	PVTO		puto	exact	puto/verb
+147	QVISOVIS	relatif	quisquis	ocr	quisquis/pron
+148	QVISQVE	indefini	quisque	exact	quisque/pron
+149	TENEO		teneo	exact	teneo/verb
+150	VIVO		uiuo	exact	vivo/verb
+151	RELINQVO		relinquo	exact	relinquo/verb
+152	PARVM	adv.	parum	exact	parum/adv
+153	MARE		mare	exact	mare/noun
+154	AYDIO		audio	ocr	audio/verb
+155	CONSILIVM		consilium	exact	consilium/noun
+156	IMPERIVM		imperium	exact	imperium/noun
+157	SAEPE		saepe	exact	saepe/adv
+158	ANNVS		annus	exact	annus/noun
+159	NOVVS		nouus	exact	novus/adj
+160	CASTRA	~-orun	castra	exact	castra/noun
+161	HOS		mos	ocr	mos/noun
+162	MODVS		modus	exact	modus/noun
+163	REFERO		refero	exact	refero/verb
+164	SVB		sub	exact	sub/prep; sub-/prefix
+165	GRAVIS		grauis	exact	gravis/adj
+166	NOX		nox	exact	nox/noun; nox/adv; Nox/name
+167	EXERCITVS	subst.	exercitus	exact	exercitus/noun
+168	pvco		pumico	flou:pumico,puto,puro	pumico/verb
+169	PARVVS	adject.	paruus	exact	parvus/adj; parvus/noun
+170	GENVS	-eris	genus	exact	genus/noun; -genus/suffix
+171	REDDO		reddo	exact	reddo/verb
+172	voco		uoco	exact	voco/verb
+173	CAPYT		caput	ocr	caput/noun
+174	REGNVH		regnum	ocr	regnum/noun
+175	RATIO		ratio	exact	ratio/noun
+176	TIMEO		timeo	exact	timeo/verb
+177	IRA		ira	exact	ira/noun
+178	VLLYS		ullus	ocr	ullus/det
+179	FIDES	-ei	fides	exact	fides/noun; fides/noun; Fides/name
+180	SEMPER		semper	exact	semper/adv
+181	VBI	c.s.	ubi	exact	ubi/adv
+182	GENS		gens	exact	gens/noun
+183	PATIOR		patior	exact	patior/verb
+184	DVO		duo	exact	duo/num
+185	QVISQVAM		quisquam	exact	quisquam/pron; quisquam/det
+186	VOX		uox	exact	vox/noun
+187	CAELVM	le ciel	caelum	exact	caelum/noun; caelum/noun
+188	AMICVS	subst.	amicus	exact	amicus/adj; amicus/noun
+189	LICET	verbe	licet	exact	licet/verb
+190	PERICVLVM		periculum	exact	periculum/noun
+191	SPES		spes	exact	spes/noun
+192	TANTVN	adv.	tantus	flou:tantus,tantum,tanetum	tantus/adj
+193	LONGVS		longus	exact	longus/adj
+194	VERBVH		uerbum	ocr	verbum/noun; Verbum/name
+195	METYS		metus	ocr	metus/noun
+196	MATER		mater	exact	mater/noun
+197	DOLOR		dolor	exact	dolor/noun
+198	AMOR		amor	exact	Amor/name; amor/noun
+199	MENS		mens	exact	mens/noun
+200	MILLE		mille	exact	mille/num; mille/noun
+201	NISER		miser	ocr	miser/adj
+202	ITER		iter	exact	iter/noun
+203	SCELVS		scelus	exact	scelus/noun
+204	VEL	c.c.	uel	exact	vel/conj; vel/adv
+205	FINIS		finis	exact	finis/noun
+206	EQVES		eques	exact	eques/noun
+207	PRINCEPS	subst.	princeps	exact	princeps/adj; princeps/noun
+208	MOVEO		moueo	exact	moveo/verb
+209	RESPVBLICA		respublica	exact	respublica/noun
+210	SENATVS		senatus	exact	senatus/noun; Senatus/noun
+211	MEDIVS		medius	exact	medius/adj
+212	sto		sto	exact	sto/verb; sto/verb
+213	IGNIS		ignis	exact	ignis/noun
+214	HAVD		haud	exact	haud/adv
+215	QVAM	interr.	quam	exact	quam/adv; quam/conj; -quam/suffix
+216	INGENS		ingens	exact	ingens/adj
+217	OcVLVS		oculus	exact	oculus/noun
+218	POST	prép.	post	exact	post/prep; post/adv; post-/prefix
+219	CVRA		cura	exact	cura/noun
+220	MALVS	adject.	malus	exact	malus/adj; malus/noun; malus/noun
+221	oo		oo	exact	oꝑo/noun
+222	VTEROQVE		uterque	flou:uterque,utraque,utercumque	uterque/pron
+223	CIVITAS		ciuitas	exact	civitas/noun; Civitas/name
+224	SOLVS		solus	exact	solus/adj; Solus/name
+225	\CONSVL		consul	exact	consul/noun
+226	Dvx		dux	exact	dux/noun
+227	SIMVL	adv.	simul	exact	simul/adv
+228	OS	oris	os	exact	os/noun; os/noun
+229	LABOR	subst.	labor	exact	labor/noun; labor/verb
+230	LEX		lex	exact	lex/noun
+231	BENE		bene	exact	bene/adv
+232	COPIA		copia	exact	copia/noun
+233	GERO		gero	exact	gero/verb
+234	TALIS		talis	exact	talis/adj; talis/noun
+235	TRADO		trado	exact	trado/verb
+236	FVGIO		fugio	exact	fugio/verb
+237	NVMOVAM		numquam	ocr	numquam/adv
+238	COEPIO		coepio	exact	coepio/verb; coepio/verb
+239	PRIMVM		primum	exact	primum/adv
+240	IGITVR	c.c.	igitur	exact	igitur/conj
+241	LEGIO		legio	exact	legio/noun; Legio/name
+242	PARO	verbe	paro	exact	paro/verb; paro/verb
+243	PES		pes	exact	pes/noun
+244	ARS		ars	exact	ars/noun
+245	FILIVS		filius	exact	filius/noun
+246	TRAHO	aay	traho	exact	traho/verb
+247	VTOR		utor	exact	utor/verb
+248	coco		cocio	flou:cocio,crocio,coctor	cocio/noun
+249	SIGNVB		signum	flou:signum	signum/noun
+250	PARENS	subst.	parens	exact	parens/noun; parens/adj
+251	SOLEO		soleo	exact	soleo/verb
+252	VIA		uia	exact	via/noun
+253	VITIVM		uitium	exact	vitium/noun
+254	ANTE	prép.	ante	exact	ante/prep; ante/adv; ante-/prefix
+255	Tor		tor	exact	-tor/suffix
+256	RECIPIO		recipio	exact	recipio/verb
+257	HONOR		honor	exact	honor/noun
+258	POENA		poena	exact	poena/noun
+259	FRATER		frater	exact	frater/noun
+260	VERO	c.c.	uero	exact	vero/adv; vero/verb
+261	FAMA		fama	exact	fama/noun
+262	INIVRIA		iniuria	exact	iniuria/noun
+263	PATVA		paua	flou:paua,pastura,palatua	pava/noun
+264	PAR	adject.	par	exact	par/adj; par/noun; par/noun
+265	INVENIO		inuenio	exact	invenio/verb
+266	CADO		cado	exact	cado/verb
+267	COGNOSCO		cognosco	exact	cognosco/verb
+268	AETAS		aetas	exact	aetas/noun
+269	GRATIA		gratia	exact	gratia/noun; gratia/postp
+270	PROPIOR		propior	exact	propior/adj
+271	ALTYVS		altus	flou:altus,alatus,atys	altus/adj; altus/verb
+272	VOLVPTAS		uoluptas	exact	voluptas/noun
+273	SANGVIS		sanguis	exact	sanguis/noun
+274	LEVIS	léger	leuis	exact	levis/adj; levis/adj
+275	FQVVS		equus	ocr	Equus/name; equus/noun
+276	VESTER		uester	exact	vester/det
+277	PERVENIO		peruenio	exact	pervenio/verb
+278	VVLTYS		uultus	ocr	vultus/noun
+279	PLACEO		placeo	exact	placeo/verb
+280	PROELIVS		prolixus	flou:prolixus,proelium,profilius	prolixus/adj
+281	ALIENYVS	adject.	alienus	flou:alienus,alpinus,alfenus	alienus/adj
+282	NASCOR		nascor	exact	nascor/verb
+283	HVMANVS		humanus	exact	humanus/adj; humanus/noun
+284	MORTOR		morator	flou:morator,motor,moror	morator/noun
+285	TYNC		tunc	ocr	tunc/adv
+286	CERTYS		certus	ocr	certus/adj
+287	OPVS	-eris	opus	exact	opus/noun; Opus/name
+288	MONS		mons	exact	mons/noun
+289	NVHERVS		numerus	ocr	numerus/noun
+290	HINC		hinc	exact	hinc/adv
+291	Ivs	le droit	ius	exact	ius/noun; ius/noun; -ius/suffix; -ius/suffix; -ius/suffix
+292	PECTYS		pectus	ocr	pectus/noun
+293	SAPIENS	subst.	saliens	flou:saliens,sapis,staienus	saliens/verb
+294	TELVH		telum	ocr	telum/noun
+295	PVER		puer	exact	puer/noun
+296	MVLTVM	adv.	multum	exact	multum/adv
+297	AQVA		aqua	exact	aqua/noun
+298	AVDEO		audeo	exact	audeo/verb
+299	FLVMEN		flumen	exact	flumen/noun
+300	LEGATYS		legatus	ocr	legatus/noun; legatus/verb
+301	PORTIS		potis	flou:potis,porticus,potius	potis/adj
+302	SATIS	adv.	satis	exact	satis/adj; satis/adv; satis/prep
+303	FO	adv.	eo	ocr	eo/verb; eo/adv; -eo/suffix; -eo/suffix; eoꝶ/pron
+304	INGENIVH		ingenium	ocr	ingenium/noun
+305	OPS		ops	exact	ops/noun; Ops/name
+306	HIC	adv.	hic	exact	hic/det; hic/pron; hic/adv
+307	GLORIA		gloria	exact	gloria/noun
+308	SENTIO		sentio	exact	sentio/verb
+309	ADVERSVS	prép.	aduersus	exact	adversus/prep
+310	DIV		diu	exact	diu/adv
+311	OSTENDO		ostendo	exact	ostendo/verb
+312	DIGHVS		dignus	ocr	dignus/adj
+313	CYNCTYS		cunctus	ocr	cunctus/adj
+314	PROSVM		prosum	exact	prosum/verb
+315	INDE	adv.	inde	exact	inde/adv
+316	AGHEN		agmen	ocr	agmen/noun
+317	NE	adv. interr.	ne	exact	ne/adv; ne/conj; ne/intj; ne-/prefix; -ne/particle
+318	VERTO		uerto	exact	verto/verb
+319	NEGO		nego	exact	nego/verb
+320	OB		ob	exact	ob/prep; ob-/prefix
+321	FERRVH		ferrum	ocr	ferrum/noun
+322	LOQVOR		loquor	exact	loquor/verb
+323	PREHO		premo	ocr	premo/verb
+324	CONIVX		coniunx	flou:coniunx,cornix,conium	coniunx/noun
+325	IACRO		iacuero	flou:iacuero,inaro,iacto	iacuero/verb
+326	PEREO		pereo	exact	pereo/verb
+327	LIBERI		liberi	exact	liberi/noun
+328	MVTO	verbe	muto	exact	muto/verb; muto/noun
+329	NAVIS		nauis	exact	navis/noun
+330	VETVS		uetus	exact	vetus/adj
+331	TRANSEO		transeo	exact	transeo/verb
+332	SERVO		seruo	exact	servo/verb
+333	INTELLIGO		intellego	flou:intellego,intellectio,interlino	intellego/verb
+334	SILVA		silua	exact	silva/noun
+335	ASSVM		adsum	graphie	adsum/verb
+336	LAETVS	adject.	laetus	exact	laetus/adj; laetus/noun; Laetus/name
+337	IMPETYS		impetus	ocr	impetus/noun
+338	PRAESTO	verbe	praesto	exact	praesto/adv; praesto/verb
+339	BEATVS		beatus	exact	beatus/adj; beatus/noun
+340	AGER		ager	exact	ager/noun
+341	TOLLO		tollo	exact	tollo/verb
+342	ANTE	adv.	ante	exact	ante/prep; ante/adv; ante-/prefix
+343	STVDIVM		studium	exact	studium/noun
+344	REDEO		redeo	exact	redeo/verb
+345	SINGVLVS		singulus	exact	singulus/num
+346	ADHYC		adhuc	ocr	adhuc/adv
+347	EXCIPIO		excipio	exact	excipio/verb
+348	vSvS		usus	exact	usus/noun
+349	ACIES		acies	exact	acies/noun
+350	CEDO	verhbe	cedo	exact	cedo/verb; cedo/verb
+351	COGITO		cogito	exact	cogito/verb
+352	SVI	les siens	sui	exact	sui/pron
+353	VVLNVS		uulnus	exact	vulnus/noun
+354	FVGA		fuga	exact	fuga/noun
+355	POSTQVAM		postquam	exact	postquam/conj
+356	MYNVS		munus	ocr	munus/noun
+357	PRCVNIA		pecunia	flou:pecunia,pruna,punica	pecunia/noun
+358	LIBERTAS		libertas	exact	libertas/noun; Libertas/name
+359	CONTRA	prép.	contra	exact	contra/adv; contra/prep; contra/postp
+360	PAX		pax	exact	pax/noun; pax/intj
+361	CASVS		casus	exact	casus/noun; Casus/name
+362	CETERVM	c.c.	ceterum	exact	ceterum/noun; ceterum/adv
+363	CIVIS		ciuis	exact	civis/noun
+364	PYBLICVS	adject.	publicus	ocr	publicus/adj; publicus/noun
+365	EXSPECTO		exspecto	exact	exspecto/verb
+366	IVDICO		iudico	exact	iudico/verb
+367	LVX		lux	exact	lux/noun
+368	ORDO		ordo	exact	ordo/noun
+369	VELVI	adv.	ueli	flou:ueli,uelauni,uelut	Veli/name
+370	SOL		sol	exact	sol/noun; Sol/name
+371	IVVENIS	subst.	iuuenis	exact	iuvenis/noun; iuvenis/adj
+372	MVYLTI				
+373	SPATIVM		spatium	exact	spatium/noun
+374	LONGE		longe	exact	longe/adv
+375	VNDA		unda	exact	unda/noun
+376	ANIMAL		animal	exact	animal/noun
+377	QVICVMQVE	relatif	quicumque	exact	quicumque/pron
+378	ERIPIO		eripio	exact	eripio/verb
+379	PAVCYS		paucus	ocr	paucus/adj
+380	RESPONDEO		respondeo	exact	respondeo/verb
+381	COLO	-ere	colo	exact	colo/verb; colo/verb
+382	LITVS		litus	exact	litus/noun
+383	RAPIO		rapio	exact	rapio/verb
+384	TRISTIS		tristis	exact	tristis/adj
+385	PATRIA		patria	exact	patria/noun
+386	AIO		aio	exact	aio/verb
+387	AVRV#		aurum	exact	aurum/noun
+388	DYRVS		durus	ocr	durus/adj; Durus/name
+389	SERVVS	subst.	seruus	exact	servus/noun; servus/adj
+390	EXISTIMO		existimo	exact	existimo/verb
+391	CARMEN	le chant	carmen	exact	carmen/noun; carmen/noun
+392	TVRBA		turba	exact	turba/noun
+393	NOLO		nolo	exact	nolo/verb
+394	VICTOR		uictor	exact	victor/noun; victor/adj
+395	CVRSVS		cursus	exact	cursus/noun
+396	SOLVO		soluo	exact	solvo/verb
+397	DESVM		desum	exact	desum/verb
+398	VIX		uix	exact	vix/adv
+399	LAVDO		laudo	exact	laudo/verb
+400	OCCVPO	verbe	occupo	exact	occupo/verb
+401	SIVE	c.s.	siue	exact	sive/conj
+402	TVTVS		tutus	exact	tutus/adj
+403	AMITTO		amitto	exact	amitto/verb
+404	DOCEO		doceo	exact	doceo/verb
+405	NoSco		nosco	exact	nosco/verb
+406	SAEVVS		saeuus	exact	saevus/adj
+407	FELIX		felix	exact	felix/adj; Felix/name
+408	QVANTVS	interr.	quantus	exact	quantus/adj
+409	EFFICIO		efficio	exact	efficio/verb
+410	EXEBPLVH		exemplum	flou:exemplum	exemplum/noun
+411	MANEO		maneo	exact	maneo/verb
+412	NATVS	subst.	natus	exact	natus/noun; natus/noun
+413	PROVINCIA		prouincia	exact	provincia/noun; Provincia/name
+414	SENTENTIA		sententia	exact	sententia/noun
+415	NOX		nox	exact	nox/noun; nox/adv; Nox/name
+416	PRAESIDIVM		praesidium	exact	praesidium/noun
+417	ADICIO		adicio	exact	adicio/verb
+418	HONESTVS		honestus	exact	honestus/adj
+419	SAXVM		saxum	exact	saxum/noun
+420	VERVS		uerus	exact	verus/adj
+421	GRATVS		gratus	exact	gratus/adj
+422	MEMORIA		memoria	exact	memoria/noun
+423	MVNDVS	subst.	mundus	exact	mundus/adj; mundus/noun
+424	SALVS		salus	exact	salus/noun
+425	SIMILIS		similis	exact	similis/adj
+426	VE		ue	exact	-ve/conj; ve-/prefix
+427	TAMQVAM	adv.	tamquam	exact	tamquam/adv
+428	AFFERO		affero	exact	affero/verb
+429	AVXILIVHM		auxilium	ocr	auxilium/noun; Auxilium/name
+430	COBPONO		compono	flou:compono,corono,cobion	compono/verb
+431	VENTVS		uentus	exact	ventus/noun; ventus/noun
+432	ABSVK		absus	flou:absus,absum	absus/adj
+433	AMO		amo	exact	amo/verb
+434	IHPONO		impono	ocr	impono/verb
+435	CETERVS		ceterus	exact	ceterus/adj
+436	SPECIES		species	exact	species/noun
+437	AVRIS		auris	exact	auris/noun
+438	VMBRA		umbra	exact	umbra/noun
+439	CAEDES		caedes	exact	caedes/noun
+440	QVONTAM		quonam	flou:quonam,quoniam,quondam	quonam/adv
+441	RVRSVS		rursus	exact	rursus/adv
+442	svMo		sumo	exact	sumo/verb
+443	CETERI		cetera	flou:cetera,cotieri,citeria	cetera/noun; cetera/adv
+444	MAGNITVYDO		magnitudo	flou:magnitudo	magnitudo/noun
+445	DOWINVS		dominus	flou:dominus,duonus,donusa	dominus/noun; Dominus/name
+446	TVRPIS		turpis	exact	turpis/adj
+447	INCIPIO		incipio	exact	incipio/verb
+448	PROPTER	prép.	propter	exact	propter/adv; propter/prep; propter/postp
+449	REGIO		regio	exact	regio/noun
+450	SOCIVS	subst.	socius	exact	socius/adj; socius/noun
+451	EXTER		exter	exact	exter/adj
+452	OPTO		opto	exact	opto/verb
+453	VOTVM		uotum	exact	votum/noun
+454	FACILE		facile	exact	facile/adv
+455	PROCVL		procul	exact	procul/adv
+456	TENTO		tento	exact	tento/verb
+457	NONDVA		nondum	flou:nondum,noua,nona	nondum/adv
+458	PLEBES		plebs	flou:plebs,plebeius	plebs/noun
+459	ORBIS		orbis	exact	orbis/noun
+460	PVELLA		puella	exact	puella/noun
+461	QVIPPE	c.c.	quippe	exact	quippe/particle
+462	CLARYS		clarus	ocr	clarus/adj
+463	EXIGO		exigo	exact	exigo/verb
+464	IMNPERO		impero	flou:impero,impetro,inspergo	impero/verb
+465	SPECTO		specto	exact	specto/verb
+466	OPPIDV		oppidum	flou:oppidum,oppidius,oppius	oppidum/noun
+467	TRES		tres	exact	tres/num
+468	SCRIBO		scribo	exact	scribo/verb
+469	SER#HO		sermo	flou:sermo,sero,semo	sermo/noun
+470	VBI	adv. rel.	ubi	exact	ubi/adv
+471	QVA	relatif	qua	exact	qua/adv
+472	ADDO	e	addo	exact	addo/verb
+473	DISCO		disco	exact	disco/verb
+474	INTERFICIO		interficio	exact	interficio/verb
+475	IVGVs		iugus	exact	iugus/adj
+476	LACRIMA		lacrima	exact	lacrima/noun
+477	LATYS	subst.	latus	ocr	latus/verb; latus/adj; latus/noun
+478	CONTINGO	arriver	contingo	exact	contingo/verb
+479	SATIS	adject.	satis	exact	satis/adj; satis/adv; satis/prep
+480	OFFICIVM		officium	exact	officium/noun
+481	CONSTITVO		constituo	exact	constituo/verb
+482	INGRATVS		ingratus	exact	ingratus/adj
+483	MVRVS		murus	exact	murus/noun
+484	ODIVA		oliua	flou:oliua,odium,odi	oliva/noun
+485	VSQVE		usque	exact	usque/adv; usque/prep
+486	ACCEDO		accedo	exact	accedo/verb
+487	ADEO	adv.	adeo	exact	adeo/adv; adeo/verb
+488	FORMA		forma	exact	forma/noun
+489	INTERIN		interlino	flou:interlino,intercino,interne	interlino/verb
+490	AYCTOR		auctor	ocr	auctor/noun
+491	FACILIS		facilis	exact	facilis/adj
+492	POTIVS		potius	exact	potius/adv
+493	CVPIO		cupio	exact	cupio/verb
+494	VITIMVS		ultimus	flou:ultimus,uitus,uitis	ultimus/adj
+495	EXERCEO		exerceo	exact	exerceo/verb
+496	IBI		ibi	exact	ibi/adv
+497	NOCEO		noceo	exact	noceo/verb
+498	PERDO		perdo	exact	perdo/verb
+499	AMICITIA		amicitia	exact	amicitia/noun
+500	AMNIS		amnis	exact	amnis/noun
+501	APPELLO	-are	appello	exact	appello/verb; appello/verb
+502	IDEO		ideo	exact	ideo/adv
+503	TANDEM		tandem	exact	tandem/adv
+504	DVBITO		dubito	exact	dubito/verb
+505	INFERVS		inferus	exact	inferus/adj
+506	LITTERA		littera	exact	littera/noun
+507	PRIOR		prior	exact	prior/adj
+508	CLAVDO	fermer	claudo	exact	claudo/verb
+509	MV¥LTITVDO		multitudo	exact	multitudo/noun
+510	Ivvo		iuuo	exact	iuvo/verb
+511	VESTIS		uestis	exact	vestis/noun
+512	VNQVAM		umquam	ocr	umquam/adv
+513	IMPERATOR		imperator	exact	imperator/noun
+514	ORATIO		oratio	exact	oratio/noun
+515	FEMINA		femina	exact	femina/noun
+516	LAVS		laus	exact	laus/noun; Laus/name
+517	FLAMMA		flamma	exact	flamma/noun; Flamma/name
+518	QVAMVIS	c.s.	quamuis	exact	quamvis/adv; quamvis/conj
+519	ORIOR		orior	exact	orior/verb
+520	PROHIBEO		prohibeo	exact	prohibeo/verb
+521	QVAMQVAN	c.s.	quamquam	ocr	quamquam/conj
+522	CAHPYS	la plaine	campus	ocr	campus/noun
+523	SVPER	prép.	super	exact	super/prep; super/adv; super-/prefix
+524	TEGO		tego	exact	tego/verb
+525	ETIAMNSI		etiamsi	flou:etiamsi,etiamnum	etiamsi/conj
+526	FRANGO		frango	exact	frango/verb
+527	NOBILIS	adject.	nobilis	exact	nobilis/adj
+528	POTESTAS		potestas	exact	potestas/noun
+529	SEDES		sedes	exact	sedes/noun
+530	ERRO	verbe	erro	exact	erro/verb; erro/noun
+531	LEGO	-ere	lego	exact	lego/verb; lego/verb
+532	HORA		hora	exact	hora/noun
+533	CRISEN		crimen	flou:crimen,crismon	crimen/noun
+534	METVO		metuo	exact	metuo/verb
+535	QVALIS	relatif	qualis	exact	qualis/det
+536	QVEROR		queror	exact	queror/verb
+537	DIVIDO		diuido	exact	divido/verb
+538	VXOR		uxor	exact	uxor/noun
+539	AVC		auca	flou:auca,ac,ausci	auca/noun
+540	BXEO		beo	flou:beo,bebo	beo/verb
+541	SIDVS		sidus	exact	sidus/noun; Sidus/name
+542	CONTEMNO		contemno	exact	contemno/verb
+543	INTRA	prép.	intra	exact	intra/prep; intra/adv
+544	NESCIO		nescio	exact	nescio/verb
+545	RETINEO		retineo	exact	retineo/verb
+546	COHORS		cohors	exact	cohors/noun
+547	ADEO	verbe	adeo	exact	adeo/adv; adeo/verb
+548	DESINO		desino	exact	desino/verb
+549	GAVDEO		gaudeo	exact	gaudeo/verb
+550	AVGEO		augeo	exact	augeo/verb
+551	INCERTVS		incertus	exact	incertus/adj; incertus/noun
+552	MOLLIS		mollis	exact	mollis/adj
+553	TECTVH		tectum	ocr	tectum/noun
+554	INTERSVHA		interula	flou:interula,intersum,interse	interula/noun
+555	ASPICIO		aspicio	exact	aspicio/verb
+556	IVDICIVM		iudicium	exact	iudicium/noun
+557	TIMOR		timor	exact	timor/noun
+558	CVR	interr.	cur	exact	cur/adv
+559	FERA		fera	exact	fera/noun
+560	KALE				
+561	PERMITTO		permitto	exact	permitto/verb
+562	TERGVS		tergus	exact	tergus/noun
+563	VICTORIA		uictoria	exact	Victoria/name; victoria/noun
+564	PFARBARYS	subst.			
+565	LIBER	adject.	liber	exact	liber/adj; liber/noun; Liber/name
+566	COMBYNIS		communis	flou:communis,cominius,comenius	communis/adj
+567	CONFERO		confero	exact	confero/verb
+568	MHISCEO		misceo	flou:misceo,miscellio	misceo/verb
+569	ALIQVANDO		aliquando	exact	aliquando/adv
+570	PYGNA		pugna	ocr	pugna/noun
+571	OPVS	(indéclinable)	opus	exact	opus/noun; Opus/name
+572	AEQVVYS		aequus	flou:aequus,aequicus,aqueus	aequus/adj
+573	DEFENDO		defendo	exact	defendo/verb
+574	HIROR		miror	ocr	miror/verb
+575	PLENVS		plenus	exact	plenus/adj
+576	PROPE	adv.	prope	exact	prope/adv; prope/prep
+577	PARCO		parco	exact	parco/verb
+578	SVPPLICIVM		supplicium	exact	supplicium/noun
+579	CARVS		carus	exact	carus/adj
+580	CERTE		certe	exact	certe/adv
+581	DIVERSVS		diuersus	exact	diversus/adj
+582	CLASSIS		classis	exact	classis/noun
+583	CONCEDO		concedo	exact	concedo/verb
+584	CONVENIO		conuenio	exact	convenio/verb
+585	NOSTRI		noster	flou:noster,nostrum,nostras	noster/det
+586	DIVITIAE		diuitiae	exact	divitiae/noun
+587	INVIDIA		inuidia	exact	invidia/noun
+588	NORBYS		morbus	ocr	morbus/noun
+589	VALEO		ualeo	exact	valeo/verb
+590	FALLO		fallo	exact	fallo/verb
+591	OCCVRRO		occurro	exact	occurro/verb
+592	STATVO		statuo	exact	statuo/verb
+593	NAMQVE		namque	exact	namque/conj
+594	DEXTERA		dextera	exact	dextera/noun
+595	PRAETEREA		praeterea	exact	praeterea/adv
+596	ROGO		rogo	exact	rogo/verb
+597	BREVIS		breuis	exact	brevis/adj; brevis/noun; brevis/noun; brevis/noun
+598	DESERO	deserui	desero	exact	desero/verb
+599	PYGNO		pugno	ocr	pugno/verb
+600	QVEMADMODVH	rel.	quemadmodum	ocr	quemadmodum/adv
+601	RELIQVVS		reliquus	exact	reliquus/adj
+602	TEMPLVM		templum	exact	templum/noun
+603	SAPIENTIA		sapientia	exact	sapientia/noun; Sapientia/name
+604	MALIORES				
+605	ARBOR		arbor	exact	arbor/noun
+606	FACIES		facies	exact	facies/noun
+607	OCCIDO	(dérivé de CABDO)	occido	exact	occido/verb; occido/verb
+608	SICVT	adv.	sicut	exact	sicut/adv; sicut/conj
+609	TERTIVS		tertius	exact	tertius/num; Tertius/name
+610	COMMITTO		committo	exact	committo/verb
+611	CONSVLO		consulo	exact	consulo/verb
+612	LVMEN		lumen	exact	lumen/noun
+613	NECESSE		necesse	exact	necesse/adj; necesse/adv
+614	OTIVM		otium	exact	otium/noun
+615	AVFERO		aufero	exact	aufero/verb
+616	CONTRA	adv.	contra	exact	contra/adv; contra/prep; contra/postp
+617	SOMNVS		somnus	exact	somnus/noun
+618	SVBEO		subeo	exact	subeo/verb
+619	VERVH	la vérité	uerum	ocr	verum/adv; verum/conj; verum/noun
+620	AGITO		agito	exact	agito/verb
+621	ARA		ara	exact	ara/noun
+622	REGO		rego	exact	rego/verb
+623	CLAMOR		clamor	exact	clamor/noun
+624	CONSTO		consto	exact	consto/verb
+625	QVOMODO	interr.	quomodo	exact	quomodo/adv
+626	VNDE	relatif	unde	exact	unde/adv
+627	PRAETER	prép.	praeter	exact	praeter-/prefix; praeter/prep
+628	PRETIVM		pretium	exact	pretium/noun
+629	ACCIDO	(dérivé de CADO)	accido	exact	accido/verb; accido/verb
+630	NOTVS	adject.	notus	exact	notus/adj; notus/verb; Notus/name
+631	PRAEBEO		praebeo	exact	praebeo/verb
+632	PRAEDA		praeda	exact	praeda/noun
+633	STATIN		statim	ocr	statim/adv
+634	DONVH		donum	ocr	donum/noun
+635	POTENS		poenus	flou:poenus,patens,pons	Poenus/noun
+636	PROCEDO		procedo	exact	procedo/verb
+637	REGIVS		regius	exact	regius/adj
+638	SACER		sacer	exact	sacer/adj; sacer/adj
+639	TRIBVNVS		tribunus	exact	tribunus/noun
+640	PVLCHER		pulcher	exact	pulcher/adj
+641	DVLCLIS		dulcis	flou:dulcis,ducalis,dulcitas	dulcis/adj
+642	OPORTET	y	oportet	exact	oportet/verb
+643	FORTE		forte	exact	forte/adv
+644	PELLO		pello	exact	pello/verb
+645	SPERO		spero	exact	spero/verb
+646	FACINVS		facinus	exact	facinus/noun
+647	PATEO		pateo	exact	pateo/verb
+648	ADVERSVS	adject.	aduersus	exact	adversus/prep
+649	GIGNO		gigno	exact	gigno/verb
+650	INFERO		infero	exact	infero/verb
+651	PREX		prex	exact	prex/noun
+652	SVPERSVM		supersum	exact	supersum/verb
+653	DECERNO		decerno	exact	decerno/verb
+654	DVBIVS		dubius	exact	dubius/adj
+655	CANO		cano	exact	cano/verb
+656	FACTVM		factum	exact	factum/noun
+657	QVARE	interr.	quare	exact	quare/adv
+658	ABEO		abeo	exact	abeo/verb
+659	PLEO		pleo	exact	pleo/verb
+660	POSCO		posco	exact	posco/verb
+661	REPERIO		reperio	exact	reperio/verb
+662	EXPERIOR		experior	exact	experior/verb
+663	REPETO		repeto	exact	repeto/verb
+664	TELLVS		tellus	exact	tellus/noun; Tellus/noun
+665	TORQVEO		torqueo	exact	torqueo/verb
+666	AFFECTVS	subst.	affectus	exact	affectus/noun
+667	COMES		comes	exact	comes/noun
+668	DEFICIO		deficio	exact	deficio/verb
+669	FVNDO	-ere	fundo	exact	fundo/verb; fundo/verb; fundo/verb
+670	LIBIDO		libido	exact	libido/noun
+671	PRAEMIVM		praemium	exact	praemium/noun
+672	CONTINEO		contineo	exact	contineo/verb
+673	DISCEDO		discedo	exact	discedo/verb
+674	DONO		dono	exact	dono/verb
+675	MEMBRVS		membrum	flou:membrum,merus,membresa	membrum/noun
+676	NEGOTIVM		negotium	exact	negotium/noun
+677	VARIVS		uarius	exact	varius/adj; Varius/name
+678	YNDIQVE		undique	ocr	undique/adv
+679	DECVS		decus	exact	decus/noun
+680	FALSVS		falsus	exact	falsus/verb; falsus/noun
+681	IACTO		iacto	exact	iacto/verb
+682	OLIM		olim	exact	olim/adv
+683	PROFICISCOR		proficiscor	exact	proficiscor/verb
+684	SVYSTINEO		sustineo	flou:sustineo,susiane	sustineo/verb
+685	VVLGVS		uulgus	exact	vulgus/noun
+686	ACER	adject.	acer	exact	acer/adj; acer/noun
+687	ANIMA		anima	exact	anima/noun
+688	CONDO		condo	exact	condo/verb
+689	DEDVCO		deduco	exact	deduco/verb
+690	FVROR	subst.	furor	exact	furor/verb; furor/noun
+691	ILLIC	adv.	illic	exact	illic/pron; illic/adv
+692	VIRGO		uirgo	exact	virgo/noun; virgo/adj; Virgo/name; Virgo/name
+693	CRESCO		cresco	exact	cresco/verb
+694	DISITTO		dimitto	flou:dimitto,disto,disiecto	dimitto/verb
+695	IRASCOR		irascor	exact	irascor/verb
+696	PERTINEO		pertineo	exact	pertineo/verb
+697	PROPERO		propero	exact	propero/verb
+698	SINVS		sinus	exact	sinus/noun
+699	SPIRITVS		spiritus	exact	spiritus/noun
+700	DENIQVE	adv.	denique	exact	denique/adv
+701	FRONS	frontis.	frons	exact	frons/noun; frons/noun
+702	PROMITTO		promitto	exact	promitto/verb
+703	VTRVM		utrum	exact	utrum/conj
+704	ALITER		aliter	exact	aliter/adv
+705	CAEDO		caedo	exact	caedo/verb
+706	CETERA		cetera	exact	cetera/noun; cetera/adv
+707	INITIVM		initium	exact	initium/noun
+708	MOROR,Ss	attarder	morosus	flou:morosus,moror,mordosus	morosus/adj; morosus/adj
+709	MOTYS		motus	ocr	motus/noun
+710	SENEX	subst.	senex	exact	senex/noun; senex/adj
+711	TVEOR		tueor	exact	tueor/verb
+712	CVRRVS		currus	exact	currus/noun
+713	IGNOTVS		ignotus	exact	ignotus/adj
+714	PROBO		probo	exact	probo/verb
+715	QVONDAM		quondam	exact	quondam/adv
+716	DIVES		diues	exact	dives/adj; dives/noun
+717	FUNVS		funus	exact	funus/noun
+718	OPERA		opera	exact	opera/noun
+719	VINCVLVM		uinculum	exact	vinculum/noun
+720	TEMPESTAS		tempestas	exact	tempestas/noun
+721	DAMNO		damno	exact	damno/verb
+722	HAEREO		haereo	exact	haereo/verb
+723	PARATVS	aiject.	paratus	exact	paratus/noun
+724	PATRIVS		patrius	exact	patrius/adj
+725	QVO	adv. rel. (lieu)	quo	exact	quo/adv; quoꝝ/pron
+726	IVNGO		iungo	exact	iungo/verb
+727	NVMEN		numen	exact	numen/noun
+728	QVANTVYM	adv. rel.	quantum	flou:quantum,quintum,quartum	quantum/noun; quantum/adv
+729	TENDO		tendo	exact	tendo/verb; tendo/noun
+730	VASTVS		uastus	exact	vastus/adj
+731	CIRCA	prép.	circa	exact	circa/adv; circa/prep; circa/postp; circa/noun; circa/noun
+732	EDO	edere	edo	exact	edo/verb; edo/verb; -edo/suffix
+733	GRADVS		gradus	exact	gradus/noun
+734	PYDOR		pudor	ocr	pudor/noun
+735	FORVM	le forum	forum	exact	forum/noun
+736	IMPLEO		impleo	exact	impleo/verb
+737	NVDVS		nudus	exact	nudus/adj
+738	OMITTO		omitto	exact	omitto/verb
+739	DEFERO		defero	exact	defero/verb
+740	DONEC		donec	exact	donec/conj
+741	MATERIA		materia	exact	materia/noun
+742	MOENIA		moenia	exact	moenia/noun
+743	MONEO		moneo	exact	moneo/verb
+744	PAVCI		pauci	exact	pauci/noun
+745	REOR		reor	exact	reor/verb
+746	SEV	c.s.	seu	exact	seu/conj
+747	VEHO		ueho	exact	veho/verb
+748	VINVH		uinum	ocr	vinum/noun
+749	VOLYNTAS		uoluntas	ocr	voluntas/noun
+750	CAREO		careo	exact	careo/verb
+751	INTRO	verbe	intro	exact	intro/verb; intro/adv; intro-/prefix
+752	PARITER		pariter	exact	pariter/adv
+753	PRECOR		precor	exact	precor/verb
+754	RIPA		ripa	exact	ripa/noun; Ripa/name
+755	RVMPO		rumpo	exact	rumpo/verb
+756	ANTEQVAM		antequam	exact	antequam/conj
+757	ANTIOVYS		antiquus	ocr	antiquus/adj
+758	CORNV		cornu	exact	cornu/noun
+759	GAVDIVM		gaudium	exact	gaudium/noun
+760	OFFERO		offero	exact	offero/verb
+761	PAYLO		paulo	ocr	paulo/adv
+762	SEDEO		sedeo	exact	sedeo/verb
+763	SOROR		soror	exact	soror/noun
+764	TERREO		terreo	exact	terreo/verb
+765	FLYCTVS		fluctus	ocr	fluctus/noun
+766	POTENTIA		potentia	exact	potentia/noun; Potentia/name
+767	SVPERO		supero	exact	supero/verb
+768	CONTENTVS	content	contentus	exact	contentus/adj
+769	NEMVS		nemus	exact	nemus/noun
+770	CYSTOS		custos	ocr	custos/noun
+771	EXSILIVM		exsilium	exact	exsilium/noun
+772	INTEGER		integer	exact	integer/adj
+773	MVLTO	adv.	multo	exact	multo/verb; multo/adv
+774	OBICIO		obicio	exact	obicio/verb
+775	SOLVM	subst.	solum	exact	solum/noun; solum/adv
+776	APPAREO		appareo	exact	appareo/verb
+777	IMPELLO		impello	exact	impello/verb
+778	PECYS	-oris	pecus	ocr	pecus/noun; pecus/noun
+779	PONDYS		pondus	ocr	pondus/noun
+780	PRAECEPTVM		praeceptum	exact	praeceptum/noun
+781	SVPRA	prép.	supra	exact	supra/adv; supra/prep; supra-/prefix
+782	AESTIMO		aestimo	exact	aestimo/verb
+783	COMA		coma	exact	coma/noun
+784	FATEOR		fateor	exact	fateor/verb
+785	HORA		hora	exact	hora/noun
+786	MEMINI-		memini	exact	memini/verb; Memini/name
+787	PHILOSOPHIA		philosophia	exact	philosophia/noun
+788	SENSVS		sensus	exact	sensus/noun
+789	SPARGO	verbe	spargo	exact	spargo/verb
+790	ADMO'VEO		admoueo	exact	admoveo/verb
+791	CONSISTO		consisto	exact	consisto/verb
+792	QVIES		quies	exact	quies/noun
+793	SECVRVS		securus	exact	securus/adj
+794	AVCTORITAS		auctoritas	exact	auctoritas/noun
+795	CVPIDITAS		cupiditas	exact	cupiditas/noun
+796	DELIGO	-ere	deligo	exact	deligo/verb; deligo/verb
+797	NECESSARIVS	adject.	necessarius	exact	necessarius/adj; necessarius/noun
+798	CITO	adv.	cito	exact	cito/adv; cito/verb
+799	cVRO		curo	exact	curo/verb
+800	SACRVM		sacrum	exact	sacrum/noun
+801	SORS		sors	exact	sors/noun
+802	AVRA		aura	exact	aura/noun
+803	EXTRA	prép.	extra	exact	extra/adv; extra/prep
+804	ORO		oro	exact	oro/verb
+805	POST	adv.	post	exact	post/prep; post/adv; post-/prefix
+806	QvOc.S		quo	exact	quo/adv; quoꝝ/pron
+807	TAMQVAN	c.s.	tamquam	ocr	tamquam/adv
+808	TANGO		tango	exact	tango/verb
+809	VALIDVS		ualidus	exact	validus/adj
+810	FLECTO		flecto	exact	flecto/verb
+811	PEDES		pedes	exact	pedes/noun; pedes/adj
+812	ADDVCO		adduco	exact	adduco/verb
+813	PLERIQVE		plerique	exact	plerique/noun
+814	PRAESENS		praesens	exact	praesens/verb
+815	RVO		ruo	exact	ruo/verb; ruo/verb
+816	CERTAMEN		certamen	exact	certamen/noun
+817	PENDEO		pendeo	exact	pendeo/verb
+818	PRAECEPS	adject.	praeceps	exact	praeceps/adj; praeceps/adv; praeceps/noun
+819	QVOTIENS	relatif	quotiens	exact	quotiens/adv
+820	REMEDIVM		remedium	exact	remedium/noun
+821	COLLOCO		colloco	exact	colloco/verb
+822	IVSTVS		iustus	exact	iustus/adj; Justus/name
+823	NYNTIO		nuntio	ocr	nuntio/verb
+824	RESPICIO		respicio	exact	respicio/verb
+825	DESIDERO		desidero	exact	desidero/verb
+826	POSTERVS		posterus	exact	posterus/adj
+827	PRIVATVS		priuatus	exact	privatus/adj; privatus/noun
+828	TANTVM	adj.—pr.	tantum	exact	tantum/adv
+829	TENER		tener	exact	tener/adj
+830	AEQVOR		aequor	exact	aequor/noun
+831	CONTENDO		contendo	exact	contendo/verb
+832	REMITTO		remitto	exact	remitto/verb
+833	TENVIS		tenuis	exact	tenuis/adj
+834	GLADIVS		gladius	exact	gladius/noun
+835	IHAGO		imago	ocr	imago/noun
+836	NECESSITAS		necessitas	exact	necessitas/noun
+837	QVIN	c.s.	quin	exact	quin/adv; quin/conj; quin/pron
+838	DIFFICILIS		difficilis	exact	difficilis/adj
+839	EQVITATVS	(dérivé de EQVES)	equitatus	exact	equitatus/noun; equitatus/noun
+840	VESTIGIVM		uestigium	exact	vestigium/noun
+841	CONVERTO		conuerto	exact	converto/verb
+842	BFFVNDO				
+843	EXCVYIIO		excutio	flou:excutio,excisio,excipio	excutio/verb
+844	FRVSTRA		frustra	exact	frustra/adv
+845	INCIDO	(dérivé de CADO)	incido	exact	incido/verb; incido/verb
+846	MVLTVM	subst.	multum	exact	multum/adv
+847	REVERTOR		reuertor	exact	revertor/verb
+848	REVS		reus	exact	reus/adj; reus/noun
+849	VTILIS		utilis	exact	utilis/adj
+850	INSIDIAE		insidiae	exact	insidiae/noun
+851	LIMEN		limen	exact	limen/noun
+852	QVO	adv. interr.	quo	exact	quo/adv; quoꝝ/pron
+853	SVRGO		surgo	exact	surgo/verb
+854	HABITVS	subst.	habitus	exact	habitus/noun; Habitus/name
+855	LABOR	verbe	labor	exact	labor/noun; labor/verb
+856	PRAETOR		praetor	exact	praetor/noun
+857	QVO	adv. (differ. mesure)	quo	exact	quo/adv; quoꝝ/pron
+858	ARX		arx	exact	arx/noun
+859	CVRRO		curro	exact	curro/verb
+860	FAX		fax	exact	fax/noun
+861	IMHO		inno	ocr	inno/verb
+862	VACO		uaco	exact	vaco/verb
+863	VETO		ueto	exact	veto/verb; veto/intj
+864	EXITVS		exitus	exact	exitus/noun
+865	MARITVS	subst.	maritus	exact	maritus/adj; maritus/noun
+866	MEMORO		memoro	exact	memoro/verb
+867	ONVS		onus	exact	onus/noun
+868	OPINIO		opinio	exact	opinio/noun
+869	PERFERO		perfero	exact	perfero/verb
+870	PORTA		porta	exact	porta/noun
+871	RECTVS		rectus	exact	rectus/verb
+872	CONFICIO		conficio	exact	conficio/verb
+873	CVLTVS	subst.	cultus	exact	cultus/verb; cultus/noun
+874	INFELIX		infelix	exact	infelix/adj
+875	NEFAS		nefas	exact	nefas/noun
+876	VNDE	interr.	unde	exact	unde/adv
+877	INVITVS		inuitus	exact	invitus/adj
+878	MAGISTRATVS		magistratus	exact	magistratus/noun
+879	PAVPERTAS		paupertas	exact	paupertas/noun
+880	PROPRIVS		proprius	exact	proprius/adj
+881	QVANTVM	adj.-pr. interr. Tay	quantum	exact	quantum/noun; quantum/adv
+882	CORRVMPO		corrumpo	exact	corrumpo/verb
+883	DETRAHO		detraho	exact	detraho/verb
+884	INSTO		insto	exact	insto/verb
+885	INTVEOR		intueor	exact	intueor/verb
+886	LATEO		lateo	exact	lateo/verb
+887	RECENS	adject.	recens	exact	recens/adj; recens/adv
+888	APERIO		aperio	exact	aperio/verb
+889	CERNO		cerno	exact	cerno/verb
+890	CONDICIO		condicio	exact	condicio/noun
+891	EFFERO	efferre	effero	exact	effero/verb; effero/verb
+892	EXSTINGVO		exstinguo	exact	exstinguo/verb
+893	OPPRIMO		opprimo	exact	opprimo/verb
+894	PECCO		pecco	exact	pecco/verb
+895	TESTIS	le témoin	testis	exact	testis/noun; testis/noun
+896	AEQVE		aeque	exact	aeque/adv
+897	AES		aes	exact	aes/noun
+898	FIGO		figo	exact	figo/verb
+899	QVATVOR		quattuor	flou:quattuor,quaestor,quatio	quattuor/num
+900	REVOCO		reuoco	exact	revoco/verb
+901	MORTALIS	subst.	mortalis	exact	mortalis/adj
+902	DESCENDO		descendo	exact	descendo/verb
+903	FINGO		fingo	exact	fingo/verb
+904	IMPIVS		impius	exact	impius/adj
+905	INEO		ineo	exact	ineo/verb
+906	SAECVLVM		saeculum	exact	saeculum/noun
+907	SOLVM	adv.	solum	exact	solum/noun; solum/adv
+908	VACVVS		uacuus	exact	vacuus/adj
+909	ALO		alo	exact	alo/verb
+910	ASPER		asper	exact	asper/adj
+911	CIBYS		cibus	ocr	cibus/noun
+912	DEA		dea	exact	dea/noun
+913	DIFFERO		differo	exact	differo/verb
+914	PELICITAS		publicitas	flou:publicitas,pellicius,pelicatus	publicitas/noun
+915	FESSVS		fessus	exact	fessus/adj
+916	HORTOR		hortor	exact	hortor/verb
+917	ITEM		item	exact	item/adv
+918	QVOD	c.c.	quod	exact	quod/adv; quod/conj
+919	ADMITTO		admitto	exact	admitto/verb
+920	COLLIGO	-ere	colligo	exact	colligo/verb; colligo/verb
+921	FERE		fere	exact	fere/adv
+922	GREX		grex	exact	grex/noun
+923	LINGVA		lingua	exact	lingua/noun
+924	MILITARIS		militaris	exact	militaris/adj; militaris/noun
+925	QVASI	adv.	quasi	exact	quasi/conj
+926	RARVS		rarus	exact	rarus/adj; Rarus/name
+927	SEMEL		semel	exact	semel/adv
+928	VEREOR		uereor	exact	vereor/verb
+929	AETERNVS		aeternus	exact	aeternus/adj
+930	AVREVS	adject.	aureus	exact	aureus/adj; aureus/noun
+931	INSVLA		insula	exact	insula/noun; Insula/name
+932	IVDEX		iudex	exact	iudex/noun
+933	QVEMADMODVM	interr.	quemadmodum	exact	quemadmodum/adv
+934	VITO		uito	exact	vito/verb
+935	ADMONEO		admoneo	exact	admoneo/verb
+936	CENSEO		censeo	exact	censeo/verb
+937	CONSEQVOR		consequor	exact	consequor/verb
+938	FAMILIA		familia	exact	familia/noun
+939	LATE		late	exact	late/adv
+940	PAREO		pareo	exact	pareo/verb
+941	RECEDO		recedo	exact	recedo/verb
+942	TRANSPERO		transpiro	flou:transpiro,transfero,transeo	transpiro/verb
+943	VEL	adv.	uel	exact	vel/conj; vel/adv
+944	CLADES		clades	exact	clades/noun
+945	DISPONO		dispono	exact	dispono/verb
+946	EGREGIVS		egregius	exact	egregius/adj
+947	INGREDIOR		ingredior	exact	ingredior/verb
+948	NVMERO	verbe	numero	exact	numero/verb; numero/adv
+949	OBSTO		obsto	exact	obsto/verb
+950	PERDVCO		perduco	exact	perduco/verb
+951	PRIMO		primo	exact	primo/adv
+952	ROBVR		robur	exact	robur/noun
+953	SANCTVS		sanctus	exact	sanctus/verb; sanctus/noun
+954	SINO		sino	exact	sino/verb
+955	VAGYS		uagus	ocr	vagus/adj
+956	VENENVM		uenenum	exact	venenum/noun
+957	ARDEO		ardeo	exact	ardeo/verb
+958	EFFVGIO		effugio	exact	effugio/verb
+959	EXCITO		excito	exact	excito/verb
+960	INPESTVS		infestus	flou:infestus,incestus,ineptus	infestus/adj
+961	NATIO	(dérivé de NASCOR)	natio	exact	natio/noun
+962	AVARITIA		auaritia	exact	avaritia/noun
+963	CERVIX		ceruix	exact	cervix/noun
+964	DIRVS		dirus	exact	dirus/adj
+965	EVENIO		euenio	exact	evenio/verb
+966	FEROX		ferox	exact	ferox/adj
+967	IGNARVS		ignarus	exact	ignarus/adj
+968	PORTVS		portus	exact	portus/noun; Portus/name
+969	RATIS		ratis	exact	ratis/noun
+970	RESISTO		resisto	exact	resisto/verb
+971	TORMENTVM		tormentum	exact	tormentum/noun
+972	VLTRO		ultro	exact	ultro/adv
+973	ARGENTVM		argentum	exact	argentum/noun
+974	DECET		decet	exact	decet/verb
+975	DOLEO		doleo	exact	doleo/verb
+976	EGREDLOR		egredior	flou:egredior,egredere	egredior/verb
+977	QVANTVM	adj.-pr. rel.	quantum	exact	quantum/noun; quantum/adv
+978	CENTVH		centum	ocr	centum/num
+979	DOLVS		dolus	exact	dolus/noun
+980	Ictvs		ictus	exact	ictus/noun
+981	LIBET		libet	exact	libet/verb; -libet/suffix
+982	OBLIVISCOR		obliuiscor	exact	obliviscor/verb
+983	SVPERBVS	adject.	superbus	exact	superbus/adj; Superbus/name
+984	DISCRIMEN		discrimen	exact	discrimen/noun
+985	FERVS	adject.	ferus	exact	ferus/adj; ferus/noun
+986	FILIA		filia	exact	filia/noun
+987	LABORO		laboro	exact	laboro/verb
+988	LVXVRIA		luxuria	exact	luxuria/noun
+989	MOLES		moles	exact	moles/noun
+990	SECVNDVS	adject.	secundus	exact	secundus/num; secundus/adj; Secundus/name
+991	TVRBO	verbe	turbo	exact	turbo/noun; turbo/verb
+992	COLOR		color	exact	color/noun
+993	DELECTO		delecto	exact	delecto/verb
+994	FORAMEN		foramen	exact	foramen/noun
+995	aVMVS		auus	flou:auus,alumnus,ausus	avus/noun; Avus/name
+996	INVADO		inuado	exact	invado/verb
+997	OBSIDEOQ		obsideo	flou:obsideo,obsido,obsidio	obsideo/verb
+998	PRIVS		prius	exact	prius/adv
+999	SENECTVS	subst,.	senectus	exact	senectus/adj; senectus/noun
+1000	VBI	adv. inteérr.	ubi	exact	ubi/adv
+1001	CENTVRIO	subst.	centurio	exact	centurio/verb; centurio/noun
+1002	ERROR		error	exact	error/noun
+1003	FAMES		fames	exact	fames/noun
+1004	FONS		fons	exact	fons/noun
+1005	LAEDO		laedo	exact	laedo/verb
+1006	LICET	c.sS.	licet	exact	licet/verb
+1007	ODI		odi	exact	odi/verb
+1008	PERPETVVS		perpetuus	exact	perpetuus/adj
+1009	DICTVM		dictum	exact	dictum/noun
+1010	LYCTVS		lyctus	exact	Lyctus/name
+1011	NIMIS		nimis	exact	nimis/adv
+1012	SVADEO		suadeo	exact	suadeo/verb
+1013	ECCE		ecce	exact	ecce/intj
+1014	IMMORTALIS		immortalis	exact	immortalis/adj
+1015	MAESTVS		maestus	exact	maestus/adj
+1016	PIETAS		pietas	exact	pietas/noun
+1017	PRAECIPIO		praecipio	exact	praecipio/verb
+1018	SILENTIVM		silentium	exact	silentium/noun
+1019	SONO	-are	sono	exact	sono/verb
+1020	TENEBRAE		tenebrae	exact	tenebrae/noun
+1021	VRO		uro	exact	uro/verb
+1022	AEGER	adject.	aeger	exact	aeger/adj; aeger/noun
+1023	AGNOSCO		agnosco	exact	agnosco/verb
+1024	CONSVETYDO		consuetudo	ocr	consuetudo/noun
+1025	CONSVMO		consumo	exact	consumo/verb
+1026	ELOQVENTIA		eloquentia	exact	eloquentia/noun
+1027	EXIGVVS		exiguus	exact	exiguus/adj; exiguus/noun
+1028	FLVO		fluo	exact	fluo/verb
+1029	HIEMS		hiems	exact	hiems/noun
+1030	INSTITVO		instituo	exact	instituo/verb
+1031	INTERROGO		interrogo	exact	interrogo/verb
+1032	LIBER	subst.	liber	exact	liber/adj; liber/noun; Liber/name
+1033	PERGO		pergo	exact	pergo/verb
+1034	QVALIS	interr.	qualis	exact	qualis/det
+1035	CIVILIS		ciuilis	exact	civilis/adj; Civilis/name
+1036	CONSPECTVS	subst.	conspectus	exact	conspectus/noun
+1037	DIGNITAS		dignitas	exact	dignitas/noun
+1038	HERBA		herba	exact	herba/noun
+1039	HERCVLES		hercules	exact	Hercules/name
+1040	IMPEDIO		impedio	exact	impedio/verb
+1041	PRAEFECTYS		praefectus	ocr	praefectus/noun
+1042	VINCIO		uincio	exact	vincio/verb
+1043	COLLV		collum	flou:collum,colludo,colluco	collum/noun
+1044	EXITIVA		exitium	flou:exitium,exitus,exitiosus	exitium/noun
+1045	FRYMENTVM		frumentum	ocr	frumentum/noun
+1046	INTENDO		intendo	exact	intendo/verb
+1047	IRATVS		iratus	exact	iratus/verb
+1048	MODICVS		modicus	exact	modicus/adj
+1049	NINIVS		ninnius	flou:ninnius,nonius,ninnus	Ninnius/name
+1050	VT	adv. interr.	ut	exact	ut/adv; ut/conj
+1051	ATER		ater	exact	ater/adj
+1052	CESSO		cesso	exact	cesso/verb
+1053	CVLPA		culpa	exact	culpa/noun
+1054	EPISTOLA		epistola	exact	epistola/noun
+1055	INIQVVS	adject.	iniquus	exact	iniquus/adj
+1056	NVBES		nubes	exact	nubes/noun
+1057	NVNTIVS	subst.	nuntius	exact	nuntius/noun
+1058	OBTINEO		obtineo	exact	obtineo/verb
+1059	PAVLATIM		paulatim	exact	paulatim/adv
+1060	PROPONO		propono	exact	propono/verb
+1061	TRACTO		tracto	exact	tracto/verb
+1062	CONSPIC		conspicor	flou:conspicor,conspicio,conspiro	conspicor/verb
+1063	FRAVS		fraus	exact	fraus/noun
+1064	INTEREA		interea	exact	interea/adv
+1065	ORA		ora	exact	ora/noun
+1066	PARIO	-ere	pario	exact	pario/verb; pario/verb
+1067	PROPINOQVVS		propinquus	flou:propinquus,perpropinquus,propinquo	propinquus/adj
+1068	ROTA		rota	exact	rota/noun
+1069	TEMPERO		tempero	exact	tempero/verb
+1070	CREBER		creber	exact	creber/adj
+1071	EXRITTO		exorbito	flou:exorbito,exercito,excito	exorbito/verb
+1072	HVMILIS		humilis	exact	humilis/adj
+1073	IMMINEO		immineo	exact	immineo/verb
+1074	INSTRVO		instruo	exact	instruo/verb
+1075	ITERVM		iterum	exact	iterum/adv
+1076	PLACIDYS		placidus	ocr	placidus/adj; Placidus/name
+1077	QVANTO	interr.	quanto	exact	quanto/adv
+1078	SVBITO		subito	exact	subito/adv
+1079	TRIBVO		tribuo	exact	tribuo/verb
+1080	VRGEO		urgeo	exact	urgeo/verb
+1081	ACCERDO		accedo	flou:accedo,accredo,accendo	accedo/verb
+1082	CANIS		canis	exact	canis/noun; Canis/name
+1083	CERTO	verbe	certo	exact	certo/verb; certo/adv
+1084	CONOR		conor	exact	conor/verb
+1085	ELIGO		eligo	exact	eligo/verb
+1086	EXCEDO		excedo	exact	excedo/verb
+1087	IGNORO		ignoro	exact	ignoro/verb
+1088	IHITOR		imitor	ocr	imitor/verb
+1089	INSIGNIS		insignis	exact	insignis/adj
+1090	INVISVS	(dérivé de INVIDEO)	inuisus	exact	invisus/adj
+1091	POSTERIVS		posterius	exact	posterius/adv
+1092	PRAEFERO		praefero	exact	praefero/verb
+1093	VERTEX		uertex	exact	vertex/noun
+1094	VTIQVE		utique	exact	utique/adv
+1095	AMPLVS		amplus	exact	amplus/adj
+1096	AVIDVS		auidus	exact	avidus/adj
+1097	BIBO	verbe	bibo	exact	bibo/verb
+1098	CONTVMELIA		contumelia	exact	contumelia/noun
+1099	MENSA		mensa	exact	mensa/noun
+1100	BILITIA		bilitio	flou:bilitio,bisaltia,bilantia	Bilitio/name
+1101	NOBILITAS		nobilitas	exact	nobilitas/noun
+1102	OCRANVS		orfanus	flou:orfanus,oceanus,ornus	orfanus/noun
+1103	SERVIO		seruio	exact	servio/verb
+1104	TACITVS		tacitus	exact	Tacitus/name
+1105	VATES		uates	exact	vates/noun
+1106	BONT		bona	flou:bona	bona/noun
+1107	CONVIVIVM		conuiuium	exact	convivium/noun
+1108	CYPIDO		cupido	ocr	cupido/noun; Cupido/name
+1109	EXPLICO		explico	exact	explico/verb
+1110	FRVCTVS		fructus	exact	fructus/noun
+1111	NEPOS	le petit fils	nepos	exact	nepos/noun; Nepos/name
+1112	PROFICIO		proficio	exact	proficio/verb
+1113	QVOMODO	relatif	quomodo	exact	quomodo/adv
+1114	VALETYDO		ualetudo	ocr	valetudo/noun
+1115	VANVS		uanus	exact	vanus/adj
+1116	VINDICO		uindico	exact	vindico/verb
+1117	DIVINVS	adject.	diuinus	exact	divinus/adj
+1118	INCENDO		incendo	exact	incendo/verb
+1119	SYSCIPIO		suscipio	ocr	suscipio/verb
+1120	TVRRIS		turris	exact	turris/noun; Turris/name
+1121	COLLIS		collis	exact	collis/noun
+1122	INANIS		inanis	exact	inanis/adj
+1123	QVIN	adv.	quin	exact	quin/adv; quin/conj; quin/pron
+1124	RVINA		ruina	exact	ruina/noun
+1125	SVFFICIO		sufficio	exact	sufficio/verb
+1126	TACEO		taceo	exact	taceo/verb
+1127	TVMVLTVS		tumultus	exact	tumultus/noun
+1128	VERVM	c.c.	uerum	exact	verum/adv; verum/conj; verum/noun
+1129	VICIS		uicis	exact	vicis/noun
+1130	ARVVM		aruum	exact	arvum/noun
+1131	COGITATIO		cogitatio	exact	cogitatio/noun
+1132	CONSVLATVS		consulatus	exact	consulatus/noun
+1133	HONESTVM		honestum	exact	honestum/noun
+1134	INCEDO		incedo	exact	incedo/verb
+1135	OBSES		obses	exact	obses/noun
+1136	PROFERO		profero	exact	profero/verb
+1137	PYDEO		pudeo	ocr	pudeo/verb
+1138	ADVENTVS		aduentus	exact	adventus/noun
+1139	EXPEDIO		expedio	exact	expedio/verb
+1140	FREQVENS		frequens	exact	frequens/adj
+1141	LENTYVS		lentus	flou:lentus,leontius,leonatus	lentus/adj
+1142	POSTVLO		postulo	exact	postulo/verb
+1143	TARDVS		tardus	exact	tardus/adj
+1144	VERSO		uerso	exact	verso/verb
+1145	FERIO		ferio	exact	ferio/verb
+1146	IMPEDIMENTVM		impedimentum	exact	impedimentum/noun
+1147	MONSTRVM		monstrum	exact	monstrum/noun
+1148	NVPER		nuper	exact	nuper/adv
+1149	PONTYS		pontus	ocr	Pontus/name; pontus/noun
+1150	VELVM		uelum	exact	velum/noun
+1151	VILIS		uilis	exact	vilis/adj
+1152	AFFICIO		afficio	exact	afficio/verb
+1153	CONSIDO		consido	exact	consido/verb
+1154	DEXTER		dexter	exact	dexter/adj
+1155	LYDO		ludo	ocr	ludo/verb
+1156	NI	c.s.	ni	exact	ni/adv; ni/conj
+1157	OCCVLTVS		oculitus	flou:oculitus,oculatus,oculus	oculitus/adv
+1158	OS	ossis	os	exact	os/noun; os/noun
+1159	PAVPER		pauper	exact	pauper/adj
+1160	PERAGO		perago	exact	perago/verb
+1161	PROVIDEO		prouideo	exact	provideo/verb
+1162	SCILICET		scilicet	exact	scilicet/adv
+1163	TERROR		terror	exact	terror/noun
+1164	ATQVI		atqui	exact	atqui/conj
+1165	CLEMENTIA		clementia	exact	clementia/noun
+1166	DAMNVM		damnum	exact	damnum/noun
+1167	MEREO		mereo	exact	mereo/verb
+1168	‘REDVCO		reduco	exact	reduco/verb
+1169	AMBITIO		ambitio	exact	ambitio/noun
+1170	DIVVS	subst.	diuus	exact	divus/adj; divus/noun
+1171	FATIGO		fatigo	exact	fatigo/verb
+1172	INCENDIVA		incendium	flou:incendium,incendo	incendium/noun
+1173	INCLVYDO		includo	flou:includo,inclauo,intercludo	includo/verb
+1174	NIGER		niger	exact	Niger/name; Niger/name; niger/adj
+1175	PRODO		prodo	exact	prodo/verb
+1176	PROMPTVS	adject.	promptus	exact	promptus/noun; promptus/adj
+1177	PROTINVS		protinus	exact	protinus/adv
+1178	ADITVS		aditus	exact	aditus/noun
+1179	CONTRAHO		contraho	exact	contraho/verb
+1180	DOHO		domo	ocr	domo/verb
+1181	PRETVM		pretium	flou:pretium,pyreum,prelum	pretium/noun
+1182	INOPIA		inopia	exact	inopia/noun
+1183	INTENTVS	adject.	intentus	exact	intentus/adj
+1184	LAPIS		lapis	exact	lapis/noun
+1185	LATYS	adject.	latus	ocr	latus/verb; latus/adj; latus/noun
+1186	ORATOR		orator	exact	orator/noun
+1187	QVASI	c.s.	quasi	exact	quasi/conj
+1188	STVLTVS		stultus	exact	stultus/adj; stultus/noun
+1189	AGGREDIOR		aggredior	exact	aggredior/verb
+1190	ANGYSTVS		angustus	ocr	angustus/adj
+1191	ARTVS	subst.	artus	exact	artus/adj; artus/noun
+1192	CAECVS		caecus	exact	caecus/adj
+1193	COMPLECTOR		complector	exact	complector/verb
+1194	DEMITTO		demitto	exact	demitto/verb
+1195	EDVCO	-ere	educo	exact	educo/verb; educo/verb
+1196	FORTITER		fortiter	exact	fortiter/adv
+1197	GENITOR		genitor	exact	genitor/noun
+1198	IMMENSVS		immensus	exact	immensus/adj
+1199	OBSCVYRVS		obscurus	flou:obscurus,obscurum,obsutus	obscurus/adj
+1200	PERFICIO		perficio	exact	perficio/verb
+1201	POSTEA		postea	exact	postea/adv
+1202	TOLERO		tolero	exact	tolero/verb
+1203	AESTVS		aestus	exact	aestus/noun
+1204	ALTITVDO		altitudo	exact	altitudo/noun
+1205	ARBITROR		arbitror	exact	arbitror/verb
+1206	DENS		dens	exact	dens/noun
+1207	DESTINO		destino	exact	destino/verb
+1208	EMO		emo	exact	emo/verb
+1209	FRiIGVS		frigus	graphie	frigus/noun
+1210	IACIO		iacio	exact	iacio/verb
+1211	IGNOSCO		ignosco	exact	ignosco/verb
+1212	LIBERO		libero	exact	libero/verb
+1213	MANDO	-are	mando	exact	mando/verb; mando/verb; mando/noun
+1214	MINAE		minae	exact	minae/noun
+1215	SAGITTA		sagitta	exact	sagitta/noun; Sagitta/name; Sagitta/name
+1216	SECO		seco	exact	seco/verb
+1217	VLTRA	adv.	ultra	exact	ultra/prep; ultra/adv
+1218	VNA		una	exact	una/adv
+1219	CONTIO		contio	exact	contio/noun
+1220	CRVDELIS		crudelis	exact	crudelis/adj
+1221	CYSTODIA		custodia	ocr	custodia/noun
+1222	DECEM		decem	exact	decem/num
+1223	DEDO		dedo	exact	dedo/verb
+1224	EXPELLO		expello	exact	expello/verb
+1225	SAEVITIA		saeuitia	exact	saevitia/noun
+1226	SOLACIVH		solacium	ocr	solacium/noun
+1227	SOLLICITVS		sollicitus	exact	sollicitus/adj
+1228	SVBITVS		subitus	exact	subitus/adj
+1229	ARENA		artena	flou:artena,ariena,arna	Artena/name
+1230	ASTRYM		astrum	ocr	astrum/noun; -astrum/suffix
+1231	CONCIPIO		concipio	exact	concipio/verb
+1232	CRYVOR		cruor	flou:cruor	cruor/noun
+1233	FINIO		finio	exact	finio/verb
+1234	FOEDVS	adject.	foedus	exact	foedus/noun; foedus/adj
+1235	HVMERVS		humbertus	flou:humbertus,homerus,humus	Humbertus/name
+1236	MEDIVM		medium	exact	medium/noun
+1237	PRINCIPIVM		principium	exact	principium/noun
+1238	SERVITVS		seruitus	exact	servitus/noun
+1239	TAVRVS		taurus	exact	taurus/noun; Taurus/name
+1240	ADIVVO		adiuuo	exact	adiuvo/verb
+1241	ALTE		alte	exact	alte/adv
+1242	ARMATVS	adject.	armatus	exact	armatus/noun
+1243	AVERTO		auerto	exact	averto/verb
+1244	FRVOR		fruor	exact	fruor/verb
+1245	MITIS		mitis	exact	mitis/adj
+1246	PIVS		pius	exact	Pius/name; pius/adj
+1247	RYPES		rupes	ocr	rupes/noun
+1248	TREMO		tremo	exact	tremo/verb
+1249	ADHIBEO		adhibeo	exact	adhibeo/verb
+1250	AEQVO		aequo	exact	aequo/verb
+1251	CELEBRO		celebro	exact	celebro/verb
+1252	DEPONO		depono	exact	depono/verb
+1253	DEPREHERDO		deprehendo	flou:deprehendo,deprehensio	deprehendo/verb
+1254	DESIDERIVM		desiderium	exact	desiderium/noun
+1255	EVADO		euado	exact	evado/verb
+1256	MEDICYS	subst.	medicus	ocr	medicus/adj; medicus/noun; medicus/adj
+1257	NITOR	verbe	nitor	exact	nitor/verb; nitor/noun
+1258	PATERNVS		paternus	exact	paternus/adj
+1259	RANVS		ramus	ocr	ramus/noun; Ramus/name
+1260	SPECTACVLVM		spectaculum	exact	spectaculum/noun
+1261	SVMMA		summa	exact	summa/noun
+1262	TVMVLVS		tumulus	exact	tumulus/noun; tumulus/noun
+1263	VOLVO		uoluo	exact	volvo/verb
+1264	VTINAM		utinam	exact	utinam/adv
+1265	ASSIDVVS		assiduus	exact	assiduus/adj
+1266	BRACHIVS		brachium	flou:brachium,bracchium,bruchus	Brachium/name
+1267	CANDIDVS		candidus	exact	candidus/adj; Candidus/name
+1268	CINGO		cingo	exact	cingo/verb
+1269	CONSCIENTIA		conscientia	exact	conscientia/noun
+1270	DEICIO		deicio	exact	deicio/verb
+1271	EXTERNVS		externus	exact	externus/adj
+1272	FYRO		euro	ocr	euro/noun
+1273	LEVO	@lever	leuo	exact	levo/verb; levo/verb
+1274	LYDVS		lydus	exact	Lydus/name
+1275	OBRVO		obruo	exact	obruo/verb
+1276	occasio		occasio	exact	occasio/noun
+1277	PRIVSQVAM		priusquam	exact	priusquam/conj
+1278	STERNO		sterno	exact	sterno/verb
+1279	CELERITER		celeriter	exact	celeriter/adv
+1280	CIRCVMDO		circumdo	exact	circumdo/verb
+1281	DENSVS		densus	exact	densus/adj
+1282	HAVRIO		haurio	exact	haurio/verb
+1283	HORRIDVS		horridus	exact	horridus/adj
+1284	INCOLVMIS		incolumis	exact	incolumis/adj
+1285	INDICIVM		indicium	exact	indicium/noun
+1286	PLERVSQVE		plerusque	exact	plerusque/adj
+1287	STATVS	subst.	status	exact	status/verb; status/noun
+1288	VNIVERSVS		uniuersus	exact	universus/adj
+1289	ARBITRIVM		arbitrium	exact	arbitrium/noun
+1290	FVLMEN		fulmen	exact	fulmen/noun
+1291	PAENE		paene	exact	paene/adv
+1292	PoRTO		porto	exact	porto/verb
+1293	PRAETEREO		praetereo	exact	praetereo/verb
+1294	REGNO		regno	exact	regno/verb
+1295	REPENTE		repente	exact	repente/adv
+1296	SPERNOR		sperno	flou:sperno,spero,superior	sperno/verb
+1297	TORVS		torus	exact	torus/noun
+1298	VLTRA	prép.	ultra	exact	ultra/prep; ultra/adv
+1299	DECIPIO		decipio	exact	decipio/verb
+1300	DIVVS’	adject.	diuus	exact	divus/adj; divus/noun
+1301	EXPONO		expono	exact	expono/verb
+1302	FLAGITIVA		flagitium	flou:flagitium,flagritriba,flagitiosus	flagitium/noun
+1303	FORMOSVS		formosus	exact	formosus/adj
+1304	INIMICVS	subst.	inimicus	exact	inimicus/noun; inimicus/adj
+1305	IVCYNDVS		iucundus	ocr	iucundus/adj; Iucundus/name
+1306	LEO		leo	exact	leo/noun; Leo/name
+1307	NVM		num	exact	num/adv; num-/prefix
+1308	NVMQVID		numquid	exact	numquid/adv
+1309	PONS		pons	exact	pons/noun
+1310	POSSIDEO		possideo	exact	possideo/verb
+1311	SONVS		sonus	exact	sonus/noun; Sonus/name; -sonus/suffix
+1312	SORDIDYS		sordidus	ocr	sordidus/adj
+1313	SVBICIO		subicio	exact	subicio/verb
+1314	SVPRA	adv.	supra	exact	supra/adv; supra/prep; supra-/prefix
+1315	viso		uiso	exact	viso/verb
+1316	ALTVM		altum	exact	altum/noun; altum/adv
+1317	CARCER		carcer	exact	carcer/noun
+1318	CELER		celer	exact	celer/adj; Celer/name
+1319	CORONA		corona	exact	corona/noun
+1320	EN		en	exact	en/intj; en/noun
+1321	HEV		heu	exact	heu/intj
+1322	SONSTRO		sponso	flou:sponso,sonito	sponso/verb
+1323	NOTA		nota	exact	nota/noun
+1324	PRAESVH		praesum	ocr	praesum/verb
+1325	SANE		sane	exact	sane/adv; Sane/name
+1326	VIVVS	adject.	uiuus	exact	vivus/adj
+1327	COBPERIO		cooperio	flou:cooperio,comperio,cooperatio	cooperio/verb
+1328	CORRIPIO		corripio	exact	corripio/verb
+1329	ERIGO		erigo	exact	erigo/verb
+1330	REGIA		regia	exact	regia/noun
+1331	SECVNDVS	numéral	secundus	exact	secundus/num; secundus/adj; Secundus/name
+1332	TRIGINTA		triginta	exact	triginta/num
+1333	VERO	adv.	uero	exact	vero/adv; vero/verb
+1334	AVIS		auis	exact	avis/noun
+1335	COR		cor	exact	cor/noun; cor-/prefix
+1336	DOHINA		domina	ocr	domina/noun
+1337	FAS		fas	exact	fas/noun
+1338	FORIS	subst.	foris	exact	foris/noun; foris/adv
+1339	IMPROBYS		improbus	ocr	improbus/adj
+1340	LINQVO		linquo	exact	linquo/verb
+1341	NARRO		narro	exact	narro/verb
+1342	OBVIVS		obuius	exact	obvius/adj
+1343	PASCO		pasco	exact	pasco/verb
+1344	POLLICEOR		polliceor	exact	polliceor/verb
+1345	QVARE	relatif	quare	exact	quare/adv
+1346	SOLITYDO		solitudo	ocr	solitudo/noun
+1347	SVVH		suus	flou:suus	suus/det
+1348	CRINWIS		crinis	flou:crinis,cinis,crinitus	crinis/noun
+1349	EPVLAE		epulae	exact	epulae/noun
+1350	EXPETO		expeto	exact	expeto/verb
+1351	FASTIGIVM		fastigium	exact	fastigium/noun
+1352	GEMINVS		geminus	exact	geminus/adj; Geminus/name
+1353	GRANDIS		grandis	exact	grandis/adj
+1354	INTERDVH		interdum	ocr	interdum/adv
+1355	OPPONO		oppono	exact	oppono/verb
+1356	PALVS	-—udis	palus	exact	palus/noun; palus/noun
+1357	PERCYTIO		percutio	ocr	percutio/verb
+1358	PERSEQVOR		persequor	exact	persequor/verb
+1359	REHOVEO		remoueo	ocr	removeo/verb
+1360	SCIENTIA		scientia	exact	scientia/noun
+1361	SEDITIO		seditio	exact	seditio/noun
+1362	SVBSIDIVM		subsidium	exact	subsidium/noun
+1363	VENIA		uenia	exact	venia/noun
+1364	AMPLE		ample	exact	ample/adv
+1365	ANTBA		antea	flou:antea,antae,ata	antea/adv
+1366	APEBRTVS		apertiuus	flou:apertiuus,apertum,aeratus	apertivus/adj
+1367	CAPTIVVS	subst.	captiuus	exact	captivus/noun; captivus/adj
+1368	DEMVH		demum	ocr	demum/adv
+1369	FIDVS		fidus	exact	fidus/adj; -fidus/suffix
+1370	INCOMMODVM		incommodum	exact	incommodum/noun
+1371	INDVCO		induco	exact	induco/verb
+1372	HEMOR		memor	ocr	memor/adj; Memor/name
+1373	MIRVS		mirus	exact	mirus/adj
+1374	NOCTVRNVS		nocturnus	exact	nocturnus/adj
+1375	PASSIM		passim	exact	passim/adv
+1376	RVMOR		rumor	exact	rumor/noun
+1377	SALTVS	le dé@filé	saltus	exact	saltus/noun; saltus/noun
+1378	SIVE	c.c.	siue	exact	sive/conj
+1379	SVPERBIA		superbia	exact	superbia/noun
+1380	SVPERI		superi	exact	superi/noun
+1381	VERSVS	subst.	uersus	exact	versus/verb; versus/adv; versus/noun
+1382	AEVVH		aeuum	ocr	aevum/noun
+1383	APTVS		aptus	exact	aptus/verb
+1384	AVDACIA		audacia	exact	audacia/noun
+1385	AYVS		auus	ocr	avus/noun; Avus/name
+1386	CINIS		cinis	exact	cinis/noun
+1387	COTIDIE		cotidie	exact	cotidie/adv
+1388	CVM	adv.	cum	exact	cum/prep; cum/conj; -cum/suffix; -cum/suffix
+1389	EXVO		exuo	exact	exuo/verb
+1390	FLOS		flos	exact	flos/noun
+1391	MERITVH		meritum	ocr	meritum/noun
+1392	PATIENTIA		patientia	exact	patientia/noun
+1393	PROGREDIOR		progredior	exact	progredior/verb
+1394	QVANDO	adv. interr.	quando	exact	quando/adv; quando/conj
+1395	SAEVIO		saeuio	exact	saevio/verb
+1396	SALVVS		saluus	exact	salvus/adj
+1397	SANVS		sanus	exact	sanus/adj
+1398	TYRANNYS		tyrannus	flou:tyrannus,tyrannis,tyrannicus	tyrannus/noun
+1399	VALLVM		uallum	exact	vallum/noun
+1400	BIS		bis	exact	bis/adv
+1401	BOS		bos	exact	bos/noun
+1402	CRVENIVS		cruentus	flou:cruentus,cluentius,cyrenaicus	cruentus/adj
+1403	FIRMO		firmo	exact	firmo/verb
+1404	LACVYS		lacus	flou:lacus,laicus,laus	lacus/noun
+1405	PINGVIS		pinguis	exact	pinguis/adj
+1406	QVATIO		quatio	exact	quatio/verb
+1407	TREPIDVS		trepidus	exact	trepidus/adj
+1408	TRIVMPAVS		triumphus	flou:triumphus,triumphalis,triduanus	triumphus/noun
+1409	VENA		uena	exact	vena/noun
+1410	AESTAS		aestas	exact	aestas/noun
+1411	CANTVS		cantus	exact	cantus/noun
+1412	DVRO		duro	exact	duro/verb
+1413	EXTOLLO		extollo	exact	extollo/verb
+1414	PRIGIDVS		putridus	flou:putridus,prouidus,prodigus	putridus/adj
+1415	INTERVALLVU		interuallum	flou:interuallum,interulus	intervallum/noun
+1416	LECTVS	-us	lectus	exact	lectus/noun
+1417	LEWIS	adject.	lexis	flou:lexis,leuis,lepis	lexis/noun
+1418	NEX		nex	exact	nex/noun
+1419	POETA		poeta	exact	poeta/noun
+1420	PROICIO		proicio	exact	proicio/verb
+1421	QVIETVS		quietus	exact	quietus/verb; Quietus/name
+1422	QVINOVE		quinque	ocr	quinque/num
+1423	RECVSO		recuso	exact	recuso/verb
+1424	SPOLIVM		spolium	exact	spolium/noun
+1425	CONSCIVS		conscius	exact	conscius/adj
+1426	FOR		for	exact	for/verb
+1427	HOSPES		hospes	exact	hospes/noun
+1428	IMBER		imber	exact	imber/noun
+1429	IVVENTVS		iuuentus	exact	iuventus/noun
+1430	LIBENTER		libenter	exact	libenter/adv
+1431	Loco		loco	exact	loco/verb
+1432	OCCIDO	(dérivé de CADO)	occido	exact	occido/verb; occido/verb
+1433	PALA		pala	exact	pala/noun
+1434	PRODYCO		produco	ocr	produco/verb
+1435	SVBDVCO		subduco	exact	subduco/verb
+1436	TOTIENS		totiens	exact	totiens/adv
+1437	VADVN		uadum	ocr	vadum/noun
+1438	VERBER		uerber	exact	verber/noun
+1439	CASTELLVA		castella	flou:castella,castellum,casellula	Castella/name
+1440	CIRCVM	prép.	circum	exact	circum-/prefix; circum/adv; circum/prep
+1441	CONIVNGO		coniungo	exact	coniungo/verb
+1442	FIDVCIA		fiducia	exact	fiducia/noun
+1443	GEMITYS		gemitus	ocr	gemitus/noun
+1444	INDIGNYS		indignus	ocr	indignus/adj
+1445	INDVO		induo	exact	induo/verb
+1446	LVNA		luna	exact	luna/noun; Luna/name; Luna/name
+1447	MATESTAS		maiestas	flou:maiestas,maestus,maternitas	maiestas/noun
+1448	PRAEMITTO		praemitto	exact	praemitto/verb
+1449	PVRVS		purus	exact	purus/adj
+1450	RIDEO		rideo	exact	rideo/verb
+1451	SECRETVS		serestus	flou:serestus,secretum,screatus	Serestus/name
+1452	TIMIDVS		timidus	exact	timidus/adj
+1453	TREPIDO		trepido	exact	trepido/verb
+1454	VIILITAS		uilitas	graphie	vilitas/noun
+1455	ARCYS		arcus	ocr	arcus/noun
+1456	CIRCVMVENIO		circumuenio	exact	circumvenio/verb
+1457	CONMOVEO		commoueo	graphie	commoveo/verb
+1458	COMPARO	comparer	comparo	exact	comparo/verb; comparo/verb
+1459	GEMO		gemo	exact	gemo/verb
+1460	IMMITTO		immitto	exact	immitto/verb
+1461	LIBERTVS		libertus	exact	libertus/noun
+1462	LICENTIA		licentia	exact	licentia/noun
+1463	MENSIS		mensis	exact	mensis/noun
+1464	OFFENDO		offendo	exact	offendo/verb; offendo/noun
+1465	PORRIGO	verbe	porrigo	exact	porrigo/verb; porrigo/noun
+1466	QVIDNI		quidni	exact	quid ni/adv
+1467	SVPERVACVVS		superuacuus	exact	supervacuus/adj
+1468	APPETO		appeto	exact	appeto/verb
+1469	ARGVMENTVM		argumentum	exact	argumentum/noun
+1470	COMPLEO		compleo	exact	compleo/verb
+1471	COMPREHENDO		comprehendo	exact	comprehendo/verb
+1472	CONFIRMO		confirmo	exact	confirmo/verb
+1473	CRYDELITAS		crudelitas	ocr	crudelitas/noun
+1474	EXPEDITVS		expeditus	exact	expeditus/noun
+1475	ILLVSTRIS		illustris	exact	illustris/adj
+1476	MYNITIO		munitio	ocr	munitio/noun
+1477	PRONVS		pronus	exact	pronus/adj
+1478	RVDIS	adject.	rudis	exact	rudis/adj; rudis/noun
+1479	SERVITIVM		seruitium	exact	servitium/noun
+1480	TER		ter	exact	ter/adv; -ter/suffix
+1481	TESTOR		testor	exact	testor/verb
+1482	VISCVS	-eris	uiscus	exact	viscus/noun
+1483	ACERBVS		acerbus	exact	acerbus/adj
+1484	AMOR		amor	exact	Amor/name; amor/noun
+1485	AVDAX		audax	exact	audax/adj
+1486	CAVEO		caueo	exact	caveo/verb
+1487	DIGITVS		digitus	exact	digitus/noun
+1488	EXPRIMO		exprimo	exact	exprimo/verb
+1489	FACVLTAS		facultas	exact	facultas/noun
+1490	MINISTER	subst.	minister	exact	minister/noun
+1491	PELAGVSBu		pelagus	flou:pelagus,pelagius,pelagicus	pelagus/noun
+1492	POTIOR		potior	exact	potior/verb; potior/adj
+1493	QVANTVS	relatif	quantus	exact	quantus/adj
+1494	QVARTYS		quartus	ocr	quartus/num
+1495	siccvs	By	siccus	exact	siccus/adj
+1496	STIRPS		stirps	exact	stirps/noun
+1497	SVBINDE		subinde	exact	subinde/adv
+1498	THALAMVS		thalamus	exact	thalamus/noun
+1499	VERSOR		uersor	exact	versor/verb
+1500	ATIOLLO		attollo	flou:attollo,abstollo,apollo	attollo/verb
+1501	CARPO		carpo	exact	carpo/verb
+1502	COERCEO		coerceo	exact	coerceo/verb
+1503	CONFITEOR		confiteor	exact	confiteor/verb
+1504	EXSEQVOR		exsequor	exact	exsequor/verb
+1505	FLETVS		fletus	exact	fletus/noun
+1506	INERS		iners	exact	iners/adj
+1507	INICIO		inicio	exact	inicio/verb
+1508	MANIPESTVS		manifestus	flou:manifestus,maiestas,macistus	manifestus/adj
+1509	MISERICORDIA		misericordia	exact	misericordia/noun
+1510	NATVRALIS		naturalis	exact	naturalis/adj
+1511	NEMNPE		nempe	flou:nempe,nepe	nempe/adv
+1512	NIX		nix	exact	nix/noun
+1513	SIMVLO		simulo	exact	simulo/verb
+1514	TABVLA		tabula	exact	tabula/noun
+1515	TYMPANVM		tympanum	exact	tympanum/noun
+1516	VENTER		uenter	exact	venter/noun
+1517	VEXO		uexo	exact	vexo/verb
+1518	COEO		coeo	exact	coeo/verb
+1519	COMLTOR		comitor	flou:comitor,color,compotor	comitor/verb
+1520	FOEDYS	subst.	foedus	ocr	foedus/noun; foedus/adj
+1521	FORMIDO	subst.	formido	exact	formido/verb; formido/noun
+1522	NEVE	c.s.	neue	exact	neve/conj
+1523	OSTENTO		ostento	exact	ostento/verb
+1524	PROPOSITVM		propositum	exact	propositum/noun
+1525	RESTITVO		restituo	exact	restituo/verb
+1526	RETRO	adv.	retro	exact	retro/adv
+1527	SVBIGO		subigo	exact	subigo/verb
+1528	ACRITER		acriter	exact	acriter/adv
+1529	AcTIO		actio	exact	actio/noun
+1530	DISSERO	disserui	dissero	exact	dissero/verb; dissero/verb; dissero/verb
+1531	RQOVIDEM				
+1532	EXSVL		exsul	exact	exsul/noun
+1533	MERGO		mergo	exact	mergo/verb
+1534	ORTYS		ortus	ocr	ortus/noun
+1535	PLERVMQYF		plerumque	ocr	plerumque/noun; plerumque/adv
+1536	VBIQVE		ubique	exact	ubique/adv
+1537	VIGILIA		uigilia	exact	vigilia/noun
+1538	VIOLO		uiolo	exact	violo/verb
+1539	CAPILLVS		capillus	exact	capillus/noun
+1540	COMMEATVS		commeatus	exact	commeatus/noun
+1541	CONSCRIBO		conscribo	exact	conscribo/verb
+1542	CONTINVVS		continuus	exact	continuus/adj
+1543	FESTINO		festino	exact	festino/verb
+1544	LAETITIA		laetitia	exact	Laetitia/name; laetitia/noun
+1545	LYCVS		lycus	exact	Lycus/name
+1546	MERCES		merces	exact	merces/noun
+1547	MVNIMENTVM		munimentum	exact	munimentum/noun
+1548	NIMIVM	adv.	nimium	exact	nimium/adv
+1549	PENITVS	adv.	penitus	exact	penitus/adv; penitus/adj; penitus/adj
+1550	PoTtiIs		potis	flou:potis,potitius,potius	potis/adj
+1551	PRAECIPVVS		praecipuus	exact	praecipuus/adj
+1552	QVISNAM		quisnam	exact	quisnam/pron
+1553	REPONO		repono	exact	repono/verb
+1554	SOLIDVS	adject.	solidus	exact	solidus/adj; solidus/noun
+1555	CONCVPISCO		concupisco	exact	concupisco/verb
+1556	CONSTANTIA		constantia	exact	constantia/noun
+1557	DECRETVM		decretum	exact	decretum/noun
+1558	FORTASSE		fortasse	exact	fortasse/adv
+1559	PASSVS	subst.	passus	exact	passus/noun
+1560	PERFECTVS	adject.	perfectus	exact	perfectus/verb; perfectus/adj; perfectus/noun
+1561	PERNICIES		pernicies	exact	pernicies/noun
+1562	‘PERSVADEO		persuadeo	exact	persuadeo/verb
+1563	RELIGIO		religio	exact	religio/noun
+1564	TANTO		tanto	exact	tanto/adv
+1565	VENDO		uendo	exact	vendo/verb
+1566	ACCVSATOR		accusator	exact	accusator/noun
+1567	AER		aer	exact	aer/noun
+1568	ARHO		armo	ocr	armo/verb
+1569	CIRCITER	adv.	circiter	exact	circiter/prep; circiter/adv
+1570	CONCITO		concito	exact	concito/verb
+1571	CONICIO		conicio	exact	conicio/verb
+1572	DISCIPLINA		disciplina	exact	disciplina/noun
+1573	EXTENDO		extendo	exact	extendo/verb
+1574	INVICTVS		inuictus	exact	invictus/adj
+1575	NEGLIGO		neglego	flou:neglego,negito,neglectio	neglego/verb
+1576	ORIGO		origo	exact	origo/noun
+1577	PERSEVERO		perseuero	exact	persevero/verb
+1578	QVANTO	relatif	quanto	exact	quanto/adv
+1579	SERVS		serus	exact	serus/adj
+1580	ADIVNGO		adiungo	exact	adiungo/verb
+1581	ADOLESCENS	subst.	adulescens	flou:adulescens,adolesco,alcalescens	adulescens/adj; adulescens/noun
+1582	AMANS	subst.	amans	exact	amans/noun
+1583	ARDVVS		arduus	exact	arduus/adj
+1584	CONCVTIO		concutio	exact	concutio/verb
+1585	CVRIA		curia	exact	curia/noun
+1586	FVLGEO		fulgeo	exact	fulgeo/verb
+1587	INSVM		insum	exact	insum/verb
+1588	HYNIO	verbe	munio	ocr	munio/verb
+1589	NAVIGIVH		nauigium	ocr	navigium/noun
+1590	ONERO		onero	exact	onero/verb
+1591	PESTIS		pestis	exact	pestis/noun
+1592	PHILOSOPHYS	subst.	philosophus	ocr	philosophus/adj; philosophus/noun
+1593	PROSPICIO		prospicio	exact	prospicio/verb
+1594	REFERT		refert	exact	refert/verb
+1595	SEGNIS		segnis	exact	segnis/adj
+1596	SOCIETAS		societas	exact	societas/noun
+1597	SVBMITTOV		summitto	flou:summitto,subitatio,submuto	summitto/verb
+1598	AGGER		agger	exact	agger/noun
+1599	ASPECTVS		aspectus	exact	aspectus/noun
+1600	DECEDO		decedo	exact	decedo/verb
+1601	EXPLEO		expleo	exact	expleo/verb
+1602	IMMANIS		immanis	exact	immanis/adj
+1603	IRRITVS		irritus	exact	irritus/adj
+1604	IVSTITIA		iustitia	exact	iustitia/noun
+1605	MORTALIS	adject.	mortalis	exact	mortalis/adj
+1606	PALNA		palma	ocr	palma/noun; Palma/name
+1607	POCVLVM		poculum	exact	poculum/noun
+1608	RAPIDVS		rapidus	exact	rapidus/adj
+1609	SACERDOS		sacerdos	exact	sacerdos/noun
+1610	STELLA		stella	exact	stella/noun; Stella/name
+1611	SVCCEDO		succedo	exact	succedo/verb
+1612	ABSCONDO		abscondo	exact	abscondo/verb
+1613	ABSTINEO		abstineo	exact	abstineo/verb
+1614	ALIAS		alias	exact	alias/adv
+1615	ANGVSTIA		angustia	exact	angustia/noun
+1616	ARCESSO		arcesso	exact	arcesso/verb
+1617	CASTVS	adject.	castus	exact	castus/adj; castus/noun
+1618	FRONS	frondis	frons	exact	frons/noun; frons/noun
+1619	HABITO		habito	exact	habito/verb
+1620	HASTA		hasta	exact	hasta/noun; Hasta/name
+1621	HIBERNA		hiberna	exact	hiberna/noun
+1622	IDONEVS		idoneus	exact	idoneus/adj
+1623	IMPETRO		impetro	exact	impetro/verb
+1624	MAGNIFICVS		magnificus	exact	magnificus/adj
+1625	PAVIDVS		pauidus	exact	pavidus/adj
+1626	PENATES		penates	exact	penates/noun
+1627	PYPPIS		puppis	ocr	puppis/noun
+1628	SAPIENS	aitject.	saliens	flou:saliens,sapis,staienus	saliens/verb
+1629	SEX		sex	exact	sex/num
+1630	siTis		sitis	exact	sitis/noun
+1631	TERMINVS		terminus	exact	terminus/noun; Terminus/name
+1632	VIGINTI		uiginti	exact	viginti/num
+1633	ANTECEDO		antecedo	exact	antecedo/verb
+1634	DETERIOR		deterior	exact	deterior/adj
+1635	DOCTVS		ductus	flou:ductus,dictus,ducatus	ductus/noun
+1636	FAVEO		faueo	exact	faveo/verb
+1637	HOSTILIS		hostilis	exact	hostilis/adj
+1638	INGERO		ingero	exact	ingero/verb
+1639	INSIGNE		insigne	exact	insigne/noun
+1640	INVIDEO		inuideo	exact	invideo/verb
+1641	MEDITOR		meditor	exact	meditor/verb
+1642	MVTVVS		mutuus	exact	mutuus/adj
+1643	NOMINO		nomino	exact	nomino/verb
+1644	REMVS		remus	exact	remus/noun; Remus/name
+1645	RVS		rus	exact	rus/noun
+1646	SERO	seui	sero	exact	sero/verb; sero/verb; sero/verb; sero/adv
+1647	STRVO		struo	exact	struo/verb
+1648	VALLIS		uallis	exact	vallis/noun
+1649	VLCISCOR		ulciscor	exact	ulciscor/verb
+1650	ALA		ala	exact	ala/noun
+1651	ATTINGO		attingo	exact	attingo/verb
+1652	CONTRARIVS		contrarius	exact	contrarius/adj
+1653	PIRMVS		pirus	flou:pirus,promus,primus	pirus/noun
+1654	‘INSEQVOR		insequor	exact	insequor/verb
+1655	QVAESTIO		quaestio	exact	quaestio/noun
+1656	QVAMVIS	adv.	quamuis	exact	quamvis/adv; quamvis/conj
+1657	REGINA		regina	exact	regina/noun
+1658	SEPTEM		septem	exact	septem/num
+1659	SVMMVM	subst.	summum	exact	summum/noun
+1660	TRISTITIA		tristitia	exact	tristitia/noun
+1661	ARCEO		arceo	exact	arceo/verb
+1662	AXIS		axis	exact	axis/noun
+1663	CELERITAS		celeritas	exact	celeritas/noun
+1664	EMINEO		emineo	exact	emineo/verb
+1665	ENSIS		ensis	exact	ensis/noun; -ensis/suffix
+1666	EXCIDO	(dérivé de CADO)	excido	exact	excido/verb; excido/verb
+1667	FOVEO		foueo	exact	foveo/verb
+1668	ILLvc		illuc	exact	illuc/adv
+1669	LETVM		letum	exact	letum/noun
+1670	HEREOR		haereo	flou:haereo,hero,here	haereo/verb
+1671	MOLIOR		molior	exact	molior/verb
+1672	NOCENS		nouiens	flou:nouiens,nouenus	noviens/adv
+1673	PROINDE	adv.	proinde	exact	proinde/adv
+1674	PVLSO		pulso	exact	pulso/verb
+1675	SAPIO		sapio	exact	sapio/verb
+1676	VERITAS		ueritas	exact	veritas/noun
+1677	VITIS		uitis	exact	vitis/noun
+1678	ACCVSO		accuso	exact	accuso/verb
+1679	ATROX		atrox	exact	atrox/adj
+1680	CONIVRATIO		coniuratio	exact	coniuratio/noun
+1681	CONSVLTVM		consultum	exact	consultum/noun
+1682	INDVLGEO		indulgeo	exact	indulgeo/verb
+1683	IVRO		iuro	exact	iuro/verb
+1684	LIBERALIS		liberalis	exact	liberalis/adj
+1685	LYGEO		luceo	ocr	luceo/verb
+1686	MERVH		merum	ocr	merum/noun
+1687	NAVTA		nauta	exact	nauta/noun
+1688	PARVM	subst.	parum	exact	parum/adv
+1689	PROLES		proles	exact	proles/noun
+1690	PROSPER		prospero	flou:prospero,prospere,prosperus	prospero/verb
+1691	ee	-inis	ere	flou:ere	-ere/suffix
+1692	SERPENS		serpens	exact	serpens/noun; serpens/verb
+1693	SIN		sin	exact	sin/conj
+1694	SOLITVS		sonitus	flou:sonitus,solutus,sollius	sonitus/noun
+1695	SOLLICITVDO		sollicitudo	exact	sollicitudo/noun
+1696	AETHER		aether	exact	aether/noun
+1697	ARTIFEX		artifex	exact	artifex/noun; artifex/adj
+1698	CALAMITAS		calamitas	exact	calamitas/noun
+1699	CONGERO	verbe	congero	exact	congero/verb; congero/noun
+1700	DEDITIO		deditio	exact	deditio/noun
+1701	DEMENS		demens	exact	demens/adj
+1702	DISCORDIA		discordia	exact	discordia/noun
+1703	DISTINGVO		distinguo	exact	distinguo/verb
+1704	ETIAMNVNC		etiamnunc	exact	etiamnunc/adv
+1705	EVENTVS		euentus	exact	eventus/noun
+1706	EVERTO		euerto	exact	everto/verb
+1707	GELIDVS		gelidus	exact	gelidus/adj
+1708	GENV		genu	exact	genu/noun
+1709	INCYMBO		incumbo	ocr	incumbo/verb
+1710	LACESSO		lacesso	exact	lacesso/verb
+1711	MVLIER		mulier	exact	mulier/noun
+1712	OBLIGO		obligo	exact	obligo/verb
+1713	VVLGO	verbe	uulgo	exact	vulgo/verb; vulgo/adv
+1714	ADMIROR		admiror	exact	admiror/verb
+1715	AREGRE		aegre	flou:aegre,aegreo	aegre/adv
+1716	EFFIGIES		effigies	exact	effigies/noun
+1717	ERVMPO		erumpo	exact	erumpo/verb
+1718	IMPVNE		impune	exact	impune/adv
+1719	INVICEM		inuicem	exact	invicem/adv; invicem/pron
+1720	MANES		manes	exact	manes/noun; Manes/noun
+1721	QVILIBET		quilibet	exact	quilibet/pron
+1722	QVOMINVS		quominus	exact	quominus/conj
+1723	REQVIRO		requiro	exact	requiro/verb
+1724	SCINDO		scindo	exact	scindo/verb
+1725	SVPPLEX	adject.	supplex	exact	supplex/adj; supplex/noun
+1726	SVSPECTVS	adject.	suspectus	exact	suspectus/noun
+1727	ADIPISCOR		adipiscor	exact	adipiscor/verb
+1728	AEDES		aedesa	flou:aedesa,ades,aegides	Aedesa/name
+1729	ANIMADVERTO		animaduerto	exact	animadverto/verb
+1730	ARGVO		arguo	exact	arguo/verb
+1731	BARBARVS	adject.	barbarus	exact	barbarus/adj; barbarus/noun
+1732	CALOR		calor	exact	calor/noun; Calor/name
+1733	CATENA		catena	exact	catena/noun
+1734	DETINEO		detineo	exact	detineo/verb
+1735	EXINO		eximo	ocr	eximo/verb
+1736	EXSISTO		exsisto	exact	exsisto/verb
+1737	FESTVS		festus	exact	festus/adj; Festus/name
+1738	FRVX		frux	exact	frux/noun
+1739	ILLINC		illinc	exact	illinc/adv
+1740	INIMICVS	adject.	inimicus	exact	inimicus/noun; inimicus/adj
+1741	IVVENTA		iuuenta	exact	iuventa/noun
+1742	LAEVVS		laeuus	exact	laevus/adj; Laevus/name
+1743	MATRINONIVM		matrimonium	flou:matrimonium,matrinius,mangonium	matrimonium/noun
+1744	PAVLVM	adv.	paulum	exact	paulum/adv; paulum/noun
+1745	PROFITEOR		profiteor	exact	profiteor/verb
+1746	SENEX	adject.	senex	exact	senex/noun; senex/adj
+1747	VTRIMQVE		utrimque	exact	utrimque/adv
+1748	AEQVVM		aequum	exact	aequum/noun
+1749	AH		ah	exact	ah/intj
+1750	ASSEQVOR		assequor	exact	assequor/verb
+1751	ATTONITVS	adject.	attonitus	exact	attonitus/noun
+1752	COMMODYVM	subst.	commodum	flou:commodum,commodus,commodo	commodum/noun; commodum/adv
+1753	CONCVRRO		concurro	exact	concurro/verb
+1754	CONFIDO		confido	exact	confido/verb
+1755	DILIGENTER		diligenter	exact	diligenter/adv
+1756	EICIO		eicio	exact	eicio/verb
+1757	ETSI	c.s.	etsi	exact	etsi/conj
+1758	HORREO		horreo	exact	horreo/verb
+1759	INCREDIBILIS		incredibilis	exact	incredibilis/adj
+1760	MAGISTER		magister	exact	magister/noun
+1761	PAVOR		pauor	exact	pavor/noun
+1762	QVERELA		querela	exact	querela/noun
+1763	SANO		sano	exact	sano/verb
+1764	SECVRITAS		securitas	exact	securitas/noun
+1765	SEV	c.c.	seu	exact	seu/conj
+1766	SINISTER		sinister	exact	sinister/adj
+1767	VELOX		uelox	exact	velox/adj
+1768	VICINVS	adject.	uicinus	exact	vicinus/adj; vicinus/noun
+1769	CLIENS		cliens	exact	cliens/noun
+1770	DOMESTICVS		domesticus	exact	domesticus/adj
+1771	FAMILIARIS	adject.	familiaris	exact	familiaris/adj; familiaris/noun
+1772	FORTVNA		fortuna	exact	fortuna/noun; Fortuna/name
+1773	FOSSA		fossa	exact	fossa/noun
+1774	HVMOR		humor	exact	humor/noun
+1775	IMPERITVS		imperitus	exact	imperitus/adj
+1776	MACHINA		machina	exact	machina/noun
+1777	MVTVS		mutus	exact	mutus/adj
+1778	POLVS		polus	exact	polus/noun
+1779	RECTOR		rector	exact	rector/noun
+1780	REPELLO		repello	exact	repello/verb
+1781	SECRETVM		secretum	exact	secretum/noun
+1782	SENATOR		senator	exact	senator/noun
+1783	SIMVLACRVM		simulacrum	exact	simulacrum/noun
+1784	VEHEMENTER		uehementer	exact	vehementer/adv
+1785	VIRIDIS		uiridis	exact	viridis/adj
+1786	ABDYCO		abduco	ocr	abduco/verb
+1787	ALIOQVI		alioqui	exact	alioqui/adv
+1788	ANXIVS		anxius	exact	anxius/adj; anxius/adj
+1789	CAPTO		capto	exact	capto/verb
+1790	CENA		cena	exact	cena/noun
+1791	CIRCVMEO		circumeo	exact	circumeo/verb
+1792	CVPIDVS		cupidus	exact	cupidus/adj
+1793	DEMONSTRO		demonstro	exact	demonstro/verb
+1794	FOCVS		focus	exact	focus/noun
+1795	FORTITVDO		fortitudo	exact	fortitudo/noun
+1796	FVGO		fugo	exact	fugo/verb
+1797	IAMQVE		itaque	flou:itaque	itaque/conj
+1798	IVMENTVM		iumentum	exact	iumentum/noun
+1799	LAETOR		laetor	exact	laetor/verb
+1800	LAXO		laxo	exact	laxo/verb
+1801	LONGITVDO		longitudo	exact	longitudo/noun
+1802	MALI		manli	flou:manli,malli,malii	Manli/name
+1803	MINVO		minuo	exact	minuo/verb
+1804	NEVE	c.c.	neue	exact	neve/conj
+1805	OBSERVO		obseruo	exact	observo/verb
+1806	PAENITEO		paeniteo	exact	paeniteo/verb
+1807	POSTERI		posteri	exact	posteri/noun
+1808	PRAVVS		prauus	exact	pravus/adj
+1809	QVAMDIV	relatif	quamdiu	exact	quamdiu/adv
+1810	QVvOT	interr.	quot	flou:quot,quota,quo	quot/det
+1811	SEGES		seges	exact	seges/noun
+1812	VLTIMVM	subst.	ultimum	exact	ultimum/adj
+1813	VLTIO		ultio	exact	ultio/noun
+1814	ABDO		abdo	exact	abdo/verb
+1815	CONDYCO		conduco	ocr	conduco/verb
+1816	DESPICIO		despicio	exact	despicio/verb
+1817	DISSIMVLO		dissimulo	exact	dissimulo/verb
+1818	FABVLA	(dérivé de FARI)	fabula	exact	fabula/noun; fabula/noun
+1819	FAVCES		fauces	exact	fauces/noun
+1820	GRAVITER		grauiter	exact	graviter/adv
+1821	INFANS	subst.	infans	exact	infans/adj; infans/noun
+1822	NIHILOMINYS		nihilominus	ocr	nihilominus/adv
+1823	PATRYVS	subst.	patruus	ocr	patruus/noun; patruus/adj
+1824	POSSESSIO		possessio	exact	possessio/noun
+1825	PROFECTO		profecto	exact	profecto/adv
+1826	REDIGO		redigo	exact	redigo/verb
+1827	RELIQVI		reliquiae	flou:reliquiae,reliqua,reliquus	reliquiae/noun
+1828	SECVNDVM	prep.	secundum	exact	secundum/prep; secundum/adv
+1829	TEMERITAS		temeritas	exact	temeritas/noun
+1830	VADO	-ere	uado	exact	vado/verb; vado/verb
+1831	VENEROR		ueneror	exact	veneror/verb
+1832	VILLA		uilla	exact	villa/noun
+1833	VNICVS		unicus	exact	unicus/adj
+1834	VNVA		uua	flou:uua,una,urnula	uva/noun
+1835	ADVOCO		aduoco	exact	advoco/verb
+1836	COETYS		coetus	ocr	coetus/noun
+1837	CVNCTOR		cunctor	exact	cunctor/verb
+1838	DEPELLO		depello	exact	depello/verb
+1839	DIRIGO		dirigo	exact	dirigo/verb
+1840	INNOCENS		innocens	exact	innocens/adj
+1841	INSANVS		insanus	exact	insanus/adj
+1842	LATITVYDO		latitudo	flou:latitudo,laetitudo,lentitudo	latitudo/noun
+1843	LYXVS	la débauche	luxus	ocr	luxus/adj; luxus/noun
+1844	PRAEFICIO		praeficio	exact	praeficio/verb
+1845	PRVDENS		prudens	exact	prudens/adj
+1846	PRVDENTIA		prudentia	exact	prudentia/noun
+1847	PVBLICVS		publicus	exact	publicus/adj; publicus/noun
+1848	RADIX		radix	exact	radix/noun
+1849	SILEO		sileo	exact	sileo/verb
+1850	STIPENDIVM		stipendium	exact	stipendium/noun
+1851	STVPEO		stupeo	exact	stupeo/verb
+1852	SVBHOVEO		summoueo	ocr	summoveo/verb
+1853	SVSPICIO	subst.	suspicio	exact	suspicio/verb; suspicio/noun
+1854	THREATRVM		theatrum	flou:theatrum,transtrum,thermum	theatrum/noun
+1855	VAGOR	verbe	uagor	exact	vagor/verb; vagor/noun
+1856	VASTO		uasto	exact	vasto/verb
+1857	ABBO		adbibo	flou:adbibo,ambo,albo	adbibo/verb
+1858	CONCILIVS		cocilius	flou:cocilius,concilium,conscius	Cocilius/name
+1859	CONSVESCO		consuesco	exact	consuesco/verb
+1860	DIDVCO		diduco	exact	diduco/verb
+1861	DISTO		disto	exact	disto/verb
+1862	FRENVH		frenum	ocr	frenum/noun
+1863	PVIVRYVS		pisaurus	flou:pisaurus,periurus,paliurus	Pisaurus/name
+1864	INDVSTRIA		industria	exact	industria/noun; Industria/name
+1865	INFENSVS		infensus	exact	infensus/adj
+1866	NEQVEO		nequeo	exact	nequeo/verb
+1867	PROSEQVOR		prosequor	exact	prosequor/verb
+1868	PYLVIS		puluis	ocr	pulvis/noun
+1869	SOLLICITO		sollicito	exact	sollicito/verb
+1870	STATIO		statio	exact	statio/noun
+1871	TRAICIO		traicio	exact	traicio/verb
+1872	VIcvs		uicus	exact	vicus/noun
+1873	ANTRVM		antrum	exact	antrum/noun
+1874	BELLVA		belua	flou:belua,bellus,bellum	belua/noun
+1875	DIMICO		dimico	exact	dimico/verb
+1876	EVOCO		euoco	exact	evoco/verb
+1877	FVYNIS		funis	flou:funis,fundis,furnius	funis/noun
+1878	HORTVS		hortus	exact	hortus/noun
+1879	INDICO	-are	indico	exact	indico/verb; indico/verb
+1880	INDIGNOR		indignor	exact	indignor/verb
+1881	INTACTVS	adject.	intactus	exact	intactus/adj
+1882	MANDATVH		mandatum	ocr	mandatum/noun
+1883	BISERIA		biria	flou:biria,bisectrix	biria/noun
+1884	OMEN		omen	exact	omen/noun
+1885	OMNINO		omnino	exact	omnino/adv
+1886	OSCVLVM		osculum	exact	osculum/noun
+1887	PASTOR		pastor	exact	pastor/noun
+1888	PERSPICIO		perspicio	exact	perspicio/verb
+1889	ROGVS		rogus	exact	rogus/noun
+1890	SCEPTRVM		sceptrum	exact	sceptrum/noun; Sceptrum/name
+1891	SEPVLCRVM		sepulcrum	exact	sepulcrum/noun
+1892	SIMPLEX		simplex	exact	simplex/adj
+1893	SOLVTVS		solutus	exact	solutus/adj
+1894	SVBDO		subdo	exact	subdo/verb
+1895	VER		uer	exact	ver/noun
+1896	ABICIO		abicio	exact	abicio/verb
+1897	ADMINISTRO		administro	exact	administro/verb
+1898	ADVLATIO		adulatio	exact	adulatio/noun
+1899	CVRVVS		curuus	exact	curvus/adj
+1900	DECIMVS		decimus	exact	decimus/num; Decimus/name
+1901	DESPERO		despero	exact	despero/verb
+1902	FYNGOR		fungor	ocr	fungor/verb
+1903	FVTVRVSM		futurus	flou:futurus,futurum,fustuarium	futurus/verb
+1904	INPOTENS		impotens	graphie	impotens/adj
+1905	IRRYMPO		irrumpo	ocr	irrumpo/verb
+1906	MANO		mano	exact	mano/verb
+1907	MINOR		minor	exact	minor/adj; minor/noun; minor/verb
+1908	OBEO		obeo	exact	obeo/verb
+1909	PYNIO		punio	ocr	punio/verb
+1910	RESTO		resto	exact	resto/verb
+1911	SISTO		sisto	exact	sisto/verb
+1912	SVBLINIS		sublimis	ocr	sublimis/adj
+1913	TVTELA		tutela	exact	tutela/noun
+1914	VOLO	-—are	uolo	exact	volo/verb; volo/verb
+1915	CIRCVHSPICIO		circumspicio	ocr	circumspicio/verb
+1916	COMPARO	procurer	comparo	exact	comparo/verb; comparo/verb
+1917	DECORVS		decorus	exact	decorus/adj
+1918	DECVRRO		decurro	exact	decurro/verb
+1919	EGEO		egeo	exact	egeo/verb
+1920	IRRITO		irrito	exact	irrito/verb; irrito/verb; irrito/adv
+1921	MOMENTVS		momentosus	flou:momentosus,momentum,mahometus	momentosus/adj
+1922	MONVMENTVM		monumentum	exact	monumentum/noun
+1923	NECO		neco	exact	neco/verb
+1924	NEQVIQVAM		nequiquam	exact	nequiquam/adv
+1925	NIVEVS		niueus	exact	niveus/adj
+1926	ODOR		odor	exact	odor/noun
+1927	OPPERIOR		opperior	exact	opperior/verb
+1928	OPPORTYNVS		opportunus	ocr	opportunus/adj
+1929	PANDO	-ere	pando	exact	pando/verb; pando/verb
+1930	PVBLICE		publice	exact	publice/adv
+1931	SPECVS		specus	exact	specus/noun
+1932	STRINGO		stringo	exact	stringo/verb
+1933	ALBVS		albus	exact	albus/adj
+1934	AMPLECTOR		amplector	exact	amplector/verb
+1935	ASSVESCO		adsuesco	graphie	adsuesco/verb
+1936	CONTRARIVM		contrarium	exact	contrarium/noun
+1937	DEFVNGOR		defungor	exact	defungor/verb
+1938	DIFFICVLTAS		difficultas	exact	difficultas/noun
+1939	DIRIPIO		diripio	exact	diripio/verb
+1940	EXIMIVS		eximius	exact	eximius/adj
+1941	FVRTVS		furtiuus	flou:furtiuus,furcatus,furuus	furtivus/adj
+1942	INCOLA		incola	exact	incola/noun
+1943	INCREPO		increpo	exact	increpo/verb
+1944	INTEREO		intereo	exact	intereo/verb
+1945	LASSYS		lassus	ocr	lassus/adj
+1946	LAVRYS		laurus	ocr	laurus/noun
+1947	HODESTIA		modestia	ocr	modestia/noun
+1948	NOTO		noto	exact	noto/verb
+1949	ocTo		octo	exact	octo/num
+1950	PATIENS		patens	flou:patens,patiendus,patrinus	patens/adj
+1951	PLACO		placo	exact	placo/verb
+1952	PRETIOSVS		pretiosus	exact	pretiosus/adj
+1953	QVIESCO		quiesco	exact	quiesco/verb
+1954	RECTE		recte	exact	recte/adv
+1955	SPONS		spons	exact	spons/noun
+1956	TABERNACVLVH		tabernaculum	ocr	tabernaculum/noun
+1957	TRANSMITTO		transmitto	exact	transmitto/verb
+1958	TVRBIDVS		turbidus	exact	turbidus/adj
+1959	ABHVO		abnuo	ocr	abnuo/verb
+1960	ADIMO		adimo	exact	adimo/verb
+1961	ASSVMO		assumo	exact	assumo/verb
+1962	BLANDVS		blandus	exact	blandus/adj
+1963	CHORYS		chorus	ocr	chorus/noun
+1964	COMPESCO		compesco	exact	compesco/verb
+1965	CVSTODIO		custodio	exact	custodio/verb
+1966	DESTITVO		destituo	exact	destituo/verb
+1967	EXHAVRIO		exhaurio	exact	exhaurio/verb
+1968	FETVS	subst.	fetus	exact	fetus/adj; fetus/noun
+1969	IMPAR		impar	exact	impar/adj
+1970	INCITO		incito	exact	incito/verb
+1971	INTERMITTO		intermitto	exact	intermitto/verb
+1972	NONNE		nonne	exact	nonne/adv
+1973	ORNO		orno	exact	orno/verb
+1974	PERCIPIO		percipio	exact	percipio/verb
+1975	QVINTVS		quintus	exact	quintus/num; Quintus/name
+1976	SCOPVLVS		scopulus	exact	scopulus/noun
+1977	SITVS	adject.	situs	exact	situs/verb; situs/noun; situs/noun
+1978	TINGO		tingo	exact	tingo/verb
+1979	TRABS		trabs	exact	trabs/noun
+1980	TRADYCO		traduco	ocr	traduco/verb
+1981	TVMIDVS		tumidus	exact	tumidus/adj
+1982	VEHEMENS		uehemens	exact	vehemens/adj
+1983	VETYSTVS		uetustus	ocr	vetustus/adj
+1984	AEGER	subst.	aeger	exact	aeger/adj; aeger/noun
+1985	ARDENS		acridens	flou:acridens,arcens,ares	acridens/adj
+1986	ARNERTVM		anderitum	flou:anderitum,araneum,apertum	Anderitum/name
+1987	ARTVS	adject.	artus	exact	artus/adj; artus/noun
+1988	CANTO		canto	exact	canto/verb
+1989	CVBILE		cubile	exact	cubile/noun
+1990	DEFECTIO		defectio	exact	defectio/noun
+1991	DEMO		demo	exact	demo/verb
+1992	FAVOR		fauor	exact	favor/noun
+1993	FERREYS		ferreus	ocr	ferreus/adj
+1994	FORSITAN		forsitan	exact	forsitan/adv
+1995	GENA		gena	exact	gena/noun; -gena/suffix
+1996	INOPS		inops	exact	inops/adj
+1997	LEVITER		leuiter	exact	leviter/adv
+1998	MATVRVS		maturus	exact	maturus/adj
+1999	MISEREOR		misereor	exact	misereor/verb
+2000	MOBILIS		mobilis	exact	mobilis/adj
+2001	NOVERCA		nouerca	exact	noverca/noun
+2002	PAENITENTIA		paenitentia	exact	paenitentia/noun
+2003	PATEFACIO		patefacio	exact	patefacio/verb
+2004	PELLEX		pollex	flou:pollex,pellax,paelex	pollex/noun
+2005	PERINO		perimo	ocr	perimo/verb
+2006	PIGER		piger	exact	piger/adj
+2007	SVCCVRRO		succurro	exact	succurro/verb
+2008	TRECENTLI		trecenti	flou:trecenti,trecentiens,trecentum	trecenti/num
+2009	ACcS		accuso	flou:accuso,accius,accisi	accuso/verb
+2010	ADVERSVM		aduersum	exact	adversum/adv
+2011	ADVLTER	subst.	adulter	exact	adulter/adj; adulter/noun
+2012	ANCEPS	adject.	anceps	exact	anceps/adj
+2013	COLONIA		colonia	exact	colonia/noun
+2014	DESCRIBO		describo	exact	describo/verb
+2015	ELEPHANTVS		elephantus	exact	elephantus/noun
+2016	EXAVDIO		exaudio	exact	exaudio/verb
+2017	EXPLORO		exploro	exact	exploro/verb
+2018	FALLAX		fallax	exact	fallax/adj
+2019	PLAGRO		plago	flou:plago,plango,plagio	plago/verb
+2020	INCVRRO		incurro	exact	incurro/verb
+2021	INVTILIS		inutilis	exact	inutilis/adj
+2022	MATERNVS		maternus	exact	maternus/adj
+2023	NAVIGO		nauigo	exact	navigo/verb
+2024	NEQVITIA		nequitia	exact	nequitia/noun
+2025	OBSEQVIVS		obsequiosus	flou:obsequiosus,obsequium,obsequiae	obsequiosus/adj
+2026	OBSIDIO		obsidio	exact	obsidio/noun
+2027	PERICVLOSVS		periculosus	exact	periculosus/adj
+2028	PIGNVS		pignus	exact	pignus/noun
+2029	PRAECIPVE		praecipue	exact	praecipue/adv
+2030	PRAEPARO		praeparo	exact	praeparo/verb
+2031	PROFVSIO		profusio	exact	profusio/noun
+2032	QVEO		queo	exact	queo/verb
+2033	STREPITYS		strepitus	ocr	strepitus/noun; strepitus/verb
+2034	TRVX		trux	exact	trux/adj
+2035	VVLNERO		uulnero	exact	vulnero/verb
+2036	ARBITER		arbiter	exact	arbiter/noun
+2037	CAYVS	adject.	cauus	ocr	cavus/adj
+2038	CIRCVMFVNDO		circumfundo	exact	circumfundo/verb
+2039	CRASSITVDO		crassitudo	exact	crassitudo/noun
+2040	DELICIA	les délices	delicia	exact	delicia/noun
+2041	DILIGENTIA		diligentia	exact	diligentia/noun
+2042	DILIGO		diligo	exact	diligo/verb
+2043	DISCVTLO		discutio	flou:discutio,disculcio,disputo	discutio/verb
+2044	DISSIMILIS		dissimilis	exact	dissimilis/adj
+2045	DVYODECIB		duodecim	flou:duodecim,duodecies	duodecim/num
+2046	PREMITVS		primitus	flou:primitus,praeditus,pyretus	primitus/adv
+2047	GEMMA		gemma	exact	gemma/noun
+2048	INFIRMVS		infirmus	exact	infirmus/adj
+2049	LATEBRA		latebra	exact	latebra/noun
+2050	PENNA		penna	exact	penna/noun
+2051	PERITVS		peritus	exact	peritus/adj
+2052	POMYM		pomum	ocr	pomum/noun
+2053	QVANTVYM	adv. interr.	quantum	flou:quantum,quintum,quartum	quantum/noun; quantum/adv
+2054	RADIVS		radius	exact	radius/noun
+2055	SARCIWA		sarcina	flou:sarcina,sarcio,sitarchia	sarcina/noun
+2056	SONITYS		sonitus	ocr	sonitus/noun
+2057	SVSPICIO	verbe	suspicio	exact	suspicio/verb; suspicio/noun
+2058	TARDE		tarde	exact	tarde/adv
+2059	TEMERE		temere	exact	temere/adv
+2060	TRANS	prép.	trans	exact	trans/prep; trans-/prefix
+2061	ABRVMPO		abrumpo	exact	abrumpo/verb
+2062	ADIGO		adigo	exact	adigo/verb
+2063	AFFLIGO		affligo	exact	affligo/verb
+2064	CAERVLEVS		caeruleus	exact	caeruleus/adj
+2065	CAPESSO		capesso	exact	capesso/verb
+2066	CENO		ceno	exact	ceno/verb
+2067	COMPELLO	-ere	compello	exact	compello/verb; compello/verb
+2068	CONSENSYS		consensus	ocr	consensus/noun; consensus/adj
+2069	CREO		creo	exact	creo/verb
+2070	HERBS		herbeus	flou:herbeus,herus,heros	herbeus/adj
+2071	HODIE		hodie	exact	hodie/adv
+2072	INDOMITVS		indomitus	exact	indomitus/adj
+2073	LACERO		lacero	exact	lacero/verb
+2074	LIQVIDVS		liquidus	exact	liquidus/adj
+2075	NEFANDVS		nefandus	exact	nefandus/adj
+2076	NONNVLLVS		nonnullus	exact	nonnullus/adj
+2077	NVBO		nubo	exact	nubo/verb
+2078	PERCELLO		percello	exact	percello/verb
+2079	PVRPVREVS		purpureus	exact	purpureus/adj
+2080	QVOCYMQVE	relatif	quocumque	ocr	quocumque/adv
+2081	REFVGIO		refugio	exact	refugio/verb
+2082	RESPONSVM		responsum	exact	responsum/noun
+2083	SEVERITAS		seueritas	exact	severitas/noun
+2084	SOCER		socer	exact	socer/noun
+2085	STADIV#		stadium	exact	stadium/noun
+2086	SVSPENDO		suspendo	exact	suspendo/verb
+2087	TAEDIVM		taedium	exact	taedium/noun
+2088	TVBA		tuba	exact	tuba/noun
+2089	VISVS		uisus	exact	visus/verb; visus/noun
+2090	ABSOLVO		absoluo	exact	absolvo/verb
+2091	AEDIFICIVM		aedificium	exact	aedificium/noun
+2092	ALLIGO		alligo	exact	alligo/verb
+2093	AMBIGVVS		ambiguus	exact	ambiguus/adj
+2094	CIRCVM	adv.	circum	exact	circum-/prefix; circum/adv; circum/prep
+2095	COBPLYRES	adject.	conplures	flou:conplures,complures	conplures/det; conplures/pron
+2096	COMPOSITVS		compositus	exact	compositus/adj
+2097	CRVYS		crus	flou:crus,cyrus,cryos	crus/noun
+2098	DISPVTO		disputo	exact	disputo/verb
+2099	ERVBESCO		erubesco	exact	erubesco/verb
+2100	ETENIM		etenim	exact	etenim/conj
+2101	EXTREMVM		extremus	flou:extremus,extreus,exemplum	extremus/adj; extremus/noun
+2102	FORHKO		foro	flou:foro	foro/verb
+2103	GVBERNATOR		gubernator	exact	gubernator/noun
+2104	IMPRIMO		imprimo	exact	imprimo/verb
+2105	INNOCENTIA		innocentia	exact	innocentia/noun
+2106	INSERO	-serui	insero	exact	insero/verb; insero/verb
+2107	IVVENIS	adject.	iuuenis	exact	iuvenis/noun; iuvenis/adj
+2108	LOCVPLES		locuples	exact	locuples/adj
+2109	HAEROR		maeror	ocr	maeror/noun
+2110	MENTIOR		mentior	exact	mentior/verb
+2111	NVDO		nudo	exact	nudo/verb
+2112	PENETRO		penetro	exact	penetro/verb
+2113	PERTVRBO		perturbo	exact	perturbo/verb
+2114	PROMISSVH		promissum	ocr	promissum/noun
+2115	PRONVNTIO		pronuntio	exact	pronuntio/verb
+2116	QVANDO	c.s.	quando	exact	quando/adv; quando/conj
+2117	SATIO	verbe	satio	exact	satio/verb; satio/noun
+2118	SAVCIVS		saucius	exact	saucius/adj
+2119	SIGNO		signo	exact	signo/verb
+2120	\SITVS	subst.	situs	exact	situs/verb; situs/noun; situs/noun
+2121	‘STERILIS		sterilis	exact	sterilis/adj
+2122	YERE		uere	ocr	vere/adv
+2123	APTO		apto	exact	apto/verb
+2124	CONCORDIA		concordia	exact	concordia/noun; Concordia/name
+2125	CONSERVO		conseruo	exact	conservo/verb
+2126	DISPERGO		dispergo	exact	dispergo/verb
+2127	DISTRIBVO		distribuo	exact	distribuo/verb
+2128	EGESTAS		egestas	exact	egestas/noun
+2129	FIVSMODI		eiusmodi	ocr	eiusmodi/adj
+2130	FIDELIS	adject.	fidelis	exact	fidelis/adj; fidelis/noun
+2131	GENER		gener	exact	gener/noun
+2132	IMBECILLVS		imbecillus	exact	imbecillus/adj
+2133	IMPENDO		impendo	exact	impendo/verb
+2134	INFAMIA		infamia	exact	infamia/noun
+2135	LVCRVM		lucrum	exact	lucrum/noun
+2136	HINISTERIVM		ministerium	ocr	ministerium/noun
+2137	MVLIEBRIS		muliebris	exact	muliebris/adj
+2138	NERVVS		neruus	exact	nervus/noun
+2139	PABVLVM		pabulum	exact	pabulum/noun
+2140	POPYLARIS	subst.	popularis	ocr	popularis/adj; popularis/noun
+2141	SALVTARIS		salutaris	exact	salutaris/adj
+2142	STVPRVM		stuprum	exact	stuprum/noun
+2143	TVRMA		turma	exact	turma/noun
+2144	VELO		uelo	exact	velo/verb
+2145	ADVLTERIVH		adulterium	ocr	adulterium/noun
+2146	APPROBO		approbo	exact	approbo/verb
+2147	COHIBEO		cohibeo	exact	cohibeo/verb
+2148	COMPRIMO		comprimo	exact	comprimo/verb
+2149	CONCIDO	(dérivé de CADO)	concido	exact	concido/verb; concido/verb
+2150	CONIVGIVM		coniugium	exact	coniugium/noun
+2151	CVBICVLVM		cubiculum	exact	cubiculum/noun
+2152	DAPS		daps	exact	daps/noun
+2153	EQVESTER		equester	exact	equester/adj; equester/noun
+2154	EXERCITATLO		exercitatio	flou:exercitatio,exercitor,excitatio	exercitatio/noun
+2155	GVRGES		gurges	exact	gurges/noun
+2156	HONESTBE		honeste	flou:honeste,honesto,honestus	honeste/adv
+2157	IGNAYYS	adject.	ignauus	ocr	ignavus/adj
+2158	INCLINO		inclino	exact	inclino/verb
+2159	INSTRVMENTVH		instrumentum	ocr	instrumentum/noun
+2160	LACERTVS	le bras	lacertus	exact	lacertus/noun
+2161	LANGVIDVS		languidus	exact	languidus/adj
+2162	LVSTRO	.verbe	lustro	exact	lustro/verb; lustro/noun
+2163	NESCIVS		nescius	exact	nescius/adj
+2164	NITIDVS		nitidus	exact	nitidus/adj
+2165	PARTIM		partim	exact	partim/adv
+2166	PATRIMONIVM		patrimonium	exact	patrimonium/noun
+2167	PERMANEO		permaneo	exact	permaneo/verb
+2168	PRAEPONO		praepono	exact	praepono/verb
+2169	PRAESENTIA	-iun	praesentia	exact	praesentia/noun
+2170	PRISCYS		priscus	ocr	priscus/adj
+2171	PRODEO		prodeo	exact	prodeo/verb
+2172	PROFVNDVS		profundus	exact	profundus/adj
+2173	SCRVTOR		scrutor	exact	scrutor/verb
+2174	TERO		tero	exact	tero/verb
+2175	TRIBVIVM		triuium	flou:triuium,triuicum,tributum	trivium/noun
+2176	ACVTVS		acutius	flou:acutius,actus,acutatus	Acutius/name
+2177	ADMODYM		admodum	ocr	admodum/adv
+2178	AEQVALIS	adject.	aequalis	exact	aequalis/adj
+2179	AFFIRMO		affirmo	exact	affirmo/verb
+2180	APPARATVS	subst.	apparatus	exact	apparatus/adj; apparatus/noun
+2181	ARDOR		ardor	exact	ardor/noun
+2182	AVSPICIVM		auspicium	exact	auspicium/noun
+2183	CALCO		calco	exact	calco/verb
+2184	CALIDVS		calidus	exact	calidus/adj
+2185	CONSVLARIS	adject.	consularis	exact	consularis/adj; consularis/noun
+2186	COTIDIANVS		cotidianus	exact	cotidianus/adj
+2187	BXCELSVS		beluosus	flou:beluosus,bellosus,baceolus	beluosus/adj
+2188	FERME		ferme	exact	ferme/adv
+2189	FIGVRA		figura	exact	figura/noun
+2190	FORTVITVS		fortuitus	exact	fortuitus/adj
+2191	GENEROSYS		generosus	ocr	generosus/adj
+2192	GESTO		gesto	exact	gesto/verb
+2193	IMPLICO		implico	exact	implico/verb
+2194	INDICO	-ere	indico	exact	indico/verb; indico/verb
+2195	INPFERNVS		infernus	flou:infernus,inferus,internus	infernus/adj; infernus/noun
+2196	INFICIO		inficio	exact	inficio/verb
+2197	IVSSVM		iussu	flou:iussu,iussus,iniussu	iussu/noun
+2198	IVSSVS		iussus	exact	iussus/verb; iussus/noun
+2199	LVVENCVS	subst.	luendus	flou:luendus,lutulentus,lucunculus	luendus/verb
+2200	MERITO	adv.	merito	exact	merito/adv; merito/verb
+2201	MITIGO		mitigo	exact	mitigo/verb
+2202	MOLESTVS		molestus	exact	molestus/adj
+2203	NECTO		necto	exact	necto/verb
+2204	OCCVLTO		occulto	exact	occulto/verb
+2205	OPPYGNO		oppugno	ocr	oppugno/verb
+2206	PENES		penes	exact	penes/prep; penes/postp
+2207	PINGO		pingo	exact	pingo/verb
+2208	PROBRVM		probrum	exact	probrum/noun
+2209	PROTEGO		protego	exact	protego/verb
+2210	REFICIO		reficio	exact	reficio/verb
+2211	SENECTA		senecta	exact	senecta/noun
+2212	SEPELIO		sepelio	exact	sepelio/verb
+2213	SESTERTIVM		sestertius	flou:sestertius,sestinum,seretium	sestertius/noun
+2214	TOTVM		toletum	flou:toletum,tutum,totus	Toletum/name
+2215	VIOLENTVS		uiolentus	exact	violentus/adj
+2216	ALIMENTVM		alimentum	exact	alimentum/noun
+2217	ARMATI		armatio	flou:armatio,aratio,amatio	armatio/noun
+2218	CLAMO		clamo	exact	clamo/verb
+2219	CRYCIATVS		cruciatus	ocr	cruciatus/noun
+2220	DEDECVS		dedecus	exact	dedecus/noun
+2221	EBRIVS		ebrius	exact	ebrius/adj
+2222	EXCLVDO		excludo	exact	excludo/verb
+2223	FASTIDIVM		fastidium	exact	fastidium/noun
+2224	IANVA		ianua	exact	ianua/noun
+2225	IGNAVIA		ignauia	exact	ignavia/noun
+2226	IMMOTYVS		immotus	flou:immotus,immodestus	immotus/adj
+2227	INHIBEO		inhibeo	exact	inhibeo/verb
+2228	INVITO		inuito	exact	invito/verb
+2229	IVXTA	adv.	iuxta	exact	iuxta/adv; iuxta/prep
+2230	LEGATIO		legatio	exact	legatio/noun
+2231	LINEA		linea	exact	linea/noun
+2232	LVDIBRIVM		ludibrium	exact	ludibrium/noun
+2233	MVTATIO		mutatio	exact	mutatio/noun
+2234	NODVS		nodus	exact	nodus/noun
+2235	NVAVS		nouatus	flou:nouatus,niuatus,nutus	Novatus/name
+2236	OCCASVS		occasus	exact	occasus/noun; occasus/adj
+2237	OCCVPATIO		occupatio	exact	occupatio/noun
+2238	PAVEO		paueo	exact	paveo/verb
+2239	PERDITYS		peritus	flou:peritus,perdite,pertitus	peritus/adj
+2240	PERSONA		persona	exact	persona/noun
+2241	PRAECIPITO		praecipito	exact	praecipito/verb
+2242	QVIPPE	adv.	quippe	exact	quippe/particle
+2243	REDITVS		reditus	exact	reditus/noun
+2244	RENOVO		renouo	exact	renovo/verb
+2245	SECEDO		secedo	exact	secedo/verb
+2246	SECVS	adv.	secus	exact	secus/adv; secus/prep; secus/postp; secus/noun
+2247	SINILITVYDO		similitudo	flou:similitudo	similitudo/noun
+2248	STVDEO		studeo	exact	studeo/verb
+2249	TEMPVS	la tempe	tempus	exact	tempus/noun
+2250	AGRICOLA		agricola	exact	agricola/noun
+2251	ALTERNVS		alternus	exact	alternus/adj
+2252	AMICVS	adject.	amicus	exact	amicus/adj; amicus/noun
+2253	ARATRVM		aratrum	exact	aratrum/noun
+2254	CELEBER		celeber	exact	celeber/adj
+2255	COMMENDO		commendo	exact	commendo/verb
+2256	EFFECTYS	subst.	effectus	ocr	effectus/noun
+2257	EXTRAHO		extraho	exact	extraho/verb
+2258	HVMANA		humane	flou:humane,humanus	humane/adv
+2259	IGNOMINIA		ignominia	exact	ignominia/noun
+2260	LABO		labo	exact	labo/verb
+2261	LONGINQVVS		longinquus	exact	longinquus/adj
+2262	HOLLITER		molliter	ocr	molliter/adv
+2263	OCCVPATYS		occupatus	ocr	occupatus/noun
+2264	PERNICIOSVS		perniciosus	exact	perniciosus/adj
+2265	PISCIS		piscis	exact	piscis/noun; Piscis/name
+2266	QVOTIENS	interr.	quotiens	exact	quotiens/adv
+2267	TITVLVS		titulus	exact	titulus/noun
+2268	TVS		tus	exact	-tus/suffix; -tus/suffix; -tus/suffix; -tus/suffix
+2269	VETVSTAS		uetustas	exact	vetustas/noun
+2270	AGE		age	exact	age/intj
+2271	ALIENVM		alimentum	flou:alimentum,altinum,alietum	alimentum/noun
+2272	AMBITVS		ambitus	exact	ambitus/noun
+2273	ASPERNOR		aspernor	exact	aspernor/verb
+2274	CAELESTIS		caelestis	exact	caelestis/adj; caelestis/noun
+2275	CARINA		carina	exact	Carina/name; carina/noun
+2276	DETERREO		deterreo	exact	deterreo/verb
+2277	DILECTVS	subst.	dilectus	exact	dilectus/noun
+2278	DORMIO		dormio	exact	dormio/verb
+2279	ERVO		eruo	exact	eruo/verb
+2280	EXEMPLAR		exemplar	exact	exemplar/noun
+2281	EXPROBRO		exprobro	exact	exprobro/verb
+2282	FOLIVHM		folium	ocr	folium/noun
+2283	FREMNO		freno	flou:freno,fremo,frento	freno/verb
+2284	GALEA		galea	exact	galea/noun
+2285	INFRA	prep.	infra	exact	infra/adv; infra/prep
+2286	INTVS	adv.	intus	exact	intus/adv; intus/prep
+2287	INVLTVS		inultus	exact	inultus/adj
+2288	MAEREO		maereo	exact	maereo/verb
+2289	OTIOSVS		otiosus	exact	otiosus/adj
+2290	PARTVS	subst.	partus	exact	partus/noun
+2291	PECVS	-udis	pecus	exact	pecus/noun; pecus/noun
+2292	PERINDE		perinde	exact	perinde/adv
+2293	PROCVNBO		procumbo	ocr	procumbo/verb
+2294	PRORSVS	adv.	prorsus	exact	prorsus/adj; prorsus/adv
+2295	QVINQVAGINIA		quinquaginta	flou:quinquaginta,quinquagiens,quinquagesima	quinquaginta/num
+2296	RESOLVO		resoluo	exact	resolvo/verb
+2297	RISVS		risus	exact	risus/noun
+2298	SEXAGINTA		sexaginta	exact	sexaginta/num
+2299	SORTIOR		sortior	exact	sortior/verb
+2300	SPIRO		spiro	exact	spiro/verb
+2301	TERRIBILIS		terribilis	exact	terribilis/adj
+2302	VELOCITAS		uelocitas	exact	velocitas/noun
+2303	ALLOQVOR		alloquor	exact	alloquor/verb
+2304	AVARVS	adject.	auarus	exact	avarus/adj; avarus/noun
+2305	CAPAX		capax	exact	capax/adj
+2306	CONTEMPTVS	subst.	contemptus	exact	contemptus/adj; contemptus/noun
+2307	CORAN	prép.	coram	ocr	coram/adv; coram/prep
+2308	DEHINC		dehinc	exact	dehinc/adv
+2309	DELEO		deleo	exact	deleo/verb
+2310	DELICTVN		delictum	ocr	delictum/noun
+2311	DVBIVM		dubium	exact	dubium/noun
+2312	FALSVM		falsum	exact	falsum/noun
+2313	IMPROV-ISVS		improuisus	exact	improvisus/adj
+2314	INCLYIVS		inclitus	flou:inclitus,inscius,icilius	inclitus/adj
+2315	INTERVENIO		interuenio	exact	intervenio/verb
+2316	MISERABILIS		miserabilis	exact	miserabilis/adj
+2317	MISEROR		miseror	exact	miseror/verb
+2318	OBNOXLIVS		obnoxius	flou:obnoxius,obnoxiosus,obnoxio	obnoxius/adj
+2319	PERPETIOR		perpetior	exact	perpetior/verb
+2320	PERTERREO		perterreo	exact	perterreo/verb
+2321	PLNVS		plenus	flou:plenus,planus,plus	plenus/adj
+2322	PORRO		porro	exact	porro/adv; porro/noun
+2323	PRISTINVS		pristinus	exact	pristinus/adj
+2324	RECTVM		rectum	exact	rectum/noun
+2325	REICIO		reicio	exact	reicio/verb
+2326	RIVVS		riuus	exact	rivus/noun
+2327	ROSTRVM		rostrum	exact	rostrum/noun
+2328	SOL		sol	exact	sol/noun; Sol/name
+2329	SVBVENIO		subuenio	exact	subvenio/verb
+2330	TRANOVILLITAS		tranquillitas	ocr	tranquillitas/noun
+2331	VARIETAS		uarietas	exact	varietas/noun
+2332	VIGEO		uigeo	exact	vigeo/verb
+2333	ACCLO		accolo	flou:accolo,acco,accollo	accolo/verb
+2334	ASCENDO		ascendo	exact	ascendo/verb
+2335	CANVS		canus	exact	canus/adj
+2336	CLEO		coleo	flou:coleo,clueo,clepo	coleo/noun
+2337	CONCILIO		concilio	exact	concilio/verb
+2338	DELVBRVM		delubrum	exact	delubrum/noun
+2339	DEPRECOR		deprecor	exact	deprecor/verb
+2340	DESIGNO		designo	exact	designo/verb
+2341	DISCERNO		discerno	exact	discerno/verb
+2342	ERGA		erga	exact	erga/prep
+2343	EXSTRVO		exstruo	exact	exstruo/verb
+2344	HIBERNVS		hibernus	exact	hibernus/adj
+2345	INDEX	ay	index	exact	index/noun
+2346	INERMISGy		inermis	flou:inermis	inermis/adj
+2347	INFINITVS	yy ay	infinitus	exact	infinitus/adj
+2348	INGENVYS	ay	ingenuus	ocr	ingenuus/adj
+2349	INSONS		insons	exact	insons/adj
+2350	INTERIOR		interior	exact	interior/adj
+2351	IRACVNDIA		iracundia	exact	iracundia/noun
+2352	NATO	ay	nato	exact	nato/verb
+2353	WATVS	adject.	wantus	flou:wantus	wantus/noun
+2354	PROCELLA		procella	exact	procella/noun
+2355	QVANDO	adv. ind@fini	quando	exact	quando/adv; quando/conj
+2356	RABIES	ay	rabies	exact	rabies/noun
+2357	REPENTINVS		repentinus	exact	repentinus/adj
+2358	SALTEN		saltem	ocr	saltem/adv
+2359	SALVTO		saluto	exact	saluto/verb
+2360	SEPARO	ay	separo	exact	separo/verb
+2361	SERVILIS		seruilis	exact	servilis/adj
+2362	VNIVERSVA		uniuersus	flou:uniuersus,uniuersi,uniuerse	universus/adj
+2363	ADVENIO		aduenio	exact	advenio/verb
+2364	ARIDVS		aridus	exact	aridus/adj
+2365	BARBA		barba	exact	barba/noun; Barba/name
+2366	BENIGNVS		benignus	exact	benignus/adj; Benignus/name
+2367	CENTRVM		centrum	exact	centrum/noun
+2368	CLIPEVS		clipeus	exact	clipeus/noun
+2369	COLLEGA		collega	exact	collega/noun; Collega/name
+2370	COLVMNA		columna	exact	columna/noun
+2371	CVR	rel.	cur	exact	cur/adv
+2372	DEMENTIA		dementia	exact	dementia/noun
+2373	EXSOLVO		exsoluo	exact	exsolvo/verb
+2374	EXSTO		exsto	exact	exsto/verb
+2375	FLAVVS		flauus	exact	flavus/adj
+2376	FVRENS		furnus	flou:furnus,furnius	furnus/noun
+2377	INDOLES		indoles	exact	indoles/noun
+2378	INFERI		infieri	flou:infieri,inferni,inferius	in fieri/phrase
+2379	INTERCIPIO		intercipio	exact	intercipio/verb
+2380	INVBHO		inueho	flou:inueho,innubo,incubo	inveho/verb
+2381	LAC		lac	exact	lac/noun
+2382	LAVO	-are	lauo	exact	lavo/verb
+2383	MANCIPIVM		mancipium	exact	mancipium/noun
+2384	NANCISCOR		nanciscor	exact	nanciscor/verb
+2385	NVSQVAM		nusquam	exact	nusquam/adv
+2386	-OBLIVIO		obliuio	exact	oblivio/noun
+2387	ORIENS		oriens	exact	oriens/noun
+2388	ORNAMENTVM		ornamentum	exact	ornamentum/noun
+2389	PERFYNDO		perfundo	ocr	perfundo/verb
+2390	PRAETVRA		praetura	exact	praetura/noun
+2391	RECITO		recito	exact	recito/verb
+2392	SCVIVE		siue	flou:siue,subioue	sive/conj
+2393	SEVERVS		seuerus	exact	severus/adj; Severus/name
+2394	SVBSISTO		subsisto	exact	subsisto/verb
+2395	TRIBVNAL		tribunal	exact	tribunal/noun
+2396	TRYCIDO		trucido	ocr	trucido/verb
+2397	VIGILO		uigilo	exact	vigilo/verb
+2398	VOCABVLVM		uocabulum	exact	vocabulum/noun
+2399	ADVERTO		aduerto	exact	adverto/verb
+2400	BEATE		beate	exact	beate/adv
+2401	CASTIGO		castigo	exact	castigo/verb
+2402	CLAKITO		clamito	flou:clamito,clitor,capito	clamito/verb
+2403	CONSENTIO		consentio	exact	consentio/verb
+2404	DECOR		decor	exact	decor/noun
+2405	DISICIO		disicio	exact	disicio/verb
+2406	DOMINATIO		dominatio	exact	dominatio/noun
+2407	DYCENTI		ducenti	ocr	ducenti/num
+2408	EDO	esse	edo	exact	edo/verb; edo/verb; -edo/suffix
+2409	EODEM		eodem	exact	eodem/adv
+2410	EXTERREO		exterreo	exact	exterreo/verb
+2411	FECWNDVS		fecundus	flou:fecundus,flendus,fiendus	fecundus/adj
+2412	HOSPITIVH		hospitium	ocr	hospitium/noun
+2413	ILLO		illo	exact	illo/adv; -illo/suffix
+2414	IMMEMOR		immemor	exact	immemor/adj
+2415	IMVA		iuda	flou:iuda,iuba,ioua	Iuda/name
+2416	INTIMVS	adject.	intimus	exact	intimus/adj
+2417	METIOR		metior	exact	metior/verb
+2418	MINAX		minax	exact	minax/adj
+2419	MINIMVH	subst.	minius	flou:minius,minium,minime	Minius/name
+2420	MYRMVR		murmur	ocr	murmur/noun
+2421	NESCIOQVIS		nescioquis	exact	nescio quis/pron; nescio quis/det; nescioquis/pron; nescioquis/det
+2422	NOCTY		noctu	ocr	noctu/adv
+2423	OPVLENTVS		opulentus	exact	opulentus/adj
+2424	PERCVRRO		percurro	exact	percurro/verb
+2425	PRAECLARVS		praeclarus	exact	praeclarus/adj
+2426	PRAESERTIM		praesertim	exact	praesertim/adv
+2427	PROFVGVS	adject.	profugus	exact	profugus/adj
+2428	QVESTVS		questus	exact	questus/noun
+2429	OQVICVMQVE	indéfini			
+2430	REMANEO		remaneo	exact	remaneo/verb
+2431	STATVA		statua	exact	statua/noun
+2432	TORVVS		toruus	exact	torvus/adj
+2433	VTERVS		uterus	exact	uterus/noun
+2434	AESTIVVS		aestiuus	exact	aestivus/adj
+2435	AGRESTIS	adject.	agrestis	exact	agrestis/adj
+2436	APPLICO		applico	exact	applico/verb
+2437	ASSIDEO	at	assideo	exact	assideo/verb
+2438	ASTO		asto	exact	asto/verb
+2439	CARITAS		caritas	exact	caritas/noun
+2440	CELO		celo	exact	celo/verb
+2441	CELSVS		celsus	exact	celsus/adj
+2442	COLLOQVIVM		colloquium	exact	colloquium/noun
+2443	CONSVLTO	verbe	consulto	exact	consulto/verb; consulto/adv
+2444	CONVOCO		conuoco	exact	convoco/verb
+2445	CREDITOR		creditor	exact	creditor/noun
+2446	DELIBERO		delibero	exact	delibero/verb
+2447	EXPERS		expers	exact	expers/adj
+2448	EXPVGNO		expugno	exact	expugno/verb
+2449	FASTIDIO		fastidio	exact	fastidio/verb
+2450	PINITIMVS		pontius	flou:pontius,plinius,pinnius	Pontius/name
+2451	FVMVS		fumus	exact	fumus/noun
+2452	GLORIOR		glorior	exact	glorior/verb
+2453	IMPVTO		imputo	exact	imputo/verb
+2454	INCVSO		incuso	exact	incuso/verb
+2455	INSVPER	adv.	insuper	exact	insuper/adv
+2456	LARGVS		largus	exact	largus/adj
+2457	LIBENS		libens	exact	libens/adj
+2458	LIBERALITAS		liberalitas	exact	liberalitas/noun
+2459	LVO		luo	exact	luo/verb; luo/verb
+2460	NVRVS		nurus	exact	nurus/noun
+2461	OBVIAH		obuiam	ocr	obviam/adv
+2462	ORACVLVM		oraculum	exact	oraculum/noun
+2463	ovVIS		ouis	flou:ouis	ovis/noun
+2464	PELLIS		pellis	exact	pellis/noun
+2465	PERMOVEO		permoueo	exact	permoveo/verb
+2466	PLANITIES		planities	exact	planities/noun
+2467	PRAETORIVS	adject.	praetorius	exact	praetorius/adj
+2468	REGVLA		regula	exact	regula/noun
+2469	SEPTIMVS		septimus	exact	septimus/num; Septimus/name
+2470	SERO	adv.	sero	exact	sero/verb; sero/verb; sero/verb; sero/adv
+2471	SIGNIFICO		significo	exact	significo/verb
+2472	SIMYL	c.s.	simul	ocr	simul/adv
+2473	VERBERO	verbe	uerbero	exact	verbero/verb; verbero/noun
+2474	VVA		uua	exact	uva/noun
+2475	ALLEVO	soulever	alleuo	exact	allevo/verb; allevo/verb
+2476	ALVEVS		alueus	exact	alveus/noun
+2477	AMOVEO		amoueo	exact	amoveo/verb
+2478	ANGYVLVS		angulus	flou:angulus,anulus,anglus	angulus/noun; Angulus/name
+2479	BALINEVM		balineum	exact	balineum/noun
+2480	BINVS		binus	exact	binus/num
+2481	CItvs		citus	exact	citus/adj
+2482	CREHO		cremo	ocr	cremo/verb
+2483	DENVNTIO		denuntio	exact	denuntio/verb
+2484	DOMINOR		dominor	exact	dominor/verb
+2485	GRAVITAS		grauitas	exact	gravitas/noun
+2486	IGNOBILIS		ignobilis	exact	ignobilis/adj
+2487	INCOLO	-ere	incolo	exact	incolo/verb
+2488	LARGIOR		largior	exact	largior/verb
+2489	LENIO		lenio	exact	lenio/verb
+2490	MARMNOR		marmor	flou:marmor,marcor,manuor	marmor/noun
+2491	MEL		mel	exact	mel/noun
+2492	MVSA		musa	exact	Musa/name; musa/noun; musa/noun
+2493	NOTITIA		notitia	exact	notitia/noun
+2494	ORDINO		ordino	exact	ordino/verb
+2495	ORDIOR		ordior	exact	ordior/verb
+2496	PARIES		paries	exact	paries/noun
+2497	PARVVLVS		paruulus	exact	parvulus/adj; parvulus/noun
+2498	PERMISCEO		permisceo	exact	permisceo/verb
+2499	PLANVS	adject.	planus	exact	planus/adj; planus/noun
+2500	PRAESIDEO		praesideo	exact	praesideo/verb
+2501	PROMO		promo	exact	promo/verb
+2502	QVAESTOR		quaestor	exact	quaestor/noun
+2503	SANITAS		sanitas	exact	sanitas/noun
+2504	SOLLEMNIS		sollemnis	exact	sollemnis/adj
+2505	SPOLIO		spolio	exact	spolio/verb
+2506	TALENTVHM		talentum	ocr	talentum/noun
+2507	TONDEO		tondeo	exact	tondeo/verb
+2508	TRVYNCVS	subst.	truncus	flou:truncus,trunculus,teruncius	truncus/adj; truncus/noun
+2509	VINDEX		uindex	exact	vindex/noun; Vindex/name
+2510	ADVENTO		aduento	exact	advento/verb
+2511	AVRATVS		auratus	exact	auratus/verb; auratus/adj
+2512	CACYMEN		cacumen	ocr	cacumen/noun
+2513	CALLIDVS		callidus	exact	callidus/adj
+2514	CENSYS		census	ocr	census/noun; census/adj
+2515	COHORTOR		cohortor	exact	cohortor/verb
+2516	CONSIDERO		considero	exact	considero/verb
+2517	DESISTO		desisto	exact	desisto/verb
+2518	DETRIMENTVM		detrimentum	exact	detrimentum/noun
+2519	DISCORS		discors	exact	discors/adj
+2520	EXCLAMO		exclamo	exact	exclamo/verb
+2521	FYLGOR		fulgor	ocr	fulgor/noun
+2522	PYNDAMNENTVM		paludamentum	flou:paludamentum	paludamentum/noun
+2523	INSPICIO		inspicio	exact	inspicio/verb
+2524	LIBELLVS		libellus	exact	libellus/noun
+2525	LIs		lis	exact	lis/noun
+2526	MARITIMVS		maritimus	exact	maritimus/adj
+2527	MODEROR		moderor	exact	moderor/verb
+2528	NATA		nata	exact	nata/noun
+2529	NIHILVM		nihilum	exact	nihilum/noun
+2530	OCCVLTVM		ocriculum	flou:ocriculum,osculum,occulto	Ocriculum/name
+2531	PENDO		pendo	exact	pendo/verb
+2532	PERFIDVS	perfide	perfidus	exact	perfidus/adj
+2533	PRAECEDO		praecedo	exact	praecedo/verb
+2534	PROVEHO		proueho	exact	proveho/verb
+2535	PROVT		prout	exact	prout/conj
+2536	PVERITIA		pueritia	exact	pueritia/noun
+2537	PYRPVRA		purpura	ocr	purpura/noun
+2538	REDIMO		redimo	exact	redimo/verb
+2539	RELIQVIAE		reliquiae	exact	reliquiae/noun
+2540	RITVS		ritus	exact	ritus/noun
+2541	SOCIVS	adject.	socius	exact	socius/adj; socius/noun
+2542	SVPERSTES		superstes	exact	superstes/noun; superstes/adj
+2543	TOTIDEM	adv.	totidem	exact	totidem/adj
+2544	TVMEO		tumeo	exact	tumeo/verb
+2545	VENALIS		uenalis	exact	venalis/adj
+2546	VIRILIS		uirilis	exact	virilis/adj
+2547	VNVSQVISQVE		unusquisque	exact	unusquisque/pron; unusquisque/adj
+2548	VSOVAH		usquam	ocr	usquam/adv
+2549	APER		aper	exact	aper/noun
+2550	CALEO		caleo	exact	caleo/verb
+2551	CITATYS		citatus	ocr	citatus/verb
+2552	COHAEREO		cohaereo	exact	cohaereo/verb
+2553	DIGREDIOR		digredior	exact	digredior/verb
+2554	DISTRAHO		distraho	exact	distraho/verb
+2555	DIVINA	-orum	diuino	flou:diuino,diuine,diuana	divino/verb
+2556	EBRIETAS		ebrietas	exact	ebrietas/noun
+2557	ELVDO		eludo	exact	eludo/verb
+2558	ERVPTIO		eruptio	exact	eruptio/noun
+2559	FERTILIS		fertilis	exact	fertilis/adj
+2560	HVMANITAS		humanitas	exact	humanitas/noun
+2561	INVOCO		inuoco	exact	invoco/verb
+2562	INVOLVO		inuoluo	exact	involvo/verb
+2563	Io		io	exact	-io/suffix; -io/suffix; -io/suffix; -io/suffix; -io/suffix; io/intj; Io/name
+2564	LAR		lar	exact	lar/noun; Lar/name
+2565	LATRO	subst.	latro	exact	latro/noun; latro/verb
+2566	MODERATIO		moderatio	exact	moderatio/noun
+2567	NVPTA		nupta	exact	nupta/noun
+2568	PANIS		panis	exact	panis/noun
+2569	PYRGO		purgo	ocr	purgo/verb
+2570	QVoT	relatif£	quot	exact	quot/det
+2571	RARO		raro	exact	raro/adv
+2572	SVPER	adv.	super	exact	super/prep; super/adv; super-/prefix
+2573	SVPERVACVVM		superuacuus	flou:superuacuus,superuacuo,superuacue	supervacuus/adj
+2574	VEHICVLYM		uehiculum	ocr	vehiculum/noun
+2575	VICTVS		uictus	exact	victus/noun
+2576	VOLENS		uiolens	flou:uiolens,ualens,uorenus	violens/adj
+2577	VVLGARIS		uulgaris	exact	vulgaris/adj
+2578	AERVMNA		aerumna	exact	aerumna/noun
+2579	ALACER		alacer	exact	alacer/adj
+2580	ALIO		alio	exact	alio/adv
+2581	ASSENTIOR		assentior	exact	assentior/verb
+2582	ASSVETVS		adsuetus	graphie	adsuetus/adj
+2583	ASTRINGO		astringo	exact	astringo/verb
+2584	ATTINEO		attineo	exact	attineo/verb
+2585	AVLA	la cour	aula	exact	aula/noun
+2586	AVSTER		auster	exact	auster/noun
+2587	CADAVER		cadauer	exact	cadaver/noun
+2588	CALIGO	subst.	caligo	exact	caligo/noun; caligo/verb
+2589	COLONVS	subst.	colonus	exact	colonus/noun
+2590	COMHODO	verbe	commodo	ocr	commodo/verb; commodo/adv
+2591	COMPLEXVS		complexus	exact	complexus/noun
+2592	CONSVLARIS	subst.	consularis	exact	consularis/adj; consularis/noun
+2593	CONSVRGO		consurgo	exact	consurgo/verb
+2594	CONTENTIO		contentio	exact	contentio/noun
+2595	DEFENSIO		defensio	exact	defensio/noun
+2596	DISCVRRO		discurro	exact	discurro/verb
+2597	DIVERSVM		diuersus	flou:diuersus,diuerbium,diurnum	diversus/adj
+2598	HILARIS		hilaris	exact	hilaris/adj
+2599	HVYMIDVS		hyoideus	flou:hyoideus,hymnicus	hyoideus/adj
+2600	INPFAMIS		infamis	flou:infamis,infamia,inprimis	infamis/adj
+2601	INQVIETYS		inquietus	ocr	inquietus/adj
+2602	INTERPONO		interpono	exact	interpono/verb
+2603	LAQVEVS		laqueus	exact	laqueus/noun
+2604	LARGITIO		largitio	exact	largitio/noun
+2605	LEVIS	lisse	leuis	exact	levis/adj; levis/adj
+2606	LEVITAS	la légereté	leuitas	exact	levitas/noun; levitas/noun
+2607	LIBO		libo	exact	libo/verb; Libo/name
+2608	LVCTOR		luctor	exact	luctor/verb
+2609	LVPVS		lupus	exact	lupus/noun; Lupus/name
+2610	MADEO		madeo	exact	madeo/verb
+2611	MENSVRA		mensura	exact	mensura/noun
+2612	MILITO	verbe	milito	exact	milito/verb
+2613	MORSVS		morsus	exact	morsus/noun
+2614	MVNITYVS		mugitus	flou:mugitus,monitus,mutuniatus	mugitus/noun
+2615	NOXIVS		noxius	exact	noxius/adj
+2616	OBDYCO		obduco	ocr	obduco/verb
+2617	PEREGRINVS	adject.	peregrinus	exact	peregrinus/adj; peregrinus/noun
+2618	POPVLARIS	adject.	popularis	exact	popularis/adj; popularis/noun
+2619	PRAEDICO	-ere	praedico	exact	praedico/verb; praedico/verb
+2620	PRATVM		pratum	exact	pratum/noun
+2621	PRIMORES		primoris	flou:primoris	primoris/adj
+2622	PRORA		prora	exact	prora/noun
+2623	PROSTERNO		prosterno	exact	prosterno/verb
+2624	QVAESO		quaeso	exact	quaeso/verb; quaeso/intj
+2625	REPYGNO		repugno	ocr	repugno/verb
+2626	RESONO		resono	exact	resono/verb
+2627	SALYBER		saluber	ocr	saluber/adj
+2628	SPONTE		sponte	exact	sponte/adv
+2629	STIPES		stipes	exact	stipes/noun
+2630	TESTYDO		testudo	ocr	testudo/noun
+2631	TOGA		toga	exact	toga/noun
+2632	TVNICA		tunica	exact	tunica/noun
+2633	TYRBO	subst.	turbo	ocr	turbo/noun; turbo/verb
+2634	VBER	subst.	uber	exact	uber/noun; uber/adj; uber/adv
+2635	VICTIMA		uictima	exact	victima/noun
+2636	VLTERIOR		ulterior	exact	ulterior/adj
+2637	VOLVYNTARIVS		uoluntarius	flou:uoluntarius,uoluptarius,uoluntarie	voluntarius/noun; voluntarius/adj
+2638	ACQVIRO		acquiro	exact	acquiro/verb
+2639	ADORIOR		adorior	exact	adorior/verb
+2640	AFPIGO		affigo	flou:affigo,apio,affligo	affigo/verb
+2641	CIRCVMSTO		circumsto	exact	circumsto/verb
+2642	COGNITIO		cognitio	exact	cognitio/noun
+2643	CONQVIRO		conquiro	exact	conquiro/verb
+2644	CONVELLO		conuello	exact	convello/verb
+2645	CVMVLO		cumulo	exact	cumulo/verb
+2646	DEPRIKO		deprimo	flou:deprimo,depretio,departio	deprimo/verb
+2647	DILABOR		dilabor	exact	dilabor/verb
+2648	EXINDE		exinde	exact	exinde/adv
+2649	EXSVLTO		exsulto	exact	exsulto/verb
+2650	FERVEO		ferueo	exact	ferveo/verb
+2651	FERVIDVS		feruidus	exact	fervidus/adj
+2652	FLEBILIS		flebilis	exact	flebilis/adj
+2653	HORRENDVS		horrendus	exact	horrendus/adj
+2654	IMPATIENS		impatiens	exact	impatiens/adj
+2655	INCREMENTVM		incrementum	exact	incrementum/noun
+2656	INFVNDO		infundo	exact	infundo/verb
+2657	INNVMERABILIS		innumerabilis	exact	innumerabilis/adj
+2658	INTERPRES		interpres	exact	interpres/noun
+2659	LABRVM	la lévre	labrum	exact	labrum/noun; labrum/noun
+2660	MACTO		macto	exact	macto/verb
+2661	MOLLIO		mollio	exact	mollio/verb
+2662	NECESSITVDO		necessitudo	exact	necessitudo/noun
+2663	NVPTIAE		nuptiae	exact	nuptiae/noun
+2664	PARRICIDA		parricida	exact	parricida/noun
+2665	PERFIDIA		perfidia	exact	perfidia/noun
+2666	PLLVM		pullum	flou:pullum,pallium,plumo	pullum/noun
+2667	POTO		poto	exact	poto/verb
+2668	PROPERE		propere	exact	propere/adv
+2669	PROVOCO		prouoco	exact	provoco/verb
+2670	PVERILIS		puerilis	exact	puerilis/adj
+2671	QvIVIS		quiuis	exact	quivis/pron; quivis/det
+2672	REGREDIOR		regredior	exact	regredior/verb
+2673	RELIGO		religo	exact	religo/verb
+2674	REQVIESCO		requiesco	exact	requiesco/verb
+2675	REVOLVO		reuoluo	exact	revolvo/verb
+2676	RITE		rite	exact	rite/adv
+2677	SVSPENSVS		suspensiuus	flou:suspensiuus,suspensiue,supernus	suspensivus/adj
+2678	TEMPERANTIA		temperantia	exact	temperantia/noun
+2679	TVYTO	adv.	tuto	flou:tuto,tutor	tuto/adv
+2680	VIRGA		uirga	exact	virga/noun
+2681	VNGVIS		unguis	exact	unguis/noun
+2682	VRNA		urna	exact	urna/noun
+2683	VSVRPO		usurpo	exact	usurpo/verb
+2684	ADMIRATIO		admiratio	exact	admiratio/noun
+2685	ADMONITIO		admonitio	exact	admonitio/noun
+2686	AMARVS		amarus	exact	amarus/adj
+2687	ASCISCO		ascisco	exact	ascisco/verb
+2688	ASSISTO		assisto	exact	assisto/verb
+2689	ATTRIBVO		attribuo	exact	attribuo/verb
+2690	BENIGRE		benigne	flou:benigne	benigne/adv
+2691	BREVI		breui	exact	brevi/adv
+2692	CARDO		cardo	exact	cardo/noun; cardo/noun
+2693	COMITATVS	subst.	comitatus	exact	comitatus/noun
+2694	CONCVRSVS		concursus	exact	concursus/noun
+2695	CONFYGIO		confugio	ocr	confugio/verb
+2696	CONGREDIOR		congredior	exact	congredior/verb
+2697	CONTROVERSIA		controuersia	exact	controversia/noun
+2698	CONVICIVS		conuictus	flou:conuictus,conuicium,confucius	convictus/noun
+2699	CVLTOR		cultor	exact	cultor/noun
+2700	DEFIGO		defigo	exact	defigo/verb
+2701	DEFLEO		defleo	exact	defleo/verb
+2702	DILIGENS		diligendus	flou:diligendus,diligentia,diligenter	diligendus/verb
+2703	DISPAR		dispar	exact	dispar/adj
+2704	DISPYTATIO		disputatio	ocr	disputatio/noun
+2705	EDITVS	adject.	editus	exact	editus/adj; editus/noun
+2706	EXSPECTATIO		exspectatio	exact	exspectatio/noun
+2707	FALX		falx	exact	falx/noun
+2708	FLOREO		floreo	exact	floreo/verb
+2709	FLVVIVS		fluuius	exact	fluvius/noun
+2710	FORS	subst.	fors	exact	fors/noun; fors/adv
+2711	FRVMENTARIVS	adject.	frumentarius	exact	frumentarius/adj; frumentarius/noun
+2712	GNARVS		gnarus	exact	gnarus/adj
+2713	INCERTVM		iuncetum	flou:iuncetum,incertus,inceptum	iuncetum/noun
+2714	INSCRIBO		inscribo	exact	inscribo/verb
+2715	IVRE		iure	exact	iure/adv
+2716	HATVRE		mature	ocr	mature/adv
+2717	MVNIA		munia	exact	munia/noun
+2718	NOCTE		nocte	exact	nocte/adv
+2719	NOVEN		nouena	flou:nouena,noue,nouiens	novena/noun
+2720	OFFENSIO		offensio	exact	offensio/noun
+2721	PERRVMPO		perrumpo	exact	perrumpo/verb
+2722	POSTHAC		posthac	exact	posthac/adv
+2723	PVBES	subst.	pubes	exact	pubes/adj; pubes/noun
+2724	PVDICITIA		pudicitia	exact	pudicitia/noun
+2725	PVSILLVS		pusillus	exact	pusillus/adj
+2726	RATIONALIS	adject.	rationalis	exact	rationalis/adj
+2727	RIXA		rixa	exact	rixa/noun
+2728	SENIOR		senior	exact	senior/adj; senior/noun
+2729	STABVLVM		stabulum	exact	stabulum/noun; Stabulum/name
+2730	SVBTRAHO		subtraho	exact	subtraho/verb
+2731	SYDOR		sudor	ocr	sudor/noun
+2732	SVPERVENIO		superuenio	exact	supervenio/verb
+2733	TESTAMENTVA		testamentum	flou:testamentum,tentamentum,temptamentum	testamentum/noun
+2734	TIBIA		tibia	exact	tibia/noun
+2735	TRANQVILLVS		tranquillus	exact	tranquillus/adj; Tranquillus/name
+2736	TRANSGREDIOR		transgredior	exact	transgredior/verb
+2737	VBICVMQVE	relatif	ubicumque	exact	ubicumque/adv
+2738	VERGO		uergo	exact	vergo/verb
+2739	VICWMOVE	relatif.			
+2740	ACTVM		actium	flou:actium,acetum,atum	Actium/name
+2741	ADOLESCENTIA		adulescentia	flou:adulescentia,adulescentiare,adulescentula	adulescentia/noun
+2742	AMBYLO		ambulo	ocr	ambulo/verb
+2743	ANGVIS		anguis	exact	anguis/noun
+2744	ANTIOQVI		antiquo	flou:antiquo,alioqui,antiquitus	antiquo/verb
+2745	APERTVH		apertum	ocr	apertum/noun
+2746	AVERSVS		auersus	exact	aversus/adj
+2747	CATERVA		caterua	exact	caterva/noun
+2748	COMMEMORO		commemoro	exact	commemoro/verb
+2749	CONCLAMO		conclamo	exact	conclamo/verb
+2750	CONNVBIVM		conubium	flou:conubium,conuiuium,conuicium	conubium/noun
+2751	CRVX		crux	exact	crux/noun
+2752	DEFORMIS		deformis	exact	deformis/adj
+2753	DELICATYVS	adject.	delicatus	flou:delicatus,delicatulus,despicatus	delicatus/adj
+2754	DESERTVS		desperatus	flou:desperatus,disertus,desertum	desperatus/adj
+2755	ELABOR		elabor	exact	elabor/verb
+2756	EXORIOR		exorior	exact	exorior/verb
+2757	GRATES		grates	exact	grates/noun
+2758	HABENA		habena	exact	habena/noun
+2759	IMBVO		imbuo	exact	imbuo/verb
+2760	INDO		indo	exact	indo/verb
+2761	INSIDEO		insideo	exact	insideo/verb
+2762	Iocvs		iocus	exact	iocus/noun
+2763	LAXVS		laxus	exact	laxus/adj
+2764	LIMES		limes	exact	limes/noun
+2765	LYBRICVS		lubricus	ocr	lubricus/adj
+2766	MALIGNVS		malignus	exact	malignus/adj
+2767	MESSIS		messis	exact	messis/noun
+2768	MICO		mico	exact	mico/verb
+2769	MINISTRO		ministro	exact	ministro/verb
+2770	NITEO		niteo	exact	niteo/verb
+2771	PHARETRA		pharetra	exact	pharetra/noun
+2772	PRAE	prép.	prae	exact	prae-/prefix; prae/adv; prae/prep
+2773	PRAECEPTOR		praeceptor	exact	praeceptor/noun
+2774	PRINCEPS	adject.	princeps	exact	princeps/adj; princeps/noun
+2775	PROCER		procer	exact	procer/noun
+2776	RABIDVS		rabidus	exact	rabidus/adj
+2777	SAGITTARIVS	subst.	sagittarius	exact	sagittarius/adj; sagittarius/noun; Sagittarius/name
+2778	SPLENDIDVS		splendidus	exact	splendidus/adj
+2779	SVBSVM		subsum	exact	subsum/verb
+2780	TANTVMMODO		tantummodo	exact	tantummodo/adv
+2781	TIGNVM		tignum	exact	tignum/noun
+2782	TORREO		torreo	exact	torreo/verb
+2783	TRANSFVGA		transfuga	exact	transfuga/noun
+2784	TRANSILIO		transilio	exact	transilio/verb
+2785	VIGOR		uigor	exact	vigor/noun
+2786	VOLVCER		uolucer	exact	volucer/adj
+2787	VOLYCRIS		uolucris	ocr	volucris/noun
+2788	VRBARVS		urbanus	flou:urbanus,uarus,utrarius	urbanus/adj; urbanus/noun; Urbanus/name
+2789	ABSCEDO		abscedo	exact	abscedo/verb
+2790	AMICA		amica	exact	amica/noun
+2791	ANTEEO		anteeo	exact	anteeo/verb
+2792	CIRCVMFERO		circumfero	exact	circumfero/verb
+2793	CITRA	prép.	citra	exact	citra/adv; citra/prep
+2794	CLARITVDO		claritudo	exact	claritudo/noun
+2795	COMMERCIVHM		commercium	ocr	commercium/noun
+2796	CONSECRO		consecro	exact	consecro/verb
+2797	CONSTITVTIO		constitutio	exact	constitutio/noun
+2798	CONVIVA		conuiua	exact	conviva/noun
+2799	CYRVO		curuo	ocr	curvo/verb
+2800	DEDITVS		deintus	flou:deintus,detritus,deodatus	de intus/adv
+2801	DEFLVO		defluo	exact	defluo/verb
+2802	DICTATOR		dictator	exact	dictator/noun
+2803	DISERTVS		disertus	exact	disertus/adj
+2804	EGENS		egenus	flou:egenus,ens	egenus/adj
+2805	EXAGITO		exagito	exact	exagito/verb
+2806	EXxciIo		excisio	flou:excisio,excipio,excidio	excisio/noun
+2807	BXCVSO				
+2808	EXPLORATOR		explorator	exact	explorator/noun
+2809	EXSVRGO		exsurgo	exact	exsurgo/verb
+2810	EXVRO		exuro	exact	exuro/verb
+2811	FRAGILIS		fragilis	exact	fragilis/adj
+2812	GLADIATOR		gladiator	exact	gladiator/noun
+2813	GRESSVS		gressus	exact	gressus/noun
+2814	BOSTIA		bostia	exact	bostia/noun
+2815	IMMITIS		immitis	exact	immitis/adj
+2816	INCEPTVMS		inceptus	flou:inceptus,inceptum,ineptus	inceptus/noun
+2817	INIVSTVS		iniustus	exact	iniustus/adj
+2818	IRACWNDVS		iracundus	flou:iracundus,intrandus,iaciendus	iracundus/adj
+2819	LIGNVKM		lignum	flou:lignum,linum,leinum	lignum/noun
+2820	LVCEO		luceo	exact	luceo/verb
+2821	MINITOR		minitor	exact	minitor/verb
+2822	MIRABILIS		mirabilis	exact	mirabilis/adj
+2823	NARIS		naris	exact	naris/noun
+2824	OPERIO		operio	exact	operio/verb
+2825	OPPIDANI		oppidatim	flou:oppidatim,oppidanus,oppilamini	oppidatim/adv
+2826	OSTIVM		ostium	exact	ostium/noun
+2827	PALLEO		palleo	exact	palleo/verb
+2828	PIGET		piget	exact	piget/verb
+2829	PONTIFEX		pontifex	exact	pontifex/noun
+2830	OVADRAGINTA		quadraginta	ocr	quadraginta/num
+2831	QVINGENTI		quingenti	exact	quingenti/num
+2832	RECVPERO		recipero	flou:recipero,reuerso,reuergo	recipero/verb
+2833	REVELLO		reuello	exact	revello/verb
+2834	SILVESTRIS		siluestris	exact	silvestris/adj
+2835	SIMVLATIO		simulatio	exact	simulatio/noun
+2836	SOMNIVH		somnium	ocr	somnium/noun
+2837	SPECIOSYS		speciosus	ocr	speciosus/adj
+2838	STAGNYM		stagnum	ocr	stagnum/noun
+2839	SVPPOKNO		suppono	flou:suppono,superpono,supporto	suppono/verb
+2840	TRANSITVS		transitus	exact	transitus/noun
+2841	VECTIGAL		uectigal	exact	vectigal/noun
+2842	VERECVWNDIA		uerecundia	flou:uerecundia,uerecundus,uerecundor	verecundia/noun
+2843	VERSATIO		uersatio	exact	versatio/noun
+2844	ABSVMO		absumo	exact	absumo/verb
+2845	ACTVS	subst.	actus	exact	actus/verb; actus/noun
+2846	AETHERIVS		aetherius	exact	aetherius/adj
+2847	ALES	subst.	ales	exact	ales/adj; ales/noun
+2848	ANNVO		annulo	flou:annulo,anno,annullo	annulo-/prefix
+2849	AREO		areo	exact	areo/verb
+2850	CIRCVITVS		circuitus	exact	circuitus/noun
+2851	CLAVSTRVM		claustrum	exact	claustrum/noun
+2852	CONPVTO		computo	graphie	computo/verb
+2853	CONSOLOR		consolor	exact	consolor/verb
+2854	CVNCTATIO		cunctatio	exact	cunctatio/noun
+2855	DIFFVNDO		diffundo	exact	diffundo/verb
+2856	EMETIOR		emetior	exact	emetior/verb
+2857	PASCIS		piscis	flou:piscis,phasis,pselcis	piscis/noun; Piscis/name
+2858	FINITIMI		finitimi	exact	finitimi/noun
+2859	FYNESTVS		funestus	ocr	funestus/adj
+2860	GRAMEN		gramen	exact	gramen/noun
+2861	GRAVO		grauo	exact	gravo/verb
+2862	HEROS		heros	exact	heros/noun
+2863	IACTVRA		iactura	exact	iactura/noun
+2864	IACTVS		iactus	exact	iactus/noun; Iactus/name
+2865	IMMERITO		imperito	flou:imperito,immersio,immeritus	imperito/verb
+2866	IMPERITO		imperito	exact	imperito/verb
+2867	INCVLTVS	adject.	incultus	exact	incultus/adj; incultus/noun
+2868	INCVIIO		incutio	flou:incutio,incisio,incipio	incutio/verb
+2869	INNOXIVS		innoxius	exact	innoxius/adj
+2870	INSANIA		insania	exact	insania/noun
+2871	LATROCINIVM		latrocinium	exact	latrocinium/noun
+2872	LORVM		lorum	exact	lorum/noun
+2873	NEFARIVS		nefarius	exact	nefarius/adj
+2874	OCTAVYS		octauus	ocr	octavus/num
+2875	PERTINAX		pertinax	exact	pertinax/adj; Pertinax/name
+2876	PLEBEIVS		plebeius	exact	plebeius/adj; plebeius/noun
+2877	POLLVO		polluo	exact	polluo/verb
+2878	POSTIS		postis	exact	postis/noun
+2879	REMEO		remeo	exact	remeo/verb
+2880	REPRIHO		reprimo	ocr	reprimo/verb
+2881	RETRAHO		retraho	exact	retraho/verb
+2882	SACRO		sacro	exact	sacro/verb
+2883	SCENA		scaena	flou:scaena,sacena,sena	scaena/noun
+2884	SCRIPTOR		scriptor	exact	scriptor/noun
+2885	SEXTVS		sextus	exact	sextus/num; Sextus/name
+2886	SINGVLARIS		singularis	exact	singularis/adj
+2887	STIMVLVS		stimulus	exact	stimulus/noun
+2888	STRENVVS		strenuus	exact	strenuus/adj
+2889	TBPIDVS		tepidus	flou:tepidus,tabidus,turbidus	tepidus/adj
+2890	TORPEO		torpeo	exact	torpeo/verb
+2891	VESTIBVLVM		uestibulum	exact	vestibulum/noun
+2892	VICTRIX		uictrix	exact	victrix/noun; victrix/adj
+2893	VRIVERSI		uniuersi	flou:uniuersi,uniuersim,uniuerse	universi/noun
+2894	VOLYTO		uoluto	ocr	voluto/verb
+2895	VIER	adj.-pr. interr.	uir	flou:uir,uer,uiuere	vir/noun
+2896	VYLGO	adv.	uulgo	ocr	vulgo/verb; vulgo/adv
+2897	ADVLTVS		adultus	exact	adultus/verb
+2898	ANIMOSYS		animosus	ocr	animosus/adj; animosus/adj
+2899	ANNYVVS		annuus	flou:annuus,annus,anonymus	annuus/adj
+2900	ANVS	-us	anus	exact	anus/noun; anus/noun; anus/adj; -anus/suffix
+2901	APERTE		aperte	exact	aperte/adv
+2902	BREVITER		breuiter	exact	breviter/adv
+2903	CONTEMPLATIO		contemplatio	exact	contemplatio/noun
+2904	CONTINVO	verbe	continuo	exact	continuo/verb; continuo/adv
+2905	COBRIGO		corrigo	ocr	corrigo/verb
+2906	CVNEVS		cuneus	exact	cuneus/noun
+2907	DESPERATIO		desperatio	exact	desperatio/noun
+2908	DISPLICEO		displiceo	exact	displiceo/verb
+2909	DISSIPO		dissipo	exact	dissipo/verb
+2910	EBVR		ebur	exact	ebur/noun
+2911	EMENDO		emendo	exact	emendo/verb
+2912	EXQVIRO		exquiro	exact	exquiro/verb
+2913	PACILITAS		parilitas	flou:parilitas,paucitas,parcitas	parilitas/noun
+2914	PATALIS		partialis	flou:partialis,palatalis,papalis	partialis/adj
+2915	FLAGELLVH#		flagellum	ocr	flagellum/noun
+2916	FLORENS		floreus	flou:floreus,fores,forensis	floreus/adj
+2917	FORTVNATVS		fortunatus	exact	fortunatus/adj; Fortunatus/name
+2918	FRAGOR		fragor	exact	fragor/noun
+2919	FVLVVS		fuluus	exact	fulvus/adj
+2920	IHBISCEO		immisceo	flou:immisceo	immisceo/verb
+2921	IHPRIHIS		imprimis	ocr	imprimis/adv
+2922	INERTIA		inertia	exact	inertia/noun
+2923	INFIGO		infigo	exact	infigo/verb
+2924	INVIVS		inuius	exact	invius/adj
+2925	LVCIDVS		lucidus	exact	lucidus/adj
+2926	MERCATOR		mercator	exact	mercator/noun
+2927	NAVFRAGIVM	a	naufragium	exact	naufragium/noun
+2928	NOVITAS		nouitas	exact	novitas/noun
+2929	NVTRIO		nutrio	exact	nutrio/verb
+2930	OCTOGINTA		octoginta	exact	octoginta/num
+2931	OPACYS		opacus	ocr	opacus/adj
+2932	PERICLITOR		periclitor	exact	periclitor/verb
+2933	PERSOLVO		persoluo	exact	persolvo/verb
+2934	PETRA		petra	exact	petra/noun; Petra/name
+2935	PHALANX		phalanx	exact	phalanx/noun
+2936	PREHENDO		prehendo	exact	prehendo/verb
+2937	PRIDEM		pridem	exact	pridem/adv
+2938	PRO	interj.	pro	exact	pro/prep; pro/intj; pro-/prefix
+2939	PRODITOR		proditor	exact	proditor/noun
+2940	PROGENIES		progenies	exact	progenies/noun
+2941	QVERCVS		quercus	exact	quercus/noun
+2942	QvOorvs		quouis	flou:quouis,quotus	quovis/adv
+2943	RVSTICVS	adject.	rusticus	exact	rusticus/adj; rusticus/noun
+2944	SECVRIS		securis	exact	securis/noun
+2945	SEPONO		sepono	exact	sepono/verb
+2946	SEXVS		sexus	exact	sexus/noun
+2947	SOPOR		sopor	exact	sopor/noun
+2948	STABILIS		stabilis	exact	stabilis/adj
+2949	SVPERSTITIO		superstitio	exact	superstitio/noun
+2950	SVSPICOR		suspicor	exact	suspicor/verb
+2951	TENAX		tenax	exact	tenax/adj
+2952	TVI		tu	flou:tu,tutia,turio	tu/pron
+2953	VIBRO		uibro	exact	vibro/verb
+2954	ACCINGO		accingo	exact	accingo/verb
+2955	AESTVO		aestuo	exact	aestuo/verb
+2956	AMICTVS		amictus	exact	amictus/noun
+2957	APIS		apis	exact	apis/noun; Apis/name
+2958	APPROPINQVO		appropinquo	exact	appropinquo/verb
+2959	AQVILA		aquila	exact	aquila/noun; Aquila/name
+2960	AVDACITER		audacter	flou:audacter,auiditer,auariter	audacter/adv
+2961	AVTVMNVS	subst.	autumnus	exact	autumnus/noun; autumnus/adj
+2962	CARNIFEX		carnifex	exact	carnifex/noun
+2963	COMITIVHM		comitium	ocr	comitium/noun
+2964	CONATVS		conatus	exact	conatus/noun
+2965	CONSTANS		constans	exact	constans/adj; Constans/name
+2966	DECIDO	(dérivé de CADO)	decido	exact	decido/verb; decido/verb
+2967	DESILIO		desilio	exact	desilio/verb
+2968	DICIO		dicio	exact	dicio/noun
+2969	DICO	-are	dico	exact	dico/verb; dico/verb
+2970	Dos		dos	exact	dos/noun
+2971	DVMMODO		dummodo	exact	dummodo/conj
+2972	DVPLEX		duplex	exact	duplex/adj
+2973	EDOCEO		edoceo	exact	edoceo/verb
+2974	EFFOR		effor	exact	effor/verb
+2975	ELIDO		elido	exact	elido/verb
+2976	EXCOGITO		excogito	exact	excogito/verb
+2977	EXEDO		exedo	exact	exedo/verb
+2978	FAMVLVS	subst.	famulus	exact	famulus/noun; famulus/adj
+2979	FIDO		fido	exact	fido/verb
+2980	FRATERNVS		fraternus	exact	fraternus/adj
+2981	FRETVS	adject.	fretus	exact	fretus/adj; fretus/noun
+2982	GREMIVM		gremium	exact	gremium/noun
+2983	IMPEDITVS		imperditus	flou:imperditus,imperitus,impetus	imperditus/adj
+2984	INDVLGENTIA		indulgentia	exact	indulgentia/noun
+2985	INGRYO		ingruo	ocr	ingruo/verb
+2986	INIQVITAS		iniquitas	exact	iniquitas/noun
+2987	INSIDIOR		insidior	exact	insidior/verb
+2988	INSISTO		insisto	exact	insisto/verb
+2989	INTERDICO		interdico	exact	interdico/verb
+2990	INTERINO		interlino	flou:interlino,intercino,interminor	interlino/verb
+2991	INTERPRETOR		interpretor	exact	interpretor/verb
+2992	INTRORSVH#		introrsum	ocr	introrsum/adv
+2993	INVALIDVS		inualidus	exact	invalidus/adj
+2994	IVXTA	prép.	iuxta	exact	iuxta/adv; iuxta/prep
+2995	LASCIVIA		lasciuia	exact	lascivia/noun
+2996	LIQVOR	subst.	liquor	exact	liquor/noun; liquor/verb
+2997	MANIPVLYS		manipulus	ocr	manipulus/noun
+2998	MEDICINA		medicina	exact	medicina/noun
+2999	MORDEO		mordeo	exact	mordeo/verb
+3000	NIMBVS		nimbus	exact	nimbus/noun
+3001	NOBILIS	subst.	nobilis	exact	nobilis/adj
+3002	NONVS		nonus	exact	nonus/num
+3003	OCELLVS		ocellus	exact	ocellus/noun
+3004	OPPVGNATIO		oppugnatio	exact	oppugnatio/noun
+3005	ORBYS		orbus	ocr	orbus/adj
+3006	PALLIDVS		pallidus	exact	pallidus/adj
+3007	PAVCITAS		paucitas	exact	paucitas/noun
+3008	PLAGA	la région	plaga	exact	plaga/noun; plaga/noun; plaga/noun
+3009	PRAECEPS	subst.	praeceps	exact	praeceps/adj; praeceps/adv; praeceps/noun
+3010	PRAEDICO	-are	praedico	exact	praedico/verb; praedico/verb
+3011	PROPTEREA		propterea	exact	propterea/adv
+3012	QVAMQVAM	adv. rel.	quamquam	exact	quamquam/conj
+3013	REPARO		reparo	exact	reparo/verb
+3014	REPREHENDO		reprehendo	exact	reprehendo/verb
+3015	RYBOR		rubor	ocr	rubor/noun
+3016	SERIES		series	exact	series/noun
+3017	SERTVM		sertum	exact	sertum/noun
+3018	SITIO		sitio	exact	sitio/verb
+3019	STRAGES		strages	exact	strages/noun
+3020	SVLCYVS		sulcus	flou:sulcus,sulcius,sucus	sulcus/noun
+3021	SVPPLEX	subst.	supplex	exact	supplex/adj; supplex/noun
+3022	TABELLA		tabella	exact	tabella/noun
+3023	TACTVS		tactus	exact	tactus/noun
+3024	TOLERABLILIS		tolerabilis	flou:tolerabilis,tolerabiliter	tolerabilis/adj
+3025	TRIVMPHO		triumpho	exact	triumpho/verb
+3026	VALENS		ualens	exact	valens/adj; Valens/name
+3027	VANVS		uanus	exact	vanus/adj
+3028	VESTIO		uestio	exact	vestio/verb
+3029	VIDVVS		uiduus	exact	viduus/adj; viduus/noun
+3030	ABVRDO		amburo	flou:amburo,aburio,abundo	amburo/verb
+3031	ACCVYSATIO		accusatio	flou:accusatio,accusator,accuratio	accusatio/noun
+3032	ACERVVS		aceruus	exact	acervus/noun
+3033	AFPFECTO		affecto	flou:affecto,afflecto,affector	affecto/verb
+3034	AMBIO		ambio	exact	ambio/verb
+3035	AMBITIOSVS		ambitiosus	exact	ambitiosus/adj
+3036	AMOENVS		amoenus	exact	amoenus/adj
+3037	ARCANVM		arcanum	exact	arcanum/noun
+3038	ARIES		aries	exact	aries/noun; Aries/name
+3039	ASSIGNO		assigno	exact	assigno/verb
+3040	AVELLO		auello	exact	avello/verb
+3041	BELLO		bello	exact	bello/verb
+3042	CAVDA		cauda	exact	cauda/noun
+3043	CERTVM	subst.	ceratium	flou:ceratium,cedretum,cetium	ceratium/noun
+3044	CLAM		clam	exact	clam/adv; clam/prep
+3045	CLARITAS		claritas	exact	claritas/noun
+3046	COMMVNE		commune	exact	commune/noun
+3047	CONFVNDO		confundo	exact	confundo/verb
+3048	cvtis		cutis	exact	cutis/noun
+3049	DISSENTIO		dissentio	exact	dissentio/verb
+3050	DIVA		diua	exact	diva/noun
+3051	DOCYMENTVM		documentum	ocr	documentum/noun
+3052	DOMICILIVH		domicilium	ocr	domicilium/noun
+3053	DORSVM		dorsum	exact	dorsum/adv; dorsum/noun
+3054	EFFICAX		efficax	exact	efficax/adj
+3055	EFFODIO		effodio	exact	effodio/verb
+3056	ERECIVS		erucius	flou:erucius,ericius,erpenius	Erucius/name
+3057	ESVRIO	verbe	esurio	exact	esurio/verb; esurio/noun
+3058	EVINCO		euinco	exact	evinco/verb
+3059	EXANIMO		exanimo	exact	exanimo/verb
+3060	EXPEDITIO		expeditio	exact	expeditio/noun
+3061	FACTIO		factio	exact	factio/noun
+3062	FISTVLA		fistula	exact	fistula/noun
+3063	FRVGALITAS		frugalitas	exact	frugalitas/noun
+3064	GLORIOSVS		gloriosus	exact	gloriosus/adj
+3065	IMBECILLITAS		imbecillitas	exact	imbecillitas/noun
+3066	INCAVTVS		incautus	exact	incautus/adj
+3067	INIMICITIA		inimicitia	exact	inimicitia/noun
+3068	INSTITVTVHM		institutum	ocr	institutum/noun
+3069	INTERIACIO		interiacio	exact	interiacio/verb
+3070	INTERITVS		interitus	exact	interitus/noun
+3071	INTREPIDVS		intrepidus	exact	intrepidus/adj
+3072	LACRIMO		lacrimo	exact	lacrimo/verb
+3073	LYRA		lyra	exact	lyra/noun
+3074	MEDVLLA		medulla	exact	medulla/noun
+3075	MVYNICIPIVM		municipium	flou:municipium,municipatim,mancipium	municipium/noun
+3076	OBIECTO		obiecto	exact	obiecto/verb
+3077	OBSTREPO		obstrepo	exact	obstrepo/verb
+3078	PATRO		patro	exact	patro/verb
+3079	PATRONYVS		patronus	flou:patronus,patronatus,patrinus	patronus/noun
+3080	PINNA		pinna	exact	pinna/noun; Pinna/name
+3081	PLANCTVS		planctus	exact	planctus/noun
+3082	PRAERVPTVS		praeruptus	exact	praeruptus/adj
+3083	PRIVATIM		priuatim	exact	privatim/adv
+3084	PROPINQVI		propinquo	flou:propinquo,propinquus,propino	propinquo/verb
+3085	REQVIES		requies	exact	requies/noun
+3086	RESERVO		reseruo	exact	reservo/verb
+3087	SAL		sal	exact	sal/noun
+3088	SEQVENS		seruiens	flou:seruiens,seulensis,seuerinus	serviens/noun
+3089	SERENVS		serenus	exact	serenus/adj
+3090	SVBTILITAS		subtilitas	exact	subtilitas/noun
+3091	TAEDA		taeda	exact	taeda/noun
+3092	TERNI		ternio	flou:ternio,teurnia,teranei	ternio/noun
+3093	TIGRIS		tigris	exact	Tigris/name; tigris/noun
+3094	TRACTVS		tractus	exact	tractus/noun
+3095	VAPOR		uapor	exact	vapor/noun
+3096	VETERANVS	subst.	ueteranus	exact	veteranus/adj
+3097	VOLITO		uolito	exact	volito/verb
+3098	ADVEHO		adueho	exact	adveho/verb
+3099	AEMVLYS	subst.	aemulus	ocr	aemulus/adj
+3100	ALTAR		altare	flou:altare,altiare,aluta	altare/noun
+3101	AMENS		amens	exact	amens/adj
+3102	AMPLEXVS		amplexus	exact	amplexus/noun
+3103	APPONO		appono	exact	appono/verb
+3104	ARVNDO		arundo	exact	arundo/noun
+3105	ATTENDO		attendo	exact	attendo/verb
+3106	BIDVVM		biduum	exact	biduum/noun
+3107	CAPTIVVS	adject.	captiuus	exact	captivus/noun; captivus/adj
+3108	CERA		cera	exact	cera/noun
+3109	CIRCA	adv.	circa	exact	circa/adv; circa/prep; circa/postp; circa/noun; circa/noun
+3110	CIRCVMAGO		circumago	exact	circumago/verb
+3111	CIRCVS		circus	exact	circus/noun
+3112	COMMILITO	subst.	commilito	exact	commilito/noun
+3113	COMMINVS		comminus	exact	comminus/adv
+3114	CONFESSIO		confessio	exact	confessio/noun
+3115	CONIVRATI		coniurati	exact	coniurati/noun
+3116	CONTINENS	subst.	continens	exact	continens/adj; continens/noun
+3117	CONVINCO		conuinco	exact	convinco/verb
+3118	CORAM	adv.	coram	exact	coram/adv; coram/prep
+3119	‘DIRIMO		dirimo	exact	dirimo/verb
+3120	ELOQVOR		eloquor	exact	eloquor/verb
+3121	FVERO		funero	flou:funero,furo,fero	funero/verb
+3122	EXCVSATIO		excusatio	exact	excusatio/noun
+3123	EXPERIMENTVM		experimentum	exact	experimentum/noun
+3124	FANVM		fanum	exact	fanum/noun
+3125	FODIO		fodio	exact	fodio/verb
+3126	FVHO		fumo	ocr	fumo/verb
+3127	FVRTIM		furtim	exact	furtim/adv
+3128	GRAVIDVS		grauidus	exact	gravidus/adj
+3129	IGNEVS		igneus	exact	igneus/adj
+3130	INFIRMITAS		infirmitas	exact	infirmitas/noun
+3131	INSOLITVS		insolitus	exact	insolitus/adj
+3132	INTERRVNPO		interrumpo	flou:interrumpo,interruptio,introrumpo	interrumpo/verb
+3133	IVSIVRANDVM		iusiurandum	exact	ius iurandum/noun
+3134	LAEVA	-ae	laeua	exact	laeva/noun
+3135	LAR		lar	exact	lar/noun; Lar/name
+3136	LASSITVDO		lassitudo	exact	lassitudo/noun
+3137	LICTOR		lictor	exact	lictor/noun
+3138	OCITER		ociter	exact	ociter/adv
+3139	OPIAYS		optimas	flou:optimas,opiatus	optimas/noun; optimas/adj
+3140	PLAVSTRVS		plaustrum	flou:plaustrum,plautus,plausus	plaustrum/noun
+3141	POPYVLOR		populor	flou:populor,populo,propulso	populor/verb
+3142	PRINCIPATVS		principatus	exact	principatus/noun
+3143	PROFVNDVM		profundum	exact	profundum/noun
+3144	PROPE	prép.	prope	exact	prope/adv; prope/prep
+3145	RECIDO	(dérivé de CADQ)	recido	exact	recido/verb; recido/verb
+3146	RELIQVVM		reliquus	flou:reliquus,relicuum,reliqua	reliquus/adj
+3147	RENVNTIO		renuntio	exact	renuntio/verb
+3148	SAEPIO		saepio	exact	saepio/verb
+3149	SATIETAS		satietas	exact	satietas/noun
+3150	SATISFACIO		satisfacio	exact	satisfacio/verb
+3151	SCELERATVS		sceleratus	exact	sceleratus/noun
+3152	SOLIVM		solium	exact	solium/noun
+3153	SPADO		spado	exact	spado/noun
+3154	STVLTITIA		stultitia	exact	stultitia/noun
+3155	SVBSIDO		subsido	exact	subsido/verb
+3156	SV¥CVS		sucus	exact	sucus/noun
+3157	SVDO		sudo	exact	sudo/verb
+3158	SVRDVS		surdus	exact	surdus/adj
+3159	TRIDVVM		triduum	exact	triduum/noun
+3160	TVIVa		tutia	flou:tutia,turia,tugia	Tutia/name
+3161	VEXILLVM		uexillum	exact	vexillum/noun
+3162	VITTA		uitta	exact	vitta/noun
+3163	ABYNDE		abunde	ocr	abunde/adv
+3164	ACQVIESCO		acquiesco	exact	acquiesco/verb
+3165	AESTIMATIO		aestimatio	exact	aestimatio/noun
+3166	AGEDV#		agedum	exact	agedum/intj
+3167	APPELLO	-ere	appello	exact	appello/verb; appello/verb
+3168	ARO		aro	exact	aro/verb
+3169	BELLYS		bellus	ocr	bellus/adj
+3170	CERVYS		ceruus	ocr	cervus/noun
+3171	CICATRIX		cicatrix	exact	cicatrix/noun
+3172	CIRCINATIO		circuitio	flou:circuitio,criminatio,circulatio	circuitio/noun
+3173	COGNATVS	adject.	cognatus	exact	cognatus/adj; cognatus/noun
+3174	COHMMYNICO		communico	ocr	communico/verb
+3175	CONSERO	conserui	consero	exact	consero/verb; consero/verb
+3176	CRVDVS		crudus	exact	crudus/adj
+3177	DIFFIDO		diffido	exact	diffido/verb
+3178	DISSIDEO		dissideo	exact	dissideo/verb
+3179	DVLCEDO		dulcedo	exact	dulcedo/noun
+3180	EMINVS		eminus	exact	eminus/adv
+3181	ENITOR		enitor	exact	enitor/verb
+3182	EXHIBEO		exhibeo	exact	exhibeo/verb
+3183	FAMILIARIS	subst.	familiaris	exact	familiaris/adj; familiaris/noun
+3184	FOEDO		foedo	exact	foedo/verb
+3185	FORTVITA		fortuito	flou:fortuito,fortia,fortuitus	fortuito/adv
+3186	FVLCIO		fulcio	exact	fulcio/verb
+3187	GENERO		genero	exact	genero/verb
+3188	HODIERNVS		hodiernus	exact	hodiernus/adj
+3189	IMHVNIS		immunis	ocr	immunis/adj
+3190	IMPERFECTVS		imperfectus	exact	imperfectus/adj
+3191	INCORRVPTVS		incorruptus	exact	incorruptus/adj
+3192	INCVYBO	verbe	incubo	flou:incubo,incumbo,innubo	incubo/verb; incubo/noun
+3193	INSANIO		insanio	exact	insanio/verb
+3194	INTERCEDO		intercedo	exact	intercedo/verb
+3195	INTERCLYDO		intercludo	ocr	intercludo/verb
+3196	LORICA		lorica	exact	lorica/noun
+3197	LVSVS		lusus	exact	lusus/verb; lusus/noun; Lusus/name
+3198	MANSVETVDO		mansuetudo	exact	mansuetudo/noun
+3199	MATRONA		matrona	exact	matrona/noun; Matrona/name
+3200	META		meta	exact	meta/noun
+3201	MINVTIVS	adject.	minutus	flou:minutus,minutiosus,minucius	minutus/adj
+3202	MORTALITAS		mortalitas	exact	mortalitas/noun
+3203	NEGLIGENS		neglegendus	flou:neglegendus	neglegendus/verb
+3204	NOVE		noue	exact	nove/adv
+3205	OPINOR		opinor	exact	opinor/verb
+3206	OPPORTYNITAS		opportunitas	ocr	opportunitas/noun
+3207	ORBICYLYS				
+3208	ORBITAS		orbitas	exact	orbitas/noun
+3209	PERTIMESCO		pertimesco	exact	pertimesco/verb
+3210	PLANTA		planta	exact	planta/noun
+3211	PLAYSVS		plausus	ocr	plausus/noun
+3212	PORTIO		portio	exact	portio/noun
+3213	PROMISCVVS		promiscuus	exact	promiscuus/adj
+3214	QVANDIV	interr.	quamdiu	ocr	quamdiu/adv
+3215	REMOTVS		remotus	exact	remotus/adj
+3216	REPLEO		repleo	exact	repleo/verb
+3217	RVBEO		rubeo	exact	rubeo/verb
+3218	SACRIFICIVH		sacrificium	ocr	sacrificium/noun
+3219	SATELLES		satelles	exact	satelles/noun
+3220	SPICVLVS		siculus	flou:siculus,spiculum,siclus	siculus/adj
+3221	STIMUVLO		stimulo	flou:stimulo,simulo,stimula	stimulo/verb
+3222	SVPELLEX		supellex	exact	supellex/noun
+3223	SVPERBE		superbe	exact	superbe/adv
+3224	TAMDIV		tamdiu	exact	tamdiu/adv
+3225	TAMETST		tametsi	flou:tametsi,trames,tarmes	tametsi/conj
+3226	TRANSIGO		transigo	exact	transigo/verb
+3227	TRANSVERSVS		transuersus	exact	transversus/verb
+3228	TRIBYNICIVS	adject.	tribunicius	ocr	tribunicius/adj; tribunicius/noun
+3229	VICESIMVS		uicesimus	exact	vicesimus/num
+3230	VIOLENIIA		uiolentia	flou:uiolentia,uinolentia,uolentia	violentia/noun
+3231	VLTOR		ultor	exact	ultor/noun; ultor/adj
+3232	ACCESSIO		accessio	exact	accessio/noun
+3233	ADHORTOR		adhortor	exact	adhortor/verb
+3234	AERARIVM		aerarium	exact	aerarium/noun
+3235	ALMVS		almus	exact	almus/adj
+3236	ANVLYS		anulus	ocr	anulus/noun
+3237	ASPERGO	verbe	aspergo	exact	aspergo/verb; aspergo/noun
+3238	AVVNCVLYS		auunculus	ocr	avunculus/noun
+3239	BRVMA		bruma	exact	bruma/noun
+3240	CALAMNYS		chlamys	flou:chlamys,calamus,calamini	chlamys/noun
+3241	CARO	subst.	caro	exact	caro/noun
+3242	CONTINVO	adv.	continuo	exact	continuo/verb; continuo/adv
+3243	CONTVMAX		contumax	exact	contumax/adj
+3244	DEDICO		dedico	exact	dedico/verb
+3245	DEVINCO		deuinco	exact	devinco/verb
+3246	FELICITER		feliciter	exact	feliciter/adv; feliciter/intj
+3247	FLATVS		flatus	exact	flatus/noun
+3248	FVGAX		fugax	exact	fugax/adj
+3249	FVSVS	-i	fusus	exact	fusus/noun; fusus/noun; Fusus/name
+3250	GLACIES		glacies	exact	glacies/noun
+3251	GLOBVS		globus	exact	globus/noun
+3252	HAC		hac	exact	hac/adv
+3253	HESTERNVS		hesternus	exact	hesternus/adj
+3254	HIEHO		hiero	flou:hiero,hiemo,hio	Hiero/name
+3255	Ico		ico	exact	-ico/suffix; ico/verb
+3256	IECVR		iecur	exact	iecur/noun
+3257	ILLVDO		illudo	exact	illudo/verb
+3258	IMPLORO		imploro	exact	imploro/verb
+3259	INFANDVS		infandus	exact	infandus/adj
+3260	INNITOR		innitor	exact	innitor/verb
+3261	INSTABILIS		instabilis	exact	instabilis/adj
+3262	IVRGIVM		iurgium	exact	iurgium/noun
+3263	LIQVEO		liqueo	exact	liqueo/verb
+3264	MALITIA		malitia	exact	malitia/noun
+3265	MATVRO		maturo	exact	maturo/verb
+3266	MEDIOCRIS		mediocris	exact	mediocris/adj
+3267	MISERANDVS		mirandus	flou:mirandus,miscendus,mirandicus	mirandus/verb
+3268	NEBYLA		merula	ocr	merula/noun; Merula/name
+3269	NONNVMOVAM		nonnumquam	flou:nonnumquam	nonnumquam/adv
+3270	NVTRIX		nutrix	exact	nutrix/noun
+3271	OBLIQVVS		obliquus	exact	obliquus/adj
+3272	PACO		paco	exact	paco/verb; paco/verb
+3273	PACTVH		pactum	ocr	pactum/noun
+3274	PAVLISPER		paulisper	exact	paulisper/adv
+3275	PRAECORDIA		praecordia	exact	praecordia/noun
+3276	PRODITIO	(dérivé de PRODERE)	proditio	exact	proditio/noun
+3277	PROPELLO		propello	exact	propello/verb
+3278	PROVIDENTIA		prouidentia	exact	providentia/noun
+3279	PYDICVS		pudicus	ocr	pudicus/adj
+3280	QVADRINGENTI		quadringenti	exact	quadringenti/num
+3281	QVINDECIS		quindecies	flou:quindecies,quindecim,quinctius	quindecies/adv
+3282	RAPINA	le vol	rapina	exact	rapina/noun
+3283	RECONDO		recondo	exact	recondo/verb
+3284	REMEX		remex	exact	remex/noun
+3285	REPYTO		reputo	ocr	reputo/verb
+3286	RIGIDVS		rigidus	exact	rigidus/adj
+3287	ROSA		rosa	exact	rosa/noun
+3288	SECTOR	verbe	sector	exact	sector/noun; sector/verb
+3289	SORDES		sordes	exact	sordes/noun
+3290	SPVMO		spumo	exact	spumo/verb
+3291	STRENVE		strenue	exact	strenue/adv
+3292	SVMNPTVS	-us	sumptus	flou:sumptus,sumptuosus,summanus	sumptus/noun
+3293	SVSTENTO		sustento	exact	sustento/verb
+3294	TEMERARIVS		temerarius	exact	temerarius/adj
+3295	TEXO		texo	exact	texo/verb
+3296	TREMVLVS	adject.	tremulus	exact	tremulus/adj; tremulus/noun
+3297	TROCLEA		trochlea	flou:trochlea	trochlea/noun
+3298	ABHORREO		abhorreo	exact	abhorreo/verb
+3299	ABOLEO		aboleo	exact	aboleo/verb
+3300	ACVO		acuo	exact	acuo/verb
+3301	ADORO		adoro	exact	adoro/verb
+3302	ADVERSARIVS	subst.	aduersarius	exact	adversarius/noun; adversarius/adj
+3303	AMPYTO		amputo	ocr	amputo/verb
+3304	ASSIDVE		assidue	exact	assidue/adv
+3305	ATRIVM		atrium	exact	atrium/noun
+3306	CONDITOR	le fondateur	conditor	exact	conditor/noun; conditor/noun
+3307	CONSCENDO		conscendo	exact	conscendo/verb
+3308	CONSVMMO		consummo	exact	consummo/verb
+3309	CONTVBERNIVM		contubernium	exact	contubernium/noun
+3310	CRASSVS		crassus	exact	crassus/adj; Crassus/name
+3311	CVLMEN		culmen	exact	culmen/noun
+3312	DEBILIS		debilis	exact	debilis/adj
+3313	DEGENER		degener	exact	degener/adj
+3314	DETRECTO		detrecto	exact	detrecto/verb
+3315	DIMIDIVS		dimidius	exact	dimidius/adj
+3316	DISSOLVO		dissoluo	exact	dissolvo/verb
+3317	DIVIVRNVS		diuturnus	flou:diuturnus,diurnus,diuinus	diuturnus/adj
+3318	DVBIE		dubie	exact	dubie/adv
+3319	EDICTVM		edictum	exact	edictum/noun
+3320	ELICIO		elicio	exact	elicio/verb
+3321	EMINENS		eminens	exact	eminens/adj
+3322	EPVLOR		epulor	exact	epulor/verb
+3323	EXCIDO	(dérivé de CAEDO)	excido	exact	excido/verb; excido/verb
+3324	EXORNO		exorno	exact	exorno/verb
+3325	FYNDVS		fundus	ocr	fundus/noun
+3326	HISTORIA		historia	exact	historia/noun
+3327	LAMDVDVM		laudanum	flou:laudanum,lapurdum	laudanum/noun
+3328	IMMODICYS		immodicus	ocr	immodicus/adj
+3329	IMPENDEO		impendeo	exact	impendeo/verb
+3330	IMPERATYM		imperatum	ocr	imperatum/noun
+3331	IMPRVDENS		imprudens	exact	imprudens/adj
+3332	INCHOO		incolo	flou:incolo,incoho,incoquo	incolo/verb
+3333	INDIGEO		indigeo	exact	indigeo/verb
+3334	INQVIRO		inquiro	exact	inquiro/verb
+3335	INTRODVCO		introduco	exact	introduco/verb
+3336	LASSO		lasso	exact	lasso/verb
+3337	LIBRO		libro	exact	libro/verb
+3338	LVNA		luna	exact	luna/noun; Luna/name; Luna/name
+3339	MANE	adv.	mane	exact	mane/adv; mane/noun
+3340	MEDEOR		medeor	exact	medeor/verb
+3341	MERX		merx	exact	merx/noun
+3342	MIRACVLVM		miraculum	exact	miraculum/noun; miraculum/noun
+3343	MISERATIO		miseratio	exact	miseratio/noun
+3344	MODERATVS		moderatus	exact	moderatus/adj; Moderatus/name
+3345	NAVALIS		naualis	exact	navalis/adj
+3346	no		no	exact	no/verb
+3347	NVIVS		nudius	flou:nudius,nouius,nuntius	nudius/adv
+3348	NYMPHA		nympha	exact	nympha/noun
+3349	OBSECRO		obsecro	exact	obsecro/verb; obsecro/intj
+3350	OBTESTOR		obtestor	exact	obtestor/verb
+3351	OCCYLTE		occulte	ocr	occulte/adv
+3352	OPTABILIS		optabilis	exact	optabilis/adj
+3353	ORIENS		oriens	exact	oriens/noun
+3354	PARRICIDIVM		parricidium	exact	parricidium/noun
+3355	PORTICYS		porticus	ocr	porticus/noun
+3356	POTIO	subst.	potio	exact	potio/noun
+3357	PRAESCRIBO		praescribo	exact	praescribo/verb
+3358	PRAESENTIA	-ae	praesentia	exact	praesentia/noun
+3359	PROLABOR		prolabor	exact	prolabor/verb
+3360	PVBLICO		publico	exact	publico/verb
+3361	RECLYDO		recludo	ocr	recludo/verb
+3362	REVERENTIA		reuerentia	exact	reverentia/noun
+3363	RIGOR		rigor	exact	rigor/noun
+3364	SAPOR		sapor	exact	sapor/noun; Sapor/noun
+3365	SATVR		satur	exact	satur/adj
+3366	SEDO		sedo	exact	sedo/verb
+3367	SEPTENTRIO		septentrio	exact	septentrio/noun
+3368	sIcco		sicco	exact	sicco/verb
+3369	SPECVLOR		speculor	exact	speculor/verb
+3370	STREPO		strepo	exact	strepo/verb
+3371	STRIDEO		strido	flou:strido,stridor,subrideo	strido/verb; Strido/name
+3372	SVBOLES		suboles	exact	suboles/noun
+3373	SVBSEQVOR		subsequor	exact	subsequor/verb
+3374	TORRENS	subst.	torrens	exact	torrens/verb; torrens/noun
+3375	VDVS		udus	exact	udus/adj
+3376	VENOR		uenor	exact	venor/verb
+3377	VNGVENTVM		unguentum	exact	unguentum/noun
+3378	ABDITVS		aditus	flou:aditus,abitus,abditiuus	aditus/noun
+3379	ALIQVOT		aliquot	exact	aliquot/det
+3380	ANCILLA		ancilla	exact	ancilla/noun
+3381	ANNALIS	subst.	annalis	exact	annalis/adj; annalis/noun; Annalis/name
+3382	AT	adv.	at	exact	at/conj
+3383	AVRORA		aurora	exact	aurora/noun; Aurora/name
+3384	BELLICVS		bellicus	exact	bellicus/adj
+3385	BONITAS		bonitas	exact	bonitas/noun
+3386	BYSTVH		bustum	ocr	bustum/noun
+3387	CANDIDATVS	subst.	candidatus	exact	candidatus/adj; candidatus/noun; candidatus/noun
+3388	CLIVVS		cliuus	exact	clivus/noun
+3389	COGNOMENTVHM		cognomentum	ocr	cognomentum/noun
+3390	CONFERTVS		confersus	flou:confersus,confectus,conferua	confersus/adj
+3391	CONFYSVS		confusus	ocr	confusus/verb
+3392	CONSPICVVS		conspicuus	exact	conspicuus/adj
+3393	DICTITO		dictito	exact	dictito/verb
+3394	EDVCO	-are	educo	exact	educo/verb; educo/verb
+3395	ESCENDO		escendo	exact	escendo/verb
+3396	EXANIMIS		exanimis	exact	exanimis/adj
+3397	EXTA		exta	exact	exta/noun
+3398	EXTRINSECVS		extrinsecus	exact	extrinsecus/adv; extrinsecus/adj
+3399	FAMVLA		famula	exact	famula/noun
+3400	FERITAS		feritas	exact	feritas/noun
