@@ -1,0 +1,7 @@
+__pycache__/
+sources/*.jsonl
+sources/ls.xml
+sources/ls-orth.json
+sources/ocr/
+sources/*.pdf
+sources/lasla.txt
