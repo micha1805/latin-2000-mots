@@ -1,0 +1,23 @@
+name: Compiler Catulle 5
+on:
+  push:
+    paths: ['textes/catulle-5/catulle5.typ', '.github/workflows/catulle5.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: typst-community/setup-typst@v4
+        with:
+          typst-version: '0.15.1'
+      - run: typst compile textes/catulle-5/catulle5.typ textes/catulle-5/catulle5.pdf
+      - name: Commit du PDF
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add textes/catulle-5/catulle5.pdf
+          git diff --cached --quiet || git commit -m "catulle5.pdf compilé depuis catulle5.typ"
+          git push

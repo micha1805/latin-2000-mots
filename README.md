@@ -132,3 +132,12 @@ typst compile liste.typ liste.pdf
 - `sources/ls-orth.json` : clés et vedettes `orth` de Lewis & Short, tirées du XML Perseus.
 
 Polices : Libertinus Serif.
+
+## Autres textes
+
+- **Catulle, poème 5** (_Vīvāmus, mea Lesbia_) : [`textes/catulle-5/catulle5.pdf`](textes/catulle-5/catulle5.pdf), source [`catulle5.typ`](textes/catulle-5/catulle5.typ).
+  Le PDF contient le texte avec macrons, une version « prose » où l'accent de mot est en gras, et une version poétique en hendécasyllabes phaléciens (élisions, scansion lourde/légère, ictus).
+  Il comprend aussi une note de lecture et une traduction personnelle.
+  - Texte : Dickinson College Commentaries.
+  - Scansion : hypotactic.com, vérifiée à la main.
+  - Régénération : `cd textes/catulle-5 && python3 gen.py && typst compile catulle5.typ`. La compilation du PDF est faite par l'Action `.github/workflows/catulle5.yml`.
